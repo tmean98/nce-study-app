@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf13_f01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What are the four group types in the ASCA National Model, and how are they ordered from least to most intensive?",
+    "back": "Task/work groups (accomplish specific goals), psychoeducational groups (teach skills/knowledge, preventive), counseling groups (address personal/social issues, short-term), and therapy groups (address serious psychological problems, most intensive). Schools primarily use the first three; therapy groups are rarely appropriate in school settings.",
+    "difficulty": "medium",
+    "confusable_with": "Psychoeducational and counseling groups are often confused — psychoeducational groups focus on education and skill-building for all students; counseling groups address specific personal problems for identified students."
+  },
+  {
+    "id": "caf13_f02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What are the four stages of group development according to Gerald Corey?",
+    "back": "1. Initial stage: orientation, trust-building, establishing norms. 2. Transition stage: conflict, resistance, testing the leader. 3. Working stage: cohesion, productivity, deep self-disclosure and work. 4. Termination stage: consolidating gains, processing endings, planning for transfer of learning.",
+    "difficulty": "easy",
+    "confusable_with": "Tuckman's five stages (forming, storming, norming, performing, adjourning) — Corey's model has four stages and is more commonly used in counseling literature, while Tuckman's originated in organizational psychology."
+  },
+  {
+    "id": "caf13_f03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What are Tuckman's five stages of group development, and how do they map onto Corey's model?",
+    "back": "Forming (Corey: Initial), Storming (Corey: Transition), Norming (Corey: early Working), Performing (Corey: full Working), Adjourning (Corey: Termination). Tuckman added 'adjourning' in 1977 to his original four-stage model.",
+    "difficulty": "medium",
+    "confusable_with": "Students often map storming directly to Corey's working stage — it maps to the transition stage. Norming begins the working stage, not storming."
+  },
+  {
+    "id": "caf13_f04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "Define the group leader skill of 'linking.'",
+    "back": "Linking is the skill of connecting two or more group members by identifying shared themes, feelings, or experiences. Example: 'Both Jamal and Sofia, you've described feeling like you don't belong. I wonder if others relate to that.' Linking builds cohesion, demonstrates universality, and shifts the group from member-to-leader to member-to-member interaction.",
+    "difficulty": "easy",
+    "confusable_with": "Drawing out — drawing out encourages a specific quiet member to speak; linking connects members to each other regardless of participation level."
+  },
+  {
+    "id": "caf13_f05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is the difference between 'blocking' and 'cutting off' as group leader skills?",
+    "back": "Blocking: Intervening to stop a disclosure that could be harmful to the disclosing member or the group (e.g., graphic trauma details beyond the group's scope). Cutting off: Redirecting a member who is monopolizing time or going off-topic (e.g., long storytelling). Both interrupt a member, but blocking is about protection from harm; cutting off is about equitable participation.",
+    "difficulty": "hard",
+    "confusable_with": "These two skills are frequently confused on exams because both involve the leader interrupting a member. The key distinction is the reason: harm prevention (blocking) vs. group process management (cutting off)."
+  },
+  {
+    "id": "caf13_f06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is Yalom's therapeutic factor of 'universality' and why is it especially powerful in groups with adolescents?",
+    "back": "Universality is the experience of discovering that one's problems, feelings, and struggles are shared by others — 'I am not alone.' For adolescents, who often feel uniquely different or defective, hearing peers express the same fears and shame can be profoundly normalizing and reduce isolation. It is often one of the first and most potent therapeutic factors to emerge in a new group.",
+    "difficulty": "easy",
+    "confusable_with": "Cohesion — cohesion is the sense of group togetherness and belonging that develops over time; universality is the specific realization of shared experience, which often precedes and contributes to cohesion."
+  },
+  {
+    "id": "caf13_f07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is the recommended group size and session format for school-based counseling groups at the elementary vs. secondary level?",
+    "back": "Elementary: 4–6 members; Middle/High School: 6–8 members. Sessions should be held weekly, lasting 45–60 minutes. Smaller groups are needed with younger children due to developmental needs for more individual attention and shorter attention spans.",
+    "difficulty": "easy",
+    "confusable_with": "Some students reverse the sizes, thinking larger groups work for younger children. Younger children require smaller groups and more structure."
+  },
+  {
+    "id": "caf13_f08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is the key confidentiality limitation unique to group counseling, and how should a counselor address it?",
+    "back": "Unlike individual counseling, the group counselor cannot guarantee that other members will keep disclosures confidential. The counselor can only pledge their own confidentiality. This limitation must be explicitly addressed during pre-group screening and informed consent, and counselors should establish and reinforce confidentiality as a group norm, while being transparent that violations cannot be prevented.",
+    "difficulty": "medium",
+    "confusable_with": "Some students assume group confidentiality works identically to individual confidentiality — it does not. The same legal and ethical exceptions apply (duty to warn, abuse reporting), but the additional limitation of peer disclosure is specific to group settings."
+  },
+  {
+    "id": "caf13_f09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is the purpose of pre-group screening, and what should a counselor assess?",
+    "back": "Pre-group screening ensures appropriate member selection and prepares members for the group experience. Counselors assess: (1) suitability — does the member's presenting concern match the group's focus? (2) readiness — is the member willing to engage? (3) contraindications — acute crisis, severe psychopathology, extreme hostility, or needs requiring more intensive treatment. Screening protects both the individual and the group.",
+    "difficulty": "medium",
+    "confusable_with": "Informed consent — screening comes before informed consent is formalized and is about assessing fit; informed consent occurs once a member is accepted and covers rights, limits, and expectations."
+  },
+  {
+    "id": "caf13_f10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What are the advantages and disadvantages of closed versus open group membership?",
+    "back": "Closed groups (fixed membership): Advantages — greater cohesion, trust, and predictability; members progress through stages together. Disadvantages — cannot replace members who drop out; may dissolve if too many leave. Open groups (rolling membership): Advantages — flexibility, continuity of service, new members bring fresh perspective. Disadvantages — harder to build cohesion; established members may resent disruption; more difficult to maintain confidentiality norms.",
+    "difficulty": "medium",
+    "confusable_with": "Students sometimes assume open groups are always preferable because they are more flexible — but for therapeutic counseling groups in schools, closed membership is generally preferred for deeper relational work."
+  },
+  {
+    "id": "caf13_f11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is Yalom's therapeutic factor of 'altruism' and how does it function in a school counseling group?",
+    "back": "Altruism is the experience of gaining self-esteem and meaning through helping others in the group. When a student who struggles with low self-worth offers support or insight to a peer and receives genuine appreciation, it counters the belief that they have nothing to offer. In school groups, students who feel 'broken' discover their capacity to contribute, which is inherently therapeutic.",
+    "difficulty": "medium",
+    "confusable_with": "Imitative behavior — imitative behavior involves modeling after the leader or other members; altruism involves actively giving to others and experiencing benefit from that giving."
+  },
+  {
+    "id": "caf13_f12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is 'process vs. content' in group counseling, and why is attending to process important?",
+    "back": "Content = what is being discussed (the topic, the story, the information). Process = how the group is interacting (tone, body language, who speaks to whom, what is avoided, power dynamics, emotional undercurrents). Process observations often reveal more therapeutically important material than the surface content. Skilled leaders comment on process (e.g., 'I notice we keep changing the subject whenever feelings come up') to deepen the work.",
+    "difficulty": "hard",
+    "confusable_with": "Beginning counselors often focus entirely on content and miss process cues. Process is not about nonverbal communication alone — it encompasses all interpersonal dynamics occurring in the group."
+  },
+  {
+    "id": "caf13_f13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What ethical issues are specific to running counseling groups with minors in school settings?",
+    "back": "Key ethical issues include: (1) Informed consent — minors cannot legally consent; parental permission and student assent are both needed. (2) Dual relationships — the school counselor may also be the student's academic counselor or interact with teachers/parents. (3) Mandatory vs. voluntary participation — coerced attendance compromises autonomy. (4) Confidentiality limitations — cannot guarantee peer silence. (5) Leader competence — counselors must have specific training in group facilitation, not just individual counseling.",
+    "difficulty": "hard",
+    "confusable_with": "Minor consent issues are often confused with adult consent — minors require parental permission AND their own assent. Neither alone is sufficient ethical practice."
+  },
+  {
+    "id": "caf13_f14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What are examples of psychoeducational groups appropriate for school settings?",
+    "back": "Common school-based psychoeducational groups include: anger management, social skills development, grief and loss adjustment, divorce/family transition support, study skills, career exploration, bullying prevention, and substance abuse awareness. These groups are structured, skill-focused, and preventive, making them well-suited for school settings where the goal is to reach many students efficiently.",
+    "difficulty": "easy",
+    "confusable_with": "Counseling groups — psychoeducational groups are structured and educational in focus; counseling groups address personal/interpersonal problems and involve more self-disclosure and therapeutic processing."
+  },
+  {
+    "id": "caf13_f15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "How does the group leader serve as a model for behavior and interpersonal interaction?",
+    "back": "The group leader models: appropriate self-disclosure, active listening, empathy, nondefensive responses to conflict, respectful confrontation, and healthy boundary-setting. Members, especially children and adolescents who may lack positive relational models, learn interpersonal skills by observing and internalizing the counselor's behavior. This is especially important in the transition stage when the leader models how to respond to conflict without defensiveness.",
+    "difficulty": "medium",
+    "confusable_with": "Imitative behavior (Yalom) — imitative behavior is the therapeutic factor describing members modeling after the leader and each other; leader-as-model is the counselor's intentional use of their own behavior as a teaching tool."
+  },
+  {
+    "id": "caf13_f16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "When should a school counselor refer a group member to individual counseling?",
+    "back": "Referral to individual counseling is indicated when: (1) the member's needs exceed the group's scope (e.g., trauma, suicidality, severe psychopathology), (2) the member is consistently monopolizing the group and unable to benefit from group format, (3) the member becomes a consistent disruptive force that harms other members, or (4) the member is not making progress and seems to need more intensive individual attention. The referral should be handled sensitively to avoid stigmatization.",
+    "difficulty": "medium",
+    "confusable_with": "Pre-group screening — screening prevents the wrong placement initially; referral out is the response when a member's needs change or reveal themselves during the group process."
+  },
+  {
+    "id": "caf13_f17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What characterizes the transition (storming) stage, and how should the group leader respond to resistance and conflict?",
+    "back": "The transition stage features: anxiety, power struggles, challenges to the leader's authority, member-to-member conflict, and testing of group norms. The leader should: (1) name what is happening without becoming defensive, (2) model nondefensive, curious engagement with conflict, (3) validate the difficulty of vulnerability, (4) reinforce group norms, and (5) recognize resistance as a natural part of group development rather than failure. How the leader handles this stage determines whether the group reaches productive work.",
+    "difficulty": "hard",
+    "confusable_with": "Termination stage — both involve emotional intensity, but transition stage conflict is about breaking through to deeper work; termination involves grief and consolidation around ending."
+  },
+  {
+    "id": "caf13_f18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What are three key advantages of group counseling over individual counseling for children and adolescents?",
+    "back": "1. Universality — members discover their problems are shared, reducing shame and isolation. 2. Peer feedback — input from peers is often more credible and meaningful to children/adolescents than adult (counselor) feedback. 3. Social skill practice — the group provides a live, safe context to practice communication, conflict resolution, empathy, and interpersonal skills that cannot be replicated in a one-on-one format. Additionally, group format allows the counselor to serve more students efficiently.",
+    "difficulty": "easy",
+    "confusable_with": "Some students list efficiency as the primary advantage — while counselors can serve more students in groups, the primary clinical rationale is the therapeutic value of peer interaction, not caseload management."
+  },
+  {
+    "id": "caf13_f19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "How should a counselor facilitate effective termination in a school counseling group?",
+    "back": "Effective termination involves: (1) announcing the ending several sessions in advance, (2) reviewing each member's progress and growth, (3) processing the emotional experience of ending (sadness, gratitude, anxiety about losing support), (4) helping members identify how to apply learning outside the group, (5) addressing unfinished business, and (6) providing referrals if needed. Abrupt endings without processing can undo therapeutic gains and feel abandoning, especially for members with attachment difficulties.",
+    "difficulty": "medium",
+    "confusable_with": "Some students assume termination is simply the final session — it is a process that begins several sessions before the last meeting and requires as much intentional facilitation as any other stage."
+  },
+  {
+    "id": "caf13_f20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "front": "What is Yalom's therapeutic factor of 'instillation of hope,' and why is it particularly relevant at the beginning of a group?",
+    "back": "Instillation of hope is the process by which members develop belief that change is possible, often by observing peers who are further along in their progress or by hearing that others have survived similar struggles. It is especially important in early stages when members may be demoralized. In school groups, a student who doubts they can manage anger or grief may be inspired by a peer who demonstrates growth. Hope itself has therapeutic value independent of other interventions.",
+    "difficulty": "easy",
+    "confusable_with": "Universality — both are powerful early-stage factors. Universality is specifically about not being alone in one's problem; instillation of hope is about believing improvement is possible. They often co-occur but are conceptually distinct."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf14_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "In Dougherty's 4-stage consultation model, which stage involves the consultant and consultee defining the problem and gathering information to understand the situation?",
+    "options": ["Entry", "Diagnosis", "Implementation", "Disengagement"],
+    "correct_index": 1,
+    "rationale": "The diagnosis stage involves gathering information, defining the problem, and setting goals. Entry is about establishing the relationship and contracting; implementation is about carrying out the plan; disengagement is the closing phase."
+  },
+  {
+    "id": "caf14_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "During Dougherty's disengagement stage of consultation, the primary counselor task is to:",
+    "options": ["Establish rapport and define roles with the parent", "Assess the child's presenting concerns through interview", "Evaluate outcomes and plan for termination of the consultative relationship", "Implement the intervention strategies collaboratively"],
+    "correct_index": 2,
+    "rationale": "Disengagement involves evaluating what was accomplished, planning for follow-through, and formally ending the consultation relationship. It is not about beginning the relationship or implementing strategies, which occur in earlier stages."
+  },
+  {
+    "id": "caf14_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Which of the following best distinguishes a psychoeducational parent group from a parent support/discussion group?",
+    "options": ["Psychoeducational groups are therapist-led; support groups are peer-led only", "Psychoeducational groups focus on teaching skills and information; support groups emphasize shared experience and emotional support", "Psychoeducational groups address deeper psychological issues; support groups address surface-level parenting tips", "Support groups require a licensed therapist; psychoeducational groups do not"],
+    "correct_index": 1,
+    "rationale": "Psychoeducational groups primarily deliver structured content and skill-building (e.g., teaching active listening). Support/discussion groups emphasize peer sharing and emotional validation. Therapy groups address deeper psychological issues and require clinical leadership."
+  },
+  {
+    "id": "caf14_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "In Gordon's Parent Effectiveness Training (PET), 'problem ownership' refers to:",
+    "options": ["The parent taking responsibility for all family conflicts", "Determining whose feelings and needs are primarily affected by a situation to decide who owns the problem", "A legal concept about parental liability for a child's behavior", "The child acknowledging their misbehavior to the parent"],
+    "correct_index": 1,
+    "rationale": "Problem ownership in PET helps identify whether the child or parent is primarily affected. If the child's needs are frustrated, it is the child's problem; if the parent's needs are frustrated, it is the parent's problem. This guides whether active listening or I-messages are appropriate."
+  },
+  {
+    "id": "caf14_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "According to Gordon's PET model, a correctly structured I-message contains which three components?",
+    "options": ["The child's behavior, the parent's demand, and the consequence", "A description of behavior, the parent's feeling, and the tangible effect on the parent", "The child's feeling, the parent's expectation, and a proposed solution", "An observation, an interpretation, and a request for change"],
+    "correct_index": 1,
+    "rationale": "Gordon's I-message formula is: 'When [specific behavior], I feel [emotion] because [tangible effect on parent].' It avoids labeling or blaming the child and communicates the parent's genuine experience."
+  },
+  {
+    "id": "caf14_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Which of the following is the best example of a properly constructed I-message according to Gordon's PET?",
+    "options": ["'You are so irresponsible when you forget your homework.'", "'When you leave your bike in the driveway, I feel anxious because I might back over it and you could get hurt.'", "'I think you need to be more careful about your things.'", "'I feel like you never listen to anything I say.'"],
+    "correct_index": 1,
+    "rationale": "Option B follows the formula: behavior (leaving bike in driveway), feeling (anxious), tangible effect (might back over it, safety concern). Option A is a You-message with labeling. Option C is a vague demand. Option D uses 'I feel' but describes a thought/judgment rather than an emotion tied to a specific behavior and effect."
+  },
+  {
+    "id": "caf14_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "In Dreikurs' Adlerian framework, a 'natural consequence' is best described as:",
+    "options": ["A consequence the parent designs to logically relate to the misbehavior", "The direct, natural result of a child's behavior without adult intervention", "A punishment the teacher assigns for classroom disruption", "A reward withheld because the child did not complete a chore"],
+    "correct_index": 1,
+    "rationale": "Natural consequences occur without adult intervention — they are what happens naturally as a result of the child's behavior (e.g., not eating dinner means being hungry). Logical consequences are designed by adults but are connected, respectful, and reasonable."
+  },
+  {
+    "id": "caf14_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Which of the following best illustrates a logical consequence rather than a punishment?",
+    "options": ["Sending a child to their room for hitting a sibling", "Taking away a child's video games for a week because they talked back", "Requiring a child who drew on the wall to help clean it off", "Grounding a child for failing a test"],
+    "correct_index": 2,
+    "rationale": "Logical consequences are connected, respectful, and reasonable. Cleaning the wall is directly related to the behavior (drawing on it). The other options are punishments — they are power-asserting and not logically connected to the specific misbehavior."
+  },
+  {
+    "id": "caf14_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "According to Dreikurs, the key distinction between logical consequences and punishment is that punishment:",
+    "options": ["Is always more severe than a logical consequence", "Is power-asserting and not necessarily related to the misbehavior", "Involves natural outcomes without adult interference", "Is recommended only for children under age 6"],
+    "correct_index": 1,
+    "rationale": "Punishment is characterized by being an exercise of adult power and is not necessarily connected to the child's specific behavior. Logical consequences, by contrast, are related, respectful, and reasonable — they help the child understand the real-world connection between actions and outcomes."
+  },
+  {
+    "id": "caf14_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Using 'choice language' with children (e.g., 'Would you like to put on your shoes first or your coat first?') is designed primarily to:",
+    "options": ["Give children unlimited freedom to make any decision", "Build a child's sense of autonomy within acceptable limits set by the adult", "Avoid confrontation by letting children control all situations", "Replace logical consequences with positive reinforcement"],
+    "correct_index": 1,
+    "rationale": "Choice language offers two acceptable options chosen by the adult, allowing children to exercise autonomy and decision-making within boundaries the adult has already set. This reduces power struggles while respecting the child's developing independence."
+  },
+  {
+    "id": "caf14_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "In Nelsen and Lott's Positive Discipline framework, the four 'mistaken goals of behavior' in children are:",
+    "options": ["Aggression, withdrawal, defiance, and dependency", "Attention, power, revenge, and assumed inadequacy", "Lying, stealing, manipulation, and avoidance", "Anxiety, depression, impulsivity, and opposition"],
+    "correct_index": 1,
+    "rationale": "Nelsen and Lott identify four mistaken goals that drive misbehavior when a child's need for belonging and significance is unmet: attention-seeking, power struggles, revenge, and assumed inadequacy (giving up). Understanding these goals helps parents respond to the underlying need rather than the surface behavior."
+  },
+  {
+    "id": "caf14_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Glenn and Nelsen's four perceptions of capability suggest that overprotective parenting most directly undermines a child's belief that:",
+    "options": ["Adults are trustworthy and consistent authority figures", "'I am capable, I contribute, I can influence my world, and I am understood'", "Rules and boundaries are necessary for safety", "Peer relationships are more important than family relationships"],
+    "correct_index": 1,
+    "rationale": "Glenn and Nelsen identify four perceptions essential to healthy development: I am capable; I contribute meaningfully; I can influence what happens to me; and I am understood. Overprotection prevents children from experiencing challenges, thereby undermining all four perceptions and long-term resilience."
+  },
+  {
+    "id": "caf14_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Family meetings are a key strategy in positive discipline. Which of the following best describes their recommended structure and purpose?",
+    "options": ["Weekly parent-only planning sessions to establish rules for the upcoming week", "Regular whole-family gatherings for problem-solving, planning, and sharing appreciation — typically recommended for children 4 and older", "Biannual conferences between parents and school counselors", "Impromptu crisis discussions held when a child misbehaves"],
+    "correct_index": 1,
+    "rationale": "Family meetings involve all family members and serve three main purposes: solving problems collaboratively, planning fun activities, and sharing compliments or appreciations. They are generally recommended for children around age 4 and older and are held on a regular, scheduled basis."
+  },
+  {
+    "id": "caf14_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "According to Baumrind's parenting style typology, which parenting style is associated with the best outcomes for children's social competence, academic achievement, and self-esteem?",
+    "options": ["Authoritarian", "Permissive", "Authoritative", "Uninvolved"],
+    "correct_index": 2,
+    "rationale": "Authoritative parenting — characterized by high warmth, high responsiveness, and consistent structure — consistently yields the best outcomes across multiple domains including social competence, academic performance, and self-esteem. Authoritarian parenting produces compliance but lower self-esteem; permissive parenting results in poor self-regulation; uninvolved parenting is associated with the worst outcomes."
+  },
+  {
+    "id": "caf14_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "The counselor's role in parent consultation differs from the counselor's role when counseling parents primarily because consultation is:",
+    "options": ["More focused on the counselor's theoretical orientation than on parent concerns", "A non-therapeutic, collaborative process aimed at addressing the needs of a third party (the child) rather than treating the parent", "Legally required before any child can receive counseling services", "Conducted exclusively in group format rather than individually"],
+    "correct_index": 1,
+    "rationale": "In consultation, the counselor takes a collaborative, non-therapeutic stance, working with the parent as a consultee to address the child's needs. This is distinct from counseling the parent as a client, which involves a therapeutic relationship targeting the parent's own psychological concerns."
+  },
+  {
+    "id": "caf14_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "When working with parents from diverse cultural backgrounds, counselors must be careful to:",
+    "options": ["Recommend evidence-based Western parenting strategies as the universal standard", "Avoid discussing discipline entirely to prevent cultural misunderstandings", "Recognize that many Western parenting norms may not apply cross-culturally and explore the family's own cultural framework", "Defer all parenting guidance to teachers who know the child better"],
+    "correct_index": 2,
+    "rationale": "Cultural competence requires that counselors avoid imposing Western parenting norms and instead explore the family's cultural values and beliefs about child-rearing. What is considered 'appropriate' parenting varies significantly across cultures, and effective consultation begins with understanding the family's own framework."
+  },
+  {
+    "id": "caf14_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "When a parent shows resistance during consultation, the most effective counselor response is to:",
+    "options": ["Confront the parent directly about their defensiveness to prevent enabling behavior", "Refer the parent to a therapist since resistance indicates deeper pathology", "Avoid a power struggle by exploring the parent's concerns, normalizing ambivalence, and collaborating on solutions", "Terminate consultation and work only with the child"],
+    "correct_index": 2,
+    "rationale": "Resistance in consultation is common and often reflects fear, previous negative experiences, or feeling judged. Counselors should respond with empathy, avoid power struggles, and use collaborative rather than prescriptive approaches to reduce defensiveness and build alliance."
+  },
+  {
+    "id": "caf14_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Regarding informed consent when counseling a minor, parents generally have the right to:",
+    "options": ["Attend every counseling session and review all session notes", "Know that their child is receiving services, the general nature of those services, and to consent to treatment", "Access verbatim transcripts of everything their child discloses", "Veto any therapeutic technique the counselor uses"],
+    "correct_index": 1,
+    "rationale": "Parents have the legal right to consent to treatment for their minor children and to know the general nature of services. However, the specific content of a minor's disclosures is typically protected under confidentiality to preserve the therapeutic relationship, unless safety concerns arise."
+  },
+  {
+    "id": "caf14_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "In Adlerian theory, 'encouragement' is preferred over 'praise' because:",
+    "options": ["Praise is too time-consuming for busy parents to deliver consistently", "Encouragement builds the child's internal motivation and sense of capability; praise creates dependence on external evaluation and approval", "Praise is associated with permissive parenting and should be avoided entirely", "Encouragement involves tangible rewards while praise is only verbal"],
+    "correct_index": 1,
+    "rationale": "From an Adlerian perspective, praise (e.g., 'Good job!') evaluates the child and creates dependence on adult approval. Encouragement (e.g., 'You worked really hard on that') acknowledges effort and builds intrinsic motivation and self-confidence independent of adult judgment."
+  },
+  {
+    "id": "caf14_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 14: Working with Parents",
+    "question": "Daniel Hughes' PACE model recommends that caregivers and counselors adopt an attitude that is Playful, Accepting, Curious, and Empathic when working with children. The 'Accepting' component specifically means:",
+    "options": ["Approving of all the child's behaviors without setting limits", "Accepting the child's inner life — thoughts, feelings, intentions — even when behavior must be limited", "Allowing children to make all decisions about their own treatment", "Accepting that some children cannot change their behavior"],
+    "correct_index": 1,
+    "rationale": "In PACE, 'Accepting' refers to accepting the child's inner experience (feelings, thoughts, wishes) unconditionally, while still being willing to set limits on behavior. This communicates to the child that they are valued as a person even when specific behaviors are addressed."
+  }
+]

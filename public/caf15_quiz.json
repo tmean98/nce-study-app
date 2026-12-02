@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf15_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "Which family systems concept holds that the family as a whole is greater than the sum of its individual members?",
+    "options": ["Equifinality", "Nonsummativity", "Circular causality", "Homeostasis"],
+    "correct_index": 1,
+    "rationale": "Nonsummativity is the systems principle stating that the family unit cannot be understood simply by adding up the characteristics of individual members — the interactions and relationships create properties that transcend the individuals."
+  },
+  {
+    "id": "caf15_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "In Bowen's family systems theory, the degree to which a person can maintain a sense of self while remaining emotionally connected to the family is called:",
+    "options": ["Emotional cutoff", "Sibling position", "Differentiation of self", "Societal emotional process"],
+    "correct_index": 2,
+    "rationale": "Differentiation of self refers to the capacity to remain a distinct individual — thinking and acting for oneself — while still staying emotionally connected to the family of origin. Low differentiation leads to fusion and anxiety-driven reactivity."
+  },
+  {
+    "id": "caf15_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "A school counselor notices that two parents keep pulling her into their marital conflict and asking her to take sides regarding their child. According to Bowen, the counselor should be most concerned about:",
+    "options": ["Enmeshment", "Triangulation", "Emotional cutoff", "Family projection process"],
+    "correct_index": 1,
+    "rationale": "Triangulation occurs when two people in conflict draw in a third party to stabilize the dyadic tension. Counselors must remain differentiated and avoid being triangulated into the family system to remain effective."
+  },
+  {
+    "id": "caf15_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "In Minuchin's structural family therapy, boundaries that are overly rigid and allow little communication or support between subsystems are described as:",
+    "options": ["Diffuse", "Enmeshed", "Clear", "Disengaged"],
+    "correct_index": 3,
+    "rationale": "Disengaged boundaries (also called rigid boundaries) are excessively firm, limiting closeness and communication between subsystems. This often results in emotional distance and lack of support among family members."
+  },
+  {
+    "id": "caf15_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "Which of the following best describes the structural family therapy technique of enactment?",
+    "options": ["The counselor assigns a paradoxical homework directive to the family", "The counselor has family members re-enact a problematic interaction in session so the therapist can observe and intervene", "The counselor draws a genogram to map family relationships across generations", "The counselor externalizes the problem by giving it a name"],
+    "correct_index": 1,
+    "rationale": "Enactment is a structural technique in which the therapist directs family members to demonstrate or re-enact a conflict or interaction pattern in the session. This allows the therapist to observe the structure directly and intervene to restructure it."
+  },
+  {
+    "id": "caf15_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "According to Carter and McGoldrick's family life cycle model, which stage involves the primary task of accepting a multitude of exits and entries into the family system as children launch and parents age?",
+    "options": ["Families with adolescents", "Launching children and moving on", "Families in later life", "Joining of families through marriage"],
+    "correct_index": 2,
+    "rationale": "In the 'families in later life' stage, the key tasks include adjusting to retirement, dealing with the death of a spouse, and accepting the shifting of generational roles as the family system continues to change."
+  },
+  {
+    "id": "caf15_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "In strategic family therapy, 'prescribing the symptom' is an example of which broader therapeutic strategy?",
+    "options": ["Reframing", "Enactment", "Paradoxical intervention", "Externalizing"],
+    "correct_index": 2,
+    "rationale": "Prescribing the symptom — intentionally directing the client to perform the problematic behavior — is a paradoxical intervention. It is paradoxical because compliance with the directive undermines the involuntary nature of the symptom, often reducing it."
+  },
+  {
+    "id": "caf15_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "Virginia Satir identified five communication stances. Which stance involves taking responsibility for everyone's feelings and trying to please others at the expense of one's own needs?",
+    "options": ["Blaming", "Super-reasonable", "Placating", "Irrelevant"],
+    "correct_index": 2,
+    "rationale": "The placating stance involves self-sacrificing appeasement — the person agrees with everyone, apologizes constantly, and subordinates personal needs to avoid conflict. Satir viewed this as a low-self-worth coping pattern."
+  },
+  {
+    "id": "caf15_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "In narrative family therapy developed by White and Epston, 'externalizing the problem' refers to:",
+    "options": ["Assigning the problem to a specific family member who is the identified patient", "Separating the problem from the person's identity so the family can unite against it", "Bringing the problem out of the unconscious through storytelling", "Reframing the problem as a communication pattern rather than an individual trait"],
+    "correct_index": 1,
+    "rationale": "Externalizing separates the person from the problem — for example, referring to 'the anger' rather than 'you are angry.' This positions the family as a team that can work together against the externalized problem rather than blaming an individual."
+  },
+  {
+    "id": "caf15_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "A family comes to counseling because their teenager is acting out. The parents insist nothing has changed, but the counselor learns the family recently moved to a new city. The family's resistance to acknowledging this stressor is best explained by which systems concept?",
+    "options": ["Equifinality", "Nonsummativity", "Homeostasis", "Multigenerational transmission"],
+    "correct_index": 2,
+    "rationale": "Homeostasis describes the family system's tendency to maintain stability and resist change, even when change is necessary. Families often minimize or deny stressors to preserve the familiar equilibrium."
+  },
+  {
+    "id": "caf15_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "Which of the following best distinguishes circular causality from linear causality in understanding family problems?",
+    "options": ["Linear causality sees problems as maintained by recurring interaction loops; circular causality identifies a single root cause", "Circular causality views behavior as mutually influencing in ongoing loops; linear causality assigns a single cause-and-effect sequence", "Circular causality is used in structural therapy; linear causality is used in Bowenian therapy", "Linear causality is culturally inclusive; circular causality applies only to Western families"],
+    "correct_index": 1,
+    "rationale": "Circular causality, the hallmark of systems thinking, holds that behaviors mutually influence each other in recursive loops with no single starting point. Linear causality (the medical/individual model) assumes a straight A-causes-B relationship."
+  },
+  {
+    "id": "caf15_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "According to Bowen, the multigenerational transmission process refers to:",
+    "options": ["The way societal anxiety is transmitted into family systems through news and culture", "The process by which parents project differentiation problems onto the most emotionally reactive child", "The gradual transmission of low differentiation levels across multiple generations of a family", "The tendency of families to repeat the same communication patterns in each new generation"],
+    "correct_index": 2,
+    "rationale": "Multigenerational transmission is Bowen's concept that lower levels of differentiation are progressively passed from parents to children over generations. The child with the most undifferentiated connection to the family receives and transmits the lowest level of differentiation."
+  },
+  {
+    "id": "caf15_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "In the school setting, the most appropriate role for a school counselor doing family work is best described as:",
+    "options": ["Primary family therapist addressing deep systemic dysfunction", "Educator and consultant who makes home-school connections and refers when needed", "Neutral mediator who facilitates family court-ordered sessions", "Diagnostic specialist who assesses family pathology for IEP teams"],
+    "correct_index": 1,
+    "rationale": "School counselors are not trained family therapists and should not conduct formal family therapy. Their role is as educator and consultant — strengthening home-school connections, providing psychoeducation, and making appropriate referrals when deeper family work is needed."
+  },
+  {
+    "id": "caf15_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "A key ethical challenge unique to family therapy — compared to individual therapy — is:",
+    "options": ["Obtaining informed consent from minors", "Determining who the client is when the system's interests conflict with an individual member's interests", "Using evidence-based treatments with diverse populations", "Maintaining confidentiality in a school-based setting"],
+    "correct_index": 1,
+    "rationale": "In family therapy, the 'client' is the system, but individual members have their own competing interests. This creates unique ethical tensions around confidentiality, secrets, and whose welfare takes priority, especially when a child's needs conflict with the family's goals."
+  },
+  {
+    "id": "caf15_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "When working with divorcing families, a counselor's most important responsibility regarding the children involved is to:",
+    "options": ["Help the children choose which parent to live with", "Advocate for the parent who appears more psychologically stable", "Maintain neutrality and help children avoid being caught in loyalty conflicts", "Encourage children to express negative feelings about the absent parent"],
+    "correct_index": 2,
+    "rationale": "Children in divorcing families are especially vulnerable to loyalty conflicts. The counselor's role is to remain neutral and to help protect children from being triangulated into parental conflict, while supporting their adjustment."
+  },
+  {
+    "id": "caf15_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "Which of the following is a common challenge specific to blended or stepfamily counseling?",
+    "options": ["Overly clear subsystem boundaries", "High levels of differentiation among step-parents", "Role ambiguity and unrealistic expectations about family cohesion", "Excessive emotional cutoff between biological parents"],
+    "correct_index": 2,
+    "rationale": "Blended families frequently struggle with role ambiguity (e.g., what authority does a stepparent have?), boundary confusion between households, and the unrealistic expectation that the stepfamily will quickly bond like a nuclear family."
+  },
+  {
+    "id": "caf15_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "A genogram used in family counseling should minimally include how many generations?",
+    "options": ["One", "Two", "Three", "Four"],
+    "correct_index": 2,
+    "rationale": "A standard clinical genogram maps at least three generations of a family. This allows the counselor to identify multigenerational patterns, triangles, emotional cutoffs, and relationship dynamics that influence the presenting problem."
+  },
+  {
+    "id": "caf15_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "Which of the following scenarios would most clearly indicate that individual counseling for a child is preferable to family counseling?",
+    "options": ["The child is acting out in response to a recent parental divorce", "The parents refuse to participate and the child needs immediate support for trauma", "The teacher reports a change in the child's behavior over the past month", "The family is experiencing a normative life-cycle transition"],
+    "correct_index": 1,
+    "rationale": "When parents are unwilling or unable to participate and the child is in immediate need — such as processing trauma — individual counseling is indicated. Family counseling requires the engagement of the system; without it, individual intervention is the more appropriate modality."
+  },
+  {
+    "id": "caf15_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "A counselor working with a family from a collectivist cultural background should be most aware of which potential pitfall?",
+    "options": ["Using a genogram, which is not appropriate for non-Western families", "Imposing Western norms of individuation and autonomy that may conflict with cultural values of interdependence and filial piety", "Applying structural family therapy, which was designed exclusively for European-American families", "Avoiding any discussion of hierarchy, which is culturally inappropriate in collectivist contexts"],
+    "correct_index": 1,
+    "rationale": "Many family therapy models were developed from Western, individualistic frameworks. Counselors must be careful not to pathologize cultural values such as collectivism, interdependence, deference to elders, or filial piety, which may look like enmeshment or low differentiation through a Western lens."
+  },
+  {
+    "id": "caf15_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "question": "The concept of equifinality in family systems theory means that:",
+    "options": ["All families ultimately arrive at the same level of dysfunction without intervention", "The same outcome can be reached through many different pathways or starting points", "Families tend to return to the same equilibrium state after a disruption", "The end goal of family therapy is equivalent across all theoretical approaches"],
+    "correct_index": 1,
+    "rationale": "Equifinality is the systems principle that the same end state can be reached from different initial conditions and through different paths. It counters deterministic thinking and suggests that families are not locked into a single causal path toward any given outcome."
+  }
+]

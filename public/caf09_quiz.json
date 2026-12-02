@@ -1,0 +1,282 @@
+[
+  {
+    "id": "caf09_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "What is the recommended first step before a counselor attempts to address cultural differences with a client?",
+    "options": [
+      "Review the client's cultural background using ethnographic research",
+      "Examine your own biases first — identifying blind spots before making a plan",
+      "Refer the client to a counselor who shares their cultural background",
+      "Complete a formal cultural assessment battery with standardized instruments"
+    ],
+    "correct_index": 1,
+    "rationale": "The first step is 'Examine bias first — blind spots, then a plan.' Self-examination precedes any cultural intervention. Counselors who do not examine their own biases risk imposing their worldview on clients rather than engaging in genuine cultural responsiveness."
+  },
+  {
+    "id": "caf09_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Berry's (1997) acculturation framework identifies four strategies based on two axes. Which strategy involves maintaining one's heritage culture while ALSO engaging with the dominant culture?",
+    "options": [
+      "Assimilation",
+      "Separation",
+      "Integration",
+      "Marginalization"
+    ],
+    "correct_index": 2,
+    "rationale": "Berry's model: Integration = heritage kept + dominant engaged (bicultural). Assimilation = heritage released + dominant engaged. Separation = heritage kept + dominant avoided. Marginalization = neither available or chosen (most stressful). Integration is generally associated with the best psychosocial outcomes."
+  },
+  {
+    "id": "caf09_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "An 'acculturation gap' occurs when immigrant children and their parents acculturate at different rates. Which direction does this gap typically run?",
+    "options": [
+      "Parents acculturate faster than children; children may feel left behind culturally",
+      "Children adapt to the dominant culture faster than parents; this can create family conflict and role confusion",
+      "Both generations acculturate at the same rate; gaps only occur in second-generation families",
+      "The gap disappears within one year of immigration according to research"
+    ],
+    "correct_index": 1,
+    "rationale": "Children often adapt faster than parents. This creates the acculturation gap — children quickly adopt dominant culture norms while parents maintain heritage norms more strongly. Clinically this produces intergenerational conflict, parentification, and loyalty conflicts."
+  },
+  {
+    "id": "caf09_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Language brokering refers to which phenomenon common in immigrant families, and what dual experience does it produce for children?",
+    "options": [
+      "A formal school program that teaches heritage language maintenance alongside English",
+      "When children serve as translators/interpreters for their parents, producing both pride and premature adult role burden",
+      "A bilingual education model where instruction is split between two languages equally",
+      "When parents translate dominant-culture norms into heritage cultural frameworks for their children"
+    ],
+    "correct_index": 1,
+    "rationale": "Language brokering (interpreting for parents) produces 'pride and adult roles at once.' Children feel empowered by their linguistic skill but also carry the stress of adult decisions inappropriate for their developmental stage. Counselors should use professional interpreters for school-related communications — not children."
+  },
+  {
+    "id": "caf09_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Which counselor response represents an 'integrated/congruent' level of broaching with an immigrant adolescent who interprets for her father and cares for siblings?",
+    "options": [
+      "\"Is there anything about your culture I should know? Okay. So, about your grades.\" (then moves on)",
+      "\"Let's stick to what we can control, your grades and your schedule. Culture doesn't really need to come into it.\"",
+      "\"You mentioned interpreting for your dad and watching your brothers. How does your family think about who helps, and how does that fit with what you want?\"",
+      "\"In your culture the oldest daughter usually cares for siblings, right? So that's probably what's going on.\""
+    ],
+    "correct_index": 2,
+    "rationale": "The 'integrated/congruent' level weaves culture into the conversation authentically and without assumption. Option A is 'isolating' (token check-in then drops it). Option B is 'continuing/incongruent' (culture excluded). Option D is 'infusing' gone wrong — harmful stereotyping."
+  },
+  {
+    "id": "caf09_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "The broaching statement 'Some parts of your life are different from mine. I'd like to understand how your family, your culture, and faith shape what's going on. What feels important for me to know?' reflects which three principles?",
+    "options": [
+      "Assess, intervene, evaluate",
+      "Open the door early, return to it over time, treat it as a stance not a checkbox",
+      "Name the difference, make an interpretation, provide psychoeducation",
+      "Establish rapport, conduct a genogram, refer to a cultural consultant"
+    ],
+    "correct_index": 1,
+    "rationale": "Three broaching principles: (1) Open the door early — kids rarely raise culture first; (2) Return to it — a stance, not a checkbox; (3) Examine your bias first. The sample statement exemplifies opening the door by naming cultural difference without assumption and inviting the client to define what matters."
+  },
+  {
+    "id": "caf09_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Which of the following accurately describes the content areas covered in Chapter 9 on diverse backgrounds and culture?",
+    "options": [
+      "Only racial identity development models for Black adolescents",
+      "A diverse nation, examining counselor bias, acculturation, ethnically diverse children, immigrants, gender, spirituality/religion, and counseling interventions",
+      "LGBTQ+ youth counseling exclusively, with a focus on family acceptance",
+      "Poverty and achievement gap research with no coverage of immigration"
+    ],
+    "correct_index": 1,
+    "rationale": "Chapter 9 covers: A Diverse Nation, Examining Counselor Bias, Acculturation and Ethnic Identity Formation, Ethnically Diverse Children and Adolescents, Immigrants, Gender, Spirituality and Religion, and Counseling Interventions with Diverse Youth. It is comprehensive, covering multiple dimensions of diversity."
+  },
+  {
+    "id": "caf09_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "What does the evidence indicate about family acceptance for transgender and gender-diverse youth, and what guidance applies to pronoun use?",
+    "options": [
+      "Family acceptance has minimal impact; pronoun use is a personal preference of the counselor",
+      "Family acceptance is a significant protective factor; counselors should use names and pronouns as shared by the youth, treating name/pronoun as the youth's choice over assignment",
+      "Family non-acceptance strengthens youth resilience through adversity; pronouns should follow legal documents",
+      "Family acceptance only matters for cisgender youth; gender-diverse youth do not benefit significantly"
+    ],
+    "correct_index": 1,
+    "rationale": "Research consistently shows family acceptance is a major protective factor against suicide, depression, and homelessness in LGBTQ+ youth. Counselors use names and pronouns the youth shares — 'choice over assignment.' About 300,000 US youth ages 13-17 identify as transgender (Williams Institute, 2022)."
+  },
+  {
+    "id": "caf09_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "When working with immigrant youth, which three clinical guidelines are specifically recommended?",
+    "options": [
+      "Ask about documentation status; use the child as interpreter; focus only on academic concerns",
+      "Never ask about immigration status; use professional interpreters (not the child); recognize that stress and loss are nearly always present",
+      "Refer immediately to immigration attorneys; avoid discussing family separation; use simplified English only",
+      "Confirm legal residency before providing services; prioritize language acquisition over mental health needs"
+    ],
+    "correct_index": 1,
+    "rationale": "Three guidelines for immigrant youth: (1) Stress and loss are nearly always present; (2) Never ask about immigration status; (3) Use professional interpreters, not children. These protect the therapeutic relationship, avoid harm, and recognize the near-universal trauma context of immigration."
+  },
+  {
+    "id": "caf09_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Berry's acculturation strategy of 'marginalization' is associated with which outcome, and what circumstance produces it?",
+    "options": [
+      "The best psychosocial adjustment; it results from fully adopting the dominant culture",
+      "The most stressful outcome; it occurs when neither the heritage culture nor the dominant culture is available or chosen",
+      "Moderate adjustment; it reflects temporary stress during the transition period",
+      "High self-esteem; marginalized individuals benefit from independence from both cultural systems"
+    ],
+    "correct_index": 1,
+    "rationale": "In Berry's model, marginalization — where neither the heritage nor dominant culture is available or chosen — is associated with the poorest psychosocial outcomes, including highest levels of acculturative stress, identity confusion, and mental health problems."
+  },
+  {
+    "id": "caf09_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Which of the following is NOT listed among the culturally responsive intervention modalities for use with diverse youth?",
+    "options": [
+      "Creative arts and music",
+      "Play therapy",
+      "Cognitive processing therapy (CPT)",
+      "Storytelling and bibliotherapy"
+    ],
+    "correct_index": 2,
+    "rationale": "The culturally responsive interventions listed are: (1) Creative arts, (2) Music, (3) Technology, (4) Play therapy, (5) Storytelling and bibliotherapy, (6) Phototherapy. The principle is 'Invite the family's own healing practices into the room.' CPT is an evidence-based trauma treatment but is NOT on this specific list."
+  },
+  {
+    "id": "caf09_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Which of the following counselor behaviors represents an 'avoidant' level on the broaching continuum?",
+    "options": [
+      "Asking about family caregiving roles and how they conflict with the client's personal goals",
+      "Acknowledging cultural difference exists and inviting the client to define what matters",
+      "Moving on after a brief cultural question without integrating the answer into the session",
+      "Assuming the client's situation is explained by ethnic/cultural norms without asking"
+    ],
+    "correct_index": 2,
+    "rationale": "On the broaching continuum, 'isolating' is when culture is briefly acknowledged then dropped — which matches option C. Full avoidance means never raising it at all. Option D (assuming based on ethnicity) represents the 'infusing' end gone wrong — harmful stereotyping. Option A is integrated/congruent broaching."
+  },
+  {
+    "id": "caf09_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "When addressing spirituality and religion in counseling with diverse youth, which three principles apply?",
+    "options": [
+      "Assess religious affiliation at intake, recommend religiously congruent therapists, avoid secular interventions",
+      "Never assume the client's beliefs, learn and accommodate their actual beliefs, recognize that family members may hold different beliefs from each other",
+      "Encourage spiritual development as a universal protective factor, use prayer in sessions if requested, refer to chaplains for religious concerns",
+      "Separate spirituality from clinical work, treat religion as a cultural artifact only, focus exclusively on evidence-based secular interventions"
+    ],
+    "correct_index": 1,
+    "rationale": "Three principles for spirituality and religion: 'Never assume · learn and accommodate · family members may differ.' This reflects cultural humility — not assuming beliefs based on ethnic or religious background, actively learning the client's specific beliefs, and recognizing intra-family diversity in faith practices."
+  },
+  {
+    "id": "caf09_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Berry's acculturation strategy of 'separation' describes which combination of heritage culture maintenance and dominant culture engagement?",
+    "options": [
+      "Heritage released; dominant engaged",
+      "Heritage kept; dominant engaged",
+      "Heritage kept; dominant avoided",
+      "Neither heritage nor dominant available"
+    ],
+    "correct_index": 2,
+    "rationale": "In Berry's framework: Separation = heritage kept AND dominant culture avoided (e.g., living only within one's ethnic community with minimal contact with the dominant culture). This is distinct from Integration (heritage kept AND dominant engaged) and Assimilation (heritage released, dominant engaged)."
+  },
+  {
+    "id": "caf09_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Approximately how many US youth ages 13 to 17 identify as transgender, according to the Williams Institute (2022)?",
+    "options": [
+      "30,000",
+      "300,000",
+      "3,000,000",
+      "30,000,000"
+    ],
+    "correct_index": 1,
+    "rationale": "About 300,000 US youth ages 13 to 17 identify as transgender (Williams Institute, 2022). This statistic contextualizes the clinical significance of gender-affirming counseling competence for child and adolescent counselors."
+  },
+  {
+    "id": "caf09_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "A counselor meets with a 14-year-old African American student referred for 'attitude problems.' Before forming any clinical hypotheses, the most culturally competent first action is:",
+    "options": [
+      "Administer a standardized personality inventory to rule out conduct disorder",
+      "Examine personal biases and blind spots about race, discipline, and 'attitude' before meeting with the student",
+      "Call the referring teacher back for more details about the specific behaviors",
+      "Review the student's academic records to establish a baseline of performance"
+    ],
+    "correct_index": 1,
+    "rationale": "The broaching framework is explicit: 'Examine bias first — blind spots, then a plan.' The term 'attitude' used in referrals is often racially coded language. Research on disproportionality shows African American students are over-referred for subjective behavioral concerns. Self-examination is the clinically and ethically mandated first step."
+  },
+  {
+    "id": "caf09_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "What is the primary clinical risk of a counselor positioning themselves at the 'infusing' extreme of the broaching continuum in a harmful way?",
+    "options": [
+      "The counselor becomes too involved in the client's cultural community and loses professional boundaries",
+      "The counselor makes assumptions or generalizations about the client based on cultural group membership, overriding the client's individual experience",
+      "The counselor spends so much time on culture that core presenting problems are never addressed",
+      "The counselor inadvertently discloses too much personal cultural information"
+    ],
+    "correct_index": 1,
+    "rationale": "Harmful infusing looks like: 'In [your culture] the oldest daughter usually cares for the siblings, right? So that's probably what's going on.' This is cultural stereotyping — assuming the individual's experience is explained by group-level generalizations. Ethical 'infusing' invites cultural content without assuming its content."
+  },
+  {
+    "id": "caf09_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "Which of the following best describes a collectivist orientation that counselors must understand when working with many immigrant and ethnic minority families?",
+    "options": [
+      "Individual autonomy, personal goals, and self-expression are primary values; family defers to the individual",
+      "Group harmony, family interdependence, and fulfilling relational obligations take priority over individual desires",
+      "Religious community membership supersedes both individual and family considerations",
+      "Economic self-sufficiency is the primary cultural value across all collectivist groups"
+    ],
+    "correct_index": 1,
+    "rationale": "Collectivist cultures (common in many Latin American, Asian, Middle Eastern, and African cultural contexts) prioritize group harmony, family interdependence, and relational obligations over individual autonomy. Western counseling models developed around individualist values may be misaligned with collectivist clients."
+  },
+  {
+    "id": "caf09_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "The guideline 'Invite the family's own healing practices into the room' reflects which foundational principle of culturally responsive counseling?",
+    "options": [
+      "The counselor's theoretical orientation should supersede cultural practices if they are not evidence-based",
+      "Cultural resources, healing traditions, and community practices are legitimate therapeutic assets, not obstacles to formal treatment",
+      "Family therapy should replace individual counseling for all clients from collectivist cultures",
+      "Counselors should only use interventions validated in the client's specific cultural group"
+    ],
+    "correct_index": 1,
+    "rationale": "Inviting the family's own healing practices honors indigenous knowledge, cultural strengths, and community resources as therapeutically valid. This reflects cultural humility and strength-based practice. It is distinct from requiring RCT-level evidence for every culturally specific practice."
+  },
+  {
+    "id": "caf09_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 9: Diverse Backgrounds & Culture",
+    "question": "When a counselor says 'I'd like to ask the school about after-school care for your brothers, and the clinic about interpreters for your dad, so this isn't all on you' — this response best represents which level of broaching?",
+    "options": [
+      "Avoidant — the counselor is avoiding the cultural content by focusing on logistics",
+      "Isolating — the counselor briefly acknowledges culture then moves to concrete tasks",
+      "Integrated/congruent — culture is woven into advocacy actions that address systemic burdens",
+      "Infusing — the counselor is overstepping by involving community agencies without consent"
+    ],
+    "correct_index": 2,
+    "rationale": "This response is 'Integrated/congruent' on the broaching continuum. It takes cultural context (immigration, language brokering, sibling care roles) and translates it into concrete systemic advocacy — removing structural burdens rather than just discussing them. This is both culturally responsive and action-oriented."
+  }
+]

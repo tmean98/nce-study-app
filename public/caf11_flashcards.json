@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf11_f01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "How is 'at-risk' defined, and who coined the definition?",
+    "back": "'At risk' is defined as 'a likely future negative outcome that can be anticipated without intervention' (McWhirter et al., 2017). The definition emphasizes anticipation and preventability — 'at risk' is not a fixed trait but a dynamic status that early intervention can change.",
+    "difficulty": "easy",
+    "confusable_with": "Clinical diagnoses such as conduct disorder or PTSD, which are present-state descriptors. 'At risk' is prospective and prevention-oriented; it does not require a diagnosis."
+  },
+  {
+    "id": "caf11_f02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "Name the four groups identified as particularly vulnerable and underserved in at-risk populations.",
+    "back": "1. Youth of color. 2. LGBTQIA+ youth. 3. Youth with disabilities. 4. First-generation youth. These groups face compounding disadvantages — systemic racism, minority stress, ableism, and acculturation stress — that amplify the effect of environmental risk factors.",
+    "difficulty": "easy",
+    "confusable_with": "Environmental/societal risk factors (poverty, abuse, etc.). The vulnerable groups listed are identities that increase exposure to those environmental risks, not the risks themselves."
+  },
+  {
+    "id": "caf11_f03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the mandated reporting threshold under Washington State RCW 26.44.030?",
+    "back": "Reasonable cause to believe a child was abused or neglected. This is intentionally a low threshold — certainty, proof, or direct observation is not required. Counselors who meet this threshold MUST report; it is not discretionary.",
+    "difficulty": "easy",
+    "confusable_with": "The threshold for duty-to-protect (Tarasoff), which requires an identifiable, serious, and imminent threat. Mandated reporting for child abuse requires only reasonable suspicion, not certainty."
+  },
+  {
+    "id": "caf11_f04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the reporting timeline, where do you report, and what happens if you knowingly do not report in Washington State?",
+    "back": "Timeline: First opportunity; no later than 48 hours (RCW 26.44.030). Where: DCYF intake (866.363.4276) or law enforcement. Consequence of knowing failure to report: gross misdemeanor criminal charge (RCW 26.44.080). Protection for good-faith reporters: immunity from liability (RCW 26.44.060).",
+    "difficulty": "hard",
+    "confusable_with": "Federal HIPAA timelines or generic ethics violation procedures. These are Washington-specific statutory requirements with criminal, not just professional, consequences for non-compliance."
+  },
+  {
+    "id": "caf11_f05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What are the four types of child abuse/neglect and how is each defined?",
+    "back": "1. Physical abuse — nonaccidental injury; explanations don't fit the injury or developmental level. 2. Sexual abuse — any sexual contact or exploitation; knowledge/behavior beyond developmental level. 3. Emotional abuse — persistent rejection, threats, or terrorizing; often co-occurs with other types. 4. Neglect — basic needs, medical care, or supervision not met; judged by age and capacity, duration, access to help, and harm or risk of harm.",
+    "difficulty": "medium",
+    "confusable_with": "Distinguishing emotional abuse from neglect. Emotional abuse involves active harm (terrorizing, rejection); neglect involves failure to provide (basic needs, supervision). Both can co-occur."
+  },
+  {
+    "id": "caf11_f06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What are the four factors used to judge whether neglect has occurred?",
+    "back": "1. Age and capacity of the child. 2. Duration and pattern (ongoing vs. one-time). 3. Access to help (did the caregiver have resources?). 4. Harm or risk of harm. These factors prevent both over-reporting (pathologizing poverty) and under-reporting (dismissing genuine danger).",
+    "difficulty": "hard",
+    "confusable_with": "Physical abuse criteria. Neglect is judged by omission (failure to meet needs) evaluated contextually; physical abuse is judged by commission (nonaccidental injury) and developmental incongruence."
+  },
+  {
+    "id": "caf11_f07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the five-step mandated reporting process?",
+    "back": "1. Safety now — is the child safe tonight? 2. Listen — do not investigate or lead. 3. Document — the child's exact words. 4. Report — call DCYF; consult as you go. 5. Follow up — record the call; tend the relationship. What to tell the child: 'Thank you for telling me. It's my job to get help to keep kids safe. I'll tell you before I tell anyone.'",
+    "difficulty": "medium",
+    "confusable_with": "Suicide intervention steps. The reporting process ends with follow-up and relationship repair; suicide response includes safety planning and means restriction."
+  },
+  {
+    "id": "caf11_f08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "Under Washington State RCW 71.34.530, what is the minimum age for a minor to consent to outpatient mental health treatment without parental consent?",
+    "back": "Age 13. Adolescents 13 and older may consent to outpatient mental health care in Washington State. A 14-year-old who self-refers for counseling may legally consent to and receive services without parental knowledge or consent.",
+    "difficulty": "medium",
+    "confusable_with": "The age of majority (18) or other state laws. Some students assume parental consent is always required for minors; RCW 71.34.530 is Washington's specific exception for outpatient MH at age 13+."
+  },
+  {
+    "id": "caf11_f09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the difference between consent and assent in working with minor clients?",
+    "back": "Consent is a legal act: caregivers provide legal consent for treatment of their minor children (required when the minor is under 13 in WA). Assent is a clinical/ethical practice: the counselor explains treatment to the child in age-appropriate language and gains their willing participation, even though it is not legally binding. Both are important; assent respects the child's dignity.",
+    "difficulty": "medium",
+    "confusable_with": "Using consent and assent interchangeably. Legally, only the caregiver's signature is 'consent.' Assent is ethical best practice that acknowledges the child as an active participant."
+  },
+  {
+    "id": "caf11_f10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the clinically correct language to explain confidentiality limits to a child at the start of counseling?",
+    "back": "'Most of what we talk about stays between us. If I hear that someone is hurting you, you're hurting yourself, or you might hurt someone, I can't keep that secret. I'll tell you before I tell anyone.' This language is honest, non-alarming, developmentally accessible, and maintains the therapeutic alliance by promising transparency.",
+    "difficulty": "easy",
+    "confusable_with": "Adult-level legal disclosures. With minors, confidentiality limits must be explained in plain language and include the promise to tell the child first."
+  },
+  {
+    "id": "caf11_f11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What are the warning signs of youth suicide?",
+    "back": "Talk of death or being a burden to others; hopelessness; withdrawal from friends; giving away belongings; sudden calm after a period of distress; increased substance use. The sudden calm sign is frequently missed — it can indicate the person has made a decision and feels relief.",
+    "difficulty": "medium",
+    "confusable_with": "Warning signs of non-suicidal self-injury (NSSI). Hopelessness, giving away belongings, and 'sudden calm' are more specific to suicidal intent than to NSSI."
+  },
+  {
+    "id": "caf11_f12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the five-step suicide assessment and response protocol?",
+    "back": "1. Ask directly (asking does not plant the idea). 2. Screen using the ASQ (ages 10–24). 3. Safety plan — built with the youth, not imposed. 4. Reduce access — lethal means counseling with caregivers. 5. Follow up — contact within days; coordinate care. Crisis resource: 988 Suicide and Crisis Lifeline, call or text, 24/7.",
+    "difficulty": "hard",
+    "confusable_with": "The mandated reporting process (also 5 steps). Suicide response includes means restriction and safety planning; mandated reporting focuses on documentation and DCYF contact."
+  },
+  {
+    "id": "caf11_f13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What does 'lethal means counseling' involve in suicide prevention, and who is it directed at?",
+    "back": "Lethal means counseling is directed at caregivers (not the youth alone) and involves a collaborative conversation about reducing the suicidal youth's access to highly lethal means — especially firearms and medications. Research shows means restriction is one of the most effective suicide prevention strategies because suicidal crises are often brief and impulsive.",
+    "difficulty": "hard",
+    "confusable_with": "Safety planning with the youth. Safety planning is built with the client and focuses on coping strategies; means counseling is a separate caregiver-directed conversation about securing or removing lethal items."
+  },
+  {
+    "id": "caf11_f14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What does the evidence say about directly asking a youth if they are thinking about suicide?",
+    "back": "Asking directly does NOT plant the idea of suicide. Direct questioning is both safe and necessary — avoiding the question out of fear of suggestion leaves risk unassessed and potentially increases danger.",
+    "difficulty": "easy",
+    "confusable_with": "The 'contagion effect' in suicide postvention (where irresponsible media coverage can increase rates). The contagion concern applies to media portrayal, not to clinical direct questioning."
+  },
+  {
+    "id": "caf11_f15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the ASQ, and what age range is it designed for?",
+    "back": "The ASQ (Ask Suicide-Screening Questions) is a brief 4-item validated tool developed by NIMH for suicide risk screening in clinical and school settings, designed for ages 10 to 24. A positive screen triggers a full suicide risk assessment.",
+    "difficulty": "medium",
+    "confusable_with": "The Columbia Suicide Severity Rating Scale (C-SSRS), which is a more detailed assessment tool used after screening. The ASQ is a brief screen; the C-SSRS is a comprehensive assessment."
+  },
+  {
+    "id": "caf11_f16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What are the three approaches to working with at-risk youth described in the chapter?",
+    "back": "1. Strengths-based — names qualities that often go unrecognized in both youth and family, reframing the client's story. 2. Integrated care — behavioral health blended with primary and specialty medical care. 3. Mindfulness-based — builds wellness and self-regulation, reducing impulsivity and emotional reactivity. Framework: Early assessment → Prevention → Intervention → Social advocacy.",
+    "difficulty": "medium",
+    "confusable_with": "TF-CBT components from Chapter 10. The at-risk framework approaches are broader orientations (not treatment protocols); TF-CBT is a specific, manualized treatment."
+  },
+  {
+    "id": "caf11_f17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What are the six at-risk concern areas for youth?",
+    "back": "1. School dropout (economic disadvantage, lower well-being). 2. School-to-prison pipeline (discipline funneling into justice systems). 3. Substance use (family, peer, behavior, personality risk factors). 4. Teen pregnancy (intergenerational poverty, postpartum depression). 5. Juvenile justice (individual, family, community risk). 6. Youth suicide (a leading cause of death in this age group).",
+    "difficulty": "medium",
+    "confusable_with": "Trauma risk factors from Chapter 10. Chapter 11's concern areas are specific behavioral outcomes/trajectories for at-risk youth, not trauma symptom clusters."
+  },
+  {
+    "id": "caf11_f18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the clinical and legal difference between NSSI and suicidal self-harm, and why does it matter?",
+    "back": "NSSI involves deliberate self-injury (e.g., cutting, burning) without intent to die — typically functions as an emotional regulation coping mechanism. Suicidal self-harm involves self-injury WITH intent to die. The distinction matters clinically (different interventions) and legally (NSSI alone does not automatically trigger duty-to-warn, but active suicidal intent with a plan does).",
+    "difficulty": "hard",
+    "confusable_with": "Treating all self-harm as equivalent to suicidal behavior. The key assessment question is always intent."
+  },
+  {
+    "id": "caf11_f19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What is the school dropout risk profile and why is it clinically significant?",
+    "back": "School dropout is associated with economic disadvantage and lower overall well-being. Clinically significant because dropping out is both a consequence of unaddressed risk factors (trauma, mental health, poverty) and a risk factor itself — it increases likelihood of unemployment, poverty, justice involvement, and poor health outcomes. Chronic absence and disengagement are early warning signs.",
+    "difficulty": "easy",
+    "confusable_with": "School-to-prison pipeline. Dropout is about students leaving school; the school-to-prison pipeline refers to disciplinary systems that criminalize student behavior. Both involve school failure through different mechanisms."
+  },
+  {
+    "id": "caf11_f20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "front": "What are the three RCW citations a counselor must know for mandated reporting in Washington State?",
+    "back": "RCW 26.44.030: Duty to report (threshold: reasonable cause to believe; timeline: first opportunity, no later than 48 hours). RCW 26.44.080: Criminal penalty for knowingly failing to report (gross misdemeanor). RCW 26.44.060: Immunity for good-faith reports from civil and criminal liability.",
+    "difficulty": "hard",
+    "confusable_with": "RCW 71.34.530 (minor consent to outpatient MH at age 13+) is a separate law — it governs consent, not reporting. Know all four RCWs and their distinct functions."
+  }
+]

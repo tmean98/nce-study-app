@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf10_f01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the class definition of trauma as it applies to children and adolescents?",
+    "back": "Events that change how a young person sees themselves, other people, and the world. This definition captures the meaning-making disruption at the core of traumatic experience, not just the event itself.",
+    "difficulty": "easy",
+    "confusable_with": "The DSM-5 PTSD stressor criterion (Criterion A), which focuses on exposure to actual/threatened death, serious injury, or sexual violence — more narrow than this broad definition."
+  },
+  {
+    "id": "caf10_f02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What are the three types of trauma, and what is the key feature of each?",
+    "back": "1. Acute / Type I — a single event (crash, dog bite, disaster). 2. Chronic — repeated exposures across a lifetime. 3. Complex / Type II — ongoing, inescapable, often inside caregiving relationships (e.g., ongoing abuse by a parent). Chronic = repeated events (not necessarily relational); Complex = relational inescapability, often by a caregiver.",
+    "difficulty": "medium",
+    "confusable_with": "Chronic and Complex are often conflated. Chronic = repeated events; Complex = relational inescapability with broader impact on identity and attachment."
+  },
+  {
+    "id": "caf10_f03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the clinical significance of the ACE score, and what is its key limitation?",
+    "back": "ACEs provide a cumulative screen of 10 categories of childhood adversity with strong dose-response links to adult health and mental health outcomes. Key limitation: ACEs are 'a useful screen, not a destiny' — high scores do not determine outcome; protective factors can mitigate risk.",
+    "difficulty": "medium",
+    "confusable_with": "Treating ACE scores as a diagnostic label or as deterministic. ACE scores measure cumulative exposure, not resilience, coping, or the presence of protective relationships."
+  },
+  {
+    "id": "caf10_f04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "List the trauma warning signs specific to children ages 0–5.",
+    "back": "Regression in toileting, sleep, or speech; clinginess and separation distress; repeating the traumatic event in play. At every age also add: somatic complaints, sleep changes, trouble concentrating, startle response, and irritability.",
+    "difficulty": "medium",
+    "confusable_with": "Ages 6–11 signs (withdraws from friends, unwilling to leave home, new aggression). The key distinction is regression and play re-enactment for young children vs. social withdrawal for school-agers."
+  },
+  {
+    "id": "caf10_f05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "List the trauma warning signs specific to adolescents ages 12–18.",
+    "back": "Withdraws or resists authority; disruptive at home or school; high-risk behavior. Plus the universal signs: somatic complaints, sleep changes, trouble concentrating, startle response, and irritability.",
+    "difficulty": "medium",
+    "confusable_with": "Ages 6–11 signs (withdraws from friends, unwilling to leave home). Adolescent trauma often looks like conduct or defiance problems, leading to misidentification as oppositional rather than trauma-related."
+  },
+  {
+    "id": "caf10_f06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What are the six SAMHSA (2014) principles of trauma-informed practice?",
+    "back": "1. Safety (physical and emotional). 2. Trustworthiness (transparency about what happens next). 3. Peer support (shared experience as healing). 4. Collaboration (power shared, decisions made with). 5. Voice and choice (options at every step). 6. Culture and history (identity, history, and gender honored).",
+    "difficulty": "hard",
+    "confusable_with": "The 2014 framework added Peer Support and Culture & History. Students often omit Peer Support or confuse Voice/Choice with Collaboration."
+  },
+  {
+    "id": "caf10_f07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What does the 'Trustworthiness' principle of trauma-informed practice require the counselor to do?",
+    "back": "Be transparent about what happens next — consistently informing the client of upcoming steps, processes, and decisions. Predictability counters the unpredictability that defines traumatic environments.",
+    "difficulty": "easy",
+    "confusable_with": "Safety (which addresses physical and emotional security of the environment). Trustworthiness is specifically about transparency and consistency over time."
+  },
+  {
+    "id": "caf10_f08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What does the acronym PRACTICE stand for in TF-CBT?",
+    "back": "P — Psychoeducation and parenting; R — Relaxation; A — Affective modulation; C — Cognitive coping; T — Trauma narrative and processing; I — In vivo mastery; C — Conjoint caregiver sessions; E — Enhancing safety. Three phases: Stabilization (P-R-A-C), Narrative (T), Integration (I-C-E).",
+    "difficulty": "hard",
+    "confusable_with": "The order is frequently confused. 'P' is psychoeducation (NOT processing), 'T' is the trauma narrative, and the final 'C' is conjoint caregiver sessions (NOT cognitive coping, which is the first C)."
+  },
+  {
+    "id": "caf10_f09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the role of caregivers in TF-CBT, and why is this significant?",
+    "back": "Caregivers are involved throughout treatment and join most sessions. Gradual exposure runs through every component. This is significant because caregiver distress (e.g., guilt, avoidance) about the trauma directly affects the child's recovery; healing the caregiver-child dyad is part of the intervention.",
+    "difficulty": "medium",
+    "confusable_with": "EMDR and play therapy, which can be delivered without caregiver involvement. TF-CBT's parallel caregiver track is a defining and research-supported feature."
+  },
+  {
+    "id": "caf10_f10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is Adaptive Information Processing (AIP), and which trauma treatment is based on it?",
+    "back": "AIP is the theoretical foundation of EMDR (Eye Movement Desensitization and Reprocessing). It holds that trauma blocks the brain's natural information-processing system, leaving memories stored maladaptively. EMDR's eight-phase protocol uses bilateral stimulation to facilitate adaptive reprocessing.",
+    "difficulty": "hard",
+    "confusable_with": "Cognitive processing theory (basis of CPT) and extinction-based learning (basis of prolonged exposure). AIP is specifically EMDR's model."
+  },
+  {
+    "id": "caf10_f11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the individual-level risk factor for trauma impact, and what is the corresponding protective factor?",
+    "back": "Risk: Does not feel close to caregivers; cannot talk to them. Protective: Positive friendships and peer networks. The absence of a confiding adult attachment relationship amplifies trauma impact, while peer support buffers it.",
+    "difficulty": "easy",
+    "confusable_with": "Family-level factors (caregiver limited understanding of child development / fun family activities) and community-level factors. The individual level focuses on the child's own relationships."
+  },
+  {
+    "id": "caf10_f12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What are the community-level risk and protective factors for trauma impact?",
+    "back": "Risk: Neighbors who do not know or look out for each other (social isolation, lack of collective efficacy). Protective: Access to economic help, health and mental health care, and safe childcare. Communities with strong social infrastructure and resource access buffer children from trauma's worst effects.",
+    "difficulty": "medium",
+    "confusable_with": "Family-level factors (caregiver knowledge of child development; fun activities). Community-level factors operate at the neighborhood/systems level, not within the family unit."
+  },
+  {
+    "id": "caf10_f13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "For what client profile is play therapy the preferred trauma intervention?",
+    "back": "Young or less verbal children who process experientially through play. Play therapy allows the child to externalize and work through traumatic material symbolically, bypassing the verbal demands that make TF-CBT or EMDR difficult with this population.",
+    "difficulty": "easy",
+    "confusable_with": "TF-CBT, which also works with children but requires sufficient verbal capacity to construct a trauma narrative. Play therapy is the alternative when verbal processing is developmentally unavailable."
+  },
+  {
+    "id": "caf10_f14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What four factors should guide a counselor's choice of trauma treatment model?",
+    "back": "Age, verbal ability, caregiver availability, and the counselor's own training. No single model fits all clients; the best choice integrates the child's developmental capacities, family context, and the clinician's competency.",
+    "difficulty": "easy",
+    "confusable_with": "Diagnosis alone driving treatment selection. These practical and contextual factors, not just symptom severity or PTSD diagnosis, should guide model choice."
+  },
+  {
+    "id": "caf10_f15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the 'Collaboration' principle of TIC and how does it differ from 'Peer support'?",
+    "back": "Collaboration: Power is shared between counselor and client; decisions are made WITH the client, not FOR them. This reduces the power differential common in therapeutic relationships. Peer Support: Shared experience between people with similar trauma histories is itself healing (e.g., survivor-led groups). Collaboration is a counselor stance; Peer Support is a mechanism of healing through connection.",
+    "difficulty": "hard",
+    "confusable_with": "Voice and Choice (giving options at every step). Collaboration focuses on the power structure of the therapeutic relationship itself; Voice and Choice focuses on moment-to-moment decision-making opportunities."
+  },
+  {
+    "id": "caf10_f16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What does the 'In vivo mastery' (I) component of TF-CBT address?",
+    "back": "In vivo mastery involves graduated, real-world exposure to feared but safe situations that the child has been avoiding due to trauma. It directly addresses avoidance — a maintaining factor of PTSD — by building the child's confidence through supported, stepwise approach of feared stimuli.",
+    "difficulty": "hard",
+    "confusable_with": "The Trauma narrative (T) component. The narrative involves constructing and processing the trauma story in session; In vivo mastery is applied exposure to avoided real-world triggers after narrative work."
+  },
+  {
+    "id": "caf10_f17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the 'Culture and history' principle in trauma-informed practice?",
+    "back": "Identity, history, and gender are honored in every aspect of care. This principle recognizes that historical, intergenerational, and cultural trauma (e.g., racism, colonization, immigration trauma) shapes how individuals experience and heal from trauma, and must be integrated — not ignored — in treatment.",
+    "difficulty": "medium",
+    "confusable_with": "Peer support (shared experience as healing). Culture and History is a systemic acknowledgment of collective and historical trauma; Peer Support is interpersonal."
+  },
+  {
+    "id": "caf10_f18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "How does the Family Systems approach to trauma differ from TF-CBT?",
+    "back": "Family Systems addresses patterns that affect the whole family — it conceptualizes trauma impact at the systems level and seeks to change relational patterns, roles, and communication across the family unit. TF-CBT focuses on the individual child's symptoms and cognitive processing with concurrent caregiver involvement, but the identified patient is still the child.",
+    "difficulty": "medium",
+    "confusable_with": "TF-CBT's caregiver involvement. Though TF-CBT involves caregivers, the family systems model shifts the unit of treatment to the entire family system."
+  },
+  {
+    "id": "caf10_f19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What trauma symptom in a school-aged child (6–11) might be misread as a disciplinary problem?",
+    "back": "New aggression (listed in the 6–11 warning signs alongside withdrawal from friends and unwillingness to leave home). Irritability and hyperarousal are also universal. When aggression emerges after a known stressor, counselors should screen for trauma before defaulting to behavioral explanations.",
+    "difficulty": "medium",
+    "confusable_with": "Conduct disorder or ODD. Trauma-related aggression differs in its onset (post-event), context (triggered by reminders), and co-occurrence with avoidance and re-experiencing symptoms."
+  },
+  {
+    "id": "caf10_f20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "front": "What is the 'Enhancing safety' (E) component in TF-CBT, and why is it placed last?",
+    "back": "Enhancing safety teaches the child skills to recognize unsafe situations and protect themselves going forward. It is placed last because safety skills are more usable once the child has stabilized, processed the trauma narrative, and completed in vivo mastery — not before, when avoidance and hyperarousal would interfere with learning.",
+    "difficulty": "hard",
+    "confusable_with": "Safety as a TIC principle (the first principle). TIC 'safety' refers to the therapeutic environment; TF-CBT's 'Enhancing safety' is a psychoeducational skill-building component taught at the end of treatment."
+  }
+]

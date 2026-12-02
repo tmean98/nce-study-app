@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf15_f01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is nonsummativity in family systems theory?",
+    "back": "The principle that the family as a whole is greater than the sum of its parts. The family system creates emergent properties through its interactions that cannot be understood by studying individual members in isolation.",
+    "difficulty": "medium",
+    "confusable_with": "Equifinality — both are systems principles, but equifinality is about multiple pathways to the same outcome, not about the whole exceeding its parts."
+  },
+  {
+    "id": "caf15_f02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is homeostasis in the context of family systems?",
+    "back": "The family system's built-in tendency to maintain stability and resist change. Even when current patterns are dysfunctional, families often counteract interventions to return to their familiar equilibrium. Counselors must anticipate and work with resistance.",
+    "difficulty": "easy",
+    "confusable_with": "Circular causality — both describe ongoing processes in a system, but homeostasis is about stability maintenance while circular causality describes mutual influence loops."
+  },
+  {
+    "id": "caf15_f03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "Define 'differentiation of self' in Bowen's theory.",
+    "back": "The ability to maintain a clear sense of personal identity and act on reasoned values rather than emotional reactivity, while remaining emotionally connected to one's family. High differentiation = ability to be close without fusing. Low differentiation = fusion, anxiety reactivity, and difficulty with autonomy.",
+    "difficulty": "medium",
+    "confusable_with": "Emotional cutoff — cutting off is a low-differentiation strategy (physical or emotional distance), not genuine differentiation, which involves staying connected while maintaining self."
+  },
+  {
+    "id": "caf15_f04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is triangulation in Bowen's model and why must counselors avoid it?",
+    "back": "Triangulation occurs when two people in a tense dyadic relationship pull in a third party (child, counselor, relative) to reduce anxiety in the dyad. It temporarily stabilizes the pair but prevents resolution. Counselors must remain differentiated and avoid being drawn into taking sides, or they become part of the problem.",
+    "difficulty": "medium",
+    "confusable_with": "Family projection process — both involve drawing in a third party, but projection specifically involves parents projecting their anxiety onto a child; triangulation is the broader mechanism."
+  },
+  {
+    "id": "caf15_f05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What are Minuchin's three types of boundaries in structural family therapy?",
+    "back": "1. Clear boundaries — healthy, flexible, allow communication while maintaining roles. 2. Rigid (disengaged) boundaries — overly firm, limit closeness and support, lead to disengagement. 3. Diffuse (enmeshed) boundaries — overly loose, blur roles and individuality, lead to enmeshment and loss of autonomy.",
+    "difficulty": "easy",
+    "confusable_with": "Students often confuse boundary type with the resulting family pattern: rigid boundaries = disengaged families; diffuse boundaries = enmeshed families."
+  },
+  {
+    "id": "caf15_f06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is enactment in structural family therapy?",
+    "back": "A technique in which the therapist directs family members to demonstrate a problematic interaction in session, in real time. This allows the counselor to directly observe the family structure and boundaries, then intervene to restructure maladaptive patterns while they are happening.",
+    "difficulty": "medium",
+    "confusable_with": "Role-play in experiential therapy — enactment is specifically structural and aimed at revealing and altering transactional patterns, not primarily at emotional expression."
+  },
+  {
+    "id": "caf15_f07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What are Satir's five communication stances?",
+    "back": "1. Placating — appeasing, self-sacrificing. 2. Blaming — attacking, finding fault. 3. Super-reasonable (computing) — intellectualizing, emotionally detached. 4. Irrelevant (distracting) — avoiding through humor or changing the subject. 5. Congruent — the healthy stance; words, feelings, and body language are aligned and authentic.",
+    "difficulty": "hard",
+    "confusable_with": "Super-reasonable is often confused with healthy communication because it appears calm — but it lacks emotional authenticity. Only congruent communication reflects genuine self-worth."
+  },
+  {
+    "id": "caf15_f08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is externalizing the problem in narrative family therapy?",
+    "back": "A technique by White and Epston in which the problem is linguistically separated from the person's identity. For example, 'the anger' or 'the worry' rather than 'you are angry.' This reduces shame, invites curiosity, and positions the family as a team that can work collaboratively against the externalized problem.",
+    "difficulty": "easy",
+    "confusable_with": "Reframing (strategic therapy) — reframing changes the meaning of a behavior; externalizing changes the relationship between a person and a problem by making it a separate entity."
+  },
+  {
+    "id": "caf15_f09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is a paradoxical intervention in strategic family therapy and when is it used?",
+    "back": "A directive that seems to contradict the therapeutic goal but achieves it indirectly. Examples: prescribing the symptom (telling the family to perform the problem behavior intentionally) and restraining change (warning the family not to change too fast). Used when families are resistant or when direct interventions have failed.",
+    "difficulty": "hard",
+    "confusable_with": "Reframing — reframing changes how a problem is perceived; a paradoxical intervention changes behavior by directing the symptom itself. Both are strategic techniques."
+  },
+  {
+    "id": "caf15_f10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is a genogram and what is its minimum generational requirement?",
+    "back": "A genogram is a structured diagram — like a family tree with clinical notations — that maps family structure, relationships, and patterns across generations. It uses standard symbols to show relationships (conflictual, close, cutoff, enmeshed) and health/behavioral patterns. A minimum of three generations is required for clinical use.",
+    "difficulty": "easy",
+    "confusable_with": "An ecomap — a genogram maps internal family relationships across generations; an ecomap maps the family's relationships with external systems (school, community, work)."
+  },
+  {
+    "id": "caf15_f11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What are the six stages of the Carter and McGoldrick family life cycle?",
+    "back": "1. Leaving home (single young adult). 2. Joining of families through marriage/partnership. 3. Families with young children. 4. Families with adolescents. 5. Launching children and moving on. 6. Families in later life. Each stage has developmental tasks; failure to complete tasks creates presenting problems.",
+    "difficulty": "hard",
+    "confusable_with": "Erikson's psychosocial stages — both describe developmental stages, but Carter and McGoldrick focus on the family system's transitions, not individual psychological development."
+  },
+  {
+    "id": "caf15_f12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is circular causality and how does it differ from linear causality?",
+    "back": "Circular causality: behavior A influences behavior B, which loops back to influence A — there is no single starting point. This is the systems/family therapy view. Linear causality: A causes B in a straight line (the medical/individual model). Family therapists reject linear causality because family problems are sustained by ongoing interactional loops, not a single cause.",
+    "difficulty": "medium",
+    "confusable_with": "Equifinality — equifinality says many paths lead to the same outcome; circular causality describes the ongoing mutual influence loop within the family. Both challenge linear thinking."
+  },
+  {
+    "id": "caf15_f13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is the school counselor's appropriate role in family counseling?",
+    "back": "School counselors serve as educators and consultants — not family therapists. Their role includes: strengthening home-school communication, providing psychoeducation, conducting brief family consultations, and making referrals to community mental health professionals when deeper family therapy is warranted.",
+    "difficulty": "easy",
+    "confusable_with": "The role of a family therapist in a clinical setting — the school setting limits scope, time, and mandate; the school counselor's primary focus remains the student's academic and social success."
+  },
+  {
+    "id": "caf15_f14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is Golden's quick family assessment model?",
+    "back": "A brief, structured approach designed for school counselors to rapidly assess family functioning without conducting formal family therapy. It allows the counselor to identify key family dynamics, strengths, and stressors in a time-limited school context, and determine whether referral to outside family counseling is needed.",
+    "difficulty": "hard",
+    "confusable_with": "Full structural family assessment (Minuchin) — Golden's model is designed for the school context and is intentionally brief and consultative, not a comprehensive therapeutic assessment."
+  },
+  {
+    "id": "caf15_f15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is the central ethical dilemma in family therapy regarding 'who is the client'?",
+    "back": "In family therapy the identified client is the family system, but each individual member also has rights and interests. Ethical tensions arise when: a family secret could harm a member; one member's goals conflict with the system's goals; a child's welfare is at odds with parental preferences. Counselors must balance systemic goals with each member's individual rights.",
+    "difficulty": "medium",
+    "confusable_with": "Confidentiality in group therapy — while similar in that multiple people share a therapeutic space, family therapy has the added layer that some members may be legally or developmentally unable to fully consent."
+  },
+  {
+    "id": "caf15_f16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What are the key counseling considerations when working with divorcing families with children?",
+    "back": "1. Maintain strict neutrality — do not side with either parent. 2. Help children avoid loyalty conflicts and triangulation. 3. Focus on the child's adjustment and developmental needs. 4. Support development of a parenting plan when appropriate. 5. Watch for children being used as messengers or spies between households. Refer when parental conflict is severe.",
+    "difficulty": "medium",
+    "confusable_with": "Blended family counseling — divorce counseling focuses on the transition and separation process; blended family counseling addresses the integration of new family members after reorganization."
+  },
+  {
+    "id": "caf15_f17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What are the three most common challenges in blended/stepfamily counseling?",
+    "back": "1. Role ambiguity — unclear expectations about the stepparent's authority and role. 2. Boundary confusion — especially when multiple households have different rules. 3. Unrealistic expectations — the myth that the stepfamily should bond instantly like a nuclear family. Counselors help normalize gradual relationship development and clarify roles.",
+    "difficulty": "medium",
+    "confusable_with": "Challenges in divorcing families — divorce counseling addresses the dissolution transition; blended family challenges emerge during the reorganization and integration phase."
+  },
+  {
+    "id": "caf15_f18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What is Bowen's concept of emotional cutoff?",
+    "back": "Emotional cutoff is a low-differentiation strategy in which individuals manage unresolved emotional fusion with their family of origin by physically distancing or emotionally withdrawing. It looks like independence but actually reflects unresolved attachment. People who cut off tend to replicate the same fusion patterns in their new relationships.",
+    "difficulty": "medium",
+    "confusable_with": "Differentiation of self — genuine differentiation involves staying connected while maintaining self; emotional cutoff is a pseudo-solution that creates distance without resolving underlying fusion."
+  },
+  {
+    "id": "caf15_f19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "What cultural considerations are essential when applying family therapy with non-Western families?",
+    "back": "Counselors must: (1) Avoid pathologizing collectivism, interdependence, or deference to elders as enmeshment or low differentiation. (2) Respect filial piety and hierarchical family structures that differ from Western norms. (3) Recognize that many family therapy models are rooted in individualistic, Western assumptions. (4) Adapt interventions to honor the family's cultural framework.",
+    "difficulty": "hard",
+    "confusable_with": "Structural therapy's concept of enmeshment — what appears enmeshed in a Western model (e.g., adult child living with and deferring to parents) may be normative and healthy within a collectivist cultural context."
+  },
+  {
+    "id": "caf15_f20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 15: Working with Families",
+    "front": "In narrative therapy, what is the difference between the dominant story and an alternative story?",
+    "back": "The dominant story is the problem-saturated narrative a family or person has constructed about themselves — it is typically shame-laden and limits possibilities (e.g., 'we are a broken family'). An alternative story (re-authoring) highlights exceptions, strengths, and moments of resilience that contradict the dominant narrative, opening space for a new, more empowering identity.",
+    "difficulty": "hard",
+    "confusable_with": "Reframing (strategic therapy) — reframing changes the meaning of a specific behavior; re-authoring in narrative therapy involves a comprehensive reconstruction of the family's or person's identity story over time."
+  }
+]

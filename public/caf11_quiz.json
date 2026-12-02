@@ -1,0 +1,282 @@
+[
+  {
+    "id": "caf11_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "According to McWhirter et al. (2017), 'at-risk' is best defined as:",
+    "options": [
+      "A formal clinical diagnosis requiring documentation in the client record",
+      "A likely future negative outcome that can be anticipated without intervention",
+      "Any behavior that violates school rules or social norms",
+      "A permanent characteristic of youth from low-income families"
+    ],
+    "correct_index": 1,
+    "rationale": "At risk is 'a likely future negative outcome that can be anticipated without intervention' (McWhirter et al., 2017) — a forward-looking, preventable framing that emphasizes the role of early assessment and protective factors."
+  },
+  {
+    "id": "caf11_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Which of the following is an environmental and societal risk factor for at-risk youth?",
+    "options": [
+      "Positive peer friendships",
+      "Fun, positive family activities",
+      "Household member in prison",
+      "Access to mental health care"
+    ],
+    "correct_index": 2,
+    "rationale": "Environmental and societal risk factors include household member in prison, alongside poverty, housing instability, abuse and neglect, domestic violence, caregiver addiction, caregiver mental illness, and disasters/mass violence."
+  },
+  {
+    "id": "caf11_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Which groups are identified as particularly vulnerable and underserved populations within at-risk youth?",
+    "options": [
+      "Only children in foster care and juvenile justice involvement",
+      "Youth of color, LGBTQIA+ youth, youth with disabilities, and first-generation youth",
+      "Adolescents aged 15–18 and children under age 5 exclusively",
+      "Youth with high ACE scores and single-parent household youth"
+    ],
+    "correct_index": 1,
+    "rationale": "Four vulnerable/underserved groups: Youth of color, LGBTQIA+ youth, Youth with disabilities, and First-generation youth — groups facing compounding marginalization that elevates risk."
+  },
+  {
+    "id": "caf11_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Teen pregnancy is identified as an at-risk concern associated with which downstream outcomes?",
+    "options": [
+      "Increased school dropout and juvenile justice involvement",
+      "Intergenerational poverty and postpartum depression",
+      "Substance use and housing instability",
+      "School-to-prison pipeline and peer rejection"
+    ],
+    "correct_index": 1,
+    "rationale": "Teen pregnancy is paired with 'intergenerational poverty and postpartum depression,' highlighting both socioeconomic and mental health consequences that extend across generations."
+  },
+  {
+    "id": "caf11_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "The 'school-to-prison pipeline' is primarily driven by:",
+    "options": [
+      "High rates of untreated ADHD and learning disabilities",
+      "Discipline practices that funnel students into justice systems",
+      "Peer influence from students with juvenile justice involvement",
+      "Lack of parental supervision in after-school hours"
+    ],
+    "correct_index": 1,
+    "rationale": "The school-to-prison pipeline is 'discipline that funnels students into justice systems,' pointing to systemic disciplinary practices (e.g., zero-tolerance policies, school-based arrests) rather than individual student pathology."
+  },
+  {
+    "id": "caf11_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Under Washington State RCW 26.44.030, what is the legal threshold that triggers a mandated reporter's duty to report suspected child abuse or neglect?",
+    "options": [
+      "Proof beyond a reasonable doubt that abuse has occurred",
+      "A formal diagnosis of PTSD or adjustment disorder in the child",
+      "Reasonable cause to believe a child was abused or neglected",
+      "Direct observation of abuse by the mandated reporter"
+    ],
+    "correct_index": 2,
+    "rationale": "RCW 26.44.030 requires reporting when there is 'reasonable cause to believe' — a low threshold deliberately set below certainty. Counselors do not need proof, a diagnosis, or direct observation; reasonable suspicion is sufficient and legally required."
+  },
+  {
+    "id": "caf11_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "What is the required timeline for making a mandated report after a counselor has reasonable cause to believe abuse has occurred?",
+    "options": [
+      "Within 7 business days of the disclosure",
+      "At the first available opportunity, no later than 48 hours",
+      "Within 24 hours only if the child is in immediate danger",
+      "Before the end of the school year or fiscal quarter"
+    ],
+    "correct_index": 1,
+    "rationale": "The timeline is 'first opportunity; no later than 48 hours,' based on RCW 26.44.030. The 'first opportunity' language means counselors should not delay to consult extensively; 48 hours is the outer limit."
+  },
+  {
+    "id": "caf11_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "To whom should a mandated report of suspected child abuse or neglect be made in Washington State?",
+    "options": [
+      "The child's school principal and the district superintendent",
+      "The child's pediatrician and the referring counselor's supervisor",
+      "DCYF (Department of Children, Youth, and Families) intake or law enforcement",
+      "The county courthouse and adult protective services"
+    ],
+    "correct_index": 2,
+    "rationale": "Reports go to 'DCYF intake 866.363.4276 or law enforcement.' DCYF is Washington State's child protective agency; law enforcement is an alternative if imminent danger exists."
+  },
+  {
+    "id": "caf11_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "What is the legal consequence in Washington State for a mandated reporter who knowingly fails to report suspected child abuse or neglect?",
+    "options": [
+      "Loss of professional licensure and civil lawsuit liability",
+      "A gross misdemeanor criminal charge under RCW 26.44.080",
+      "A formal reprimand from the state licensing board only",
+      "No criminal penalty; only civil liability applies"
+    ],
+    "correct_index": 1,
+    "rationale": "Knowingly failing to report is a 'gross misdemeanor — RCW 26.44.080.' This is a criminal charge, not merely a professional sanction, underscoring the seriousness of the reporting obligation."
+  },
+  {
+    "id": "caf11_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Under RCW 26.44.060, what protection does Washington State law provide to mandated reporters who make a good-faith report?",
+    "options": [
+      "They are guaranteed anonymity from the accused individual",
+      "They receive immunity from civil and criminal liability",
+      "They are exempt from testifying in subsequent court proceedings",
+      "They are entitled to receive updates on the investigation's outcome"
+    ],
+    "correct_index": 1,
+    "rationale": "Good faith reports receive immunity from liability — RCW 26.44.060. This immunity provision is designed to remove the fear of lawsuit as a barrier to reporting, as long as the report is made in good faith based on reasonable cause."
+  },
+  {
+    "id": "caf11_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Which of the following is the correct definition of physical abuse?",
+    "options": [
+      "Any physical discipline that leaves a visible mark regardless of intent",
+      "Persistent rejection, threats, or terrorizing of a child",
+      "Nonaccidental injury where explanations do not fit the injury or the child's development",
+      "Failure to provide adequate supervision judged by the child's age and capacity"
+    ],
+    "correct_index": 2,
+    "rationale": "Physical abuse is 'nonaccidental injury; explanations that do not fit the injury or the child's development.' The developmental incongruence of the injury (e.g., a 6-month-old with a spiral fracture) is a key indicator alongside implausible explanations."
+  },
+  {
+    "id": "caf11_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Sexual abuse is defined as including which of the following indicators?",
+    "options": [
+      "Only penetrative contact between an adult and a minor",
+      "Any sexual contact or exploitation, and knowledge or behavior beyond the child's developmental level",
+      "Physical contact that results in documented injury to the child",
+      "Any exposure to adult sexual materials in a household"
+    ],
+    "correct_index": 1,
+    "rationale": "Sexual abuse is 'any sexual contact or exploitation; knowledge or behavior beyond developmental level.' The developmental incongruence indicator (e.g., a 5-year-old with explicit adult sexual knowledge) is crucial for recognition without requiring contact."
+  },
+  {
+    "id": "caf11_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Neglect is judged by which four factors?",
+    "options": [
+      "Income level, housing status, parental education, and neighborhood safety",
+      "Age and capacity, duration and pattern, access to help, and harm or risk of harm",
+      "Child's weight, school attendance, medical records, and hygiene",
+      "Intent of the caregiver, frequency of supervision, number of siblings, and family size"
+    ],
+    "correct_index": 1,
+    "rationale": "Neglect is judged by: (1) age and capacity, (2) duration and pattern, (3) access to help, and (4) harm or risk of harm. This framework avoids economic bias and distinguishes genuine neglect from poverty."
+  },
+  {
+    "id": "caf11_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "How is emotional abuse characterized?",
+    "options": [
+      "Failure to provide basic emotional warmth and affection",
+      "Persistent rejection, threats, or terrorizing; often co-occurs with other types of abuse",
+      "Single incidents of harsh criticism or yelling at a child",
+      "Any parenting style rated as authoritarian on a standard parenting scale"
+    ],
+    "correct_index": 1,
+    "rationale": "Emotional abuse is 'persistent rejection, threats, or terrorizing; often co-occurs with other types.' The persistence and severity distinguish emotional abuse from normal parenting stress; its co-occurrence with other types makes it frequently missed as a standalone category."
+  },
+  {
+    "id": "caf11_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Child abuse disclosure is 'often partial, delayed, tested with a small piece, or taken back.' What is the most important clinical implication of this pattern?",
+    "options": [
+      "A recanted disclosure proves the abuse did not occur and reporting is no longer required",
+      "Counselors should re-interview children repeatedly until full disclosure is obtained",
+      "Counselors must not investigate or lead; they should listen, document the child's exact words, and report based on reasonable cause even with partial disclosure",
+      "Partial disclosures are legally insufficient and cannot trigger a mandated report"
+    ],
+    "correct_index": 2,
+    "rationale": "The reporting process instructs counselors: 'listen, do not investigate or lead; document the child's exact words; report.' Recantation does not eliminate the duty to report; reasonable cause based on a partial disclosure is still sufficient. Counselors are reporters, not investigators."
+  },
+  {
+    "id": "caf11_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Under Washington State RCW 71.34.530, at what age may a minor consent to outpatient mental health treatment without parental consent?",
+    "options": [
+      "Age 16 and older",
+      "Age 15 and older",
+      "Age 13 and older",
+      "Age 18 only; minors always require parental consent"
+    ],
+    "correct_index": 2,
+    "rationale": "RCW 71.34.530 permits adolescents age 13 and older to consent to outpatient mental health care in Washington State. This is a key legal provision counselors must know; it balances adolescent autonomy with parental rights."
+  },
+  {
+    "id": "caf11_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Regarding noncustodial parents and access to their child's counseling records in Washington State:",
+    "options": [
+      "Noncustodial parents have no legal right to any information about their child's treatment",
+      "Noncustodial parents keep access rights unless a court order specifically says otherwise",
+      "Access rights depend entirely on whether the custodial parent grants permission",
+      "All parental access rights terminate when a child turns 13 and consents to their own treatment"
+    ],
+    "correct_index": 1,
+    "rationale": "Noncustodial parents keep access rights unless a court order says otherwise. Counselors cannot unilaterally deny a noncustodial parent access without a court order limiting those rights."
+  },
+  {
+    "id": "caf11_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Which screening tool is recommended for youth suicide risk, and for what age range?",
+    "options": [
+      "Columbia Suicide Severity Rating Scale (C-SSRS), ages 6 and older",
+      "Ask Suicide-Screening Questions (ASQ), ages 10 to 24",
+      "Suicidal Ideation Questionnaire (SIQ), ages 13 to 18 only",
+      "PHQ-A (Adolescent), ages 12 to 17"
+    ],
+    "correct_index": 1,
+    "rationale": "The ASQ (Ask Suicide-Screening Questions) is recommended for ages 10 to 24. It is a brief, validated 4-item tool developed by NIMH suitable for school and clinical settings."
+  },
+  {
+    "id": "caf11_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "Which of the following correctly represents the FIRST step in a suicide assessment and response process?",
+    "options": [
+      "Screen using the ASQ screening tool",
+      "Build a safety plan collaboratively with the youth",
+      "Ask directly — asking does not plant the idea",
+      "Reduce access to lethal means through caregiver counseling"
+    ],
+    "correct_index": 2,
+    "rationale": "Step 1 is 'Ask directly — asking does not plant the idea.' Direct questioning is the evidence-based starting point; the common fear that asking about suicide creates suicidal ideation is not supported by research."
+  },
+  {
+    "id": "caf11_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 11: At-Risk Youth & Mandated Reporting",
+    "question": "The framework for working with at-risk youth includes which four sequential intervention levels?",
+    "options": [
+      "Assessment, Diagnosis, Treatment, and Discharge",
+      "Prevention, Intervention, Referral, and Follow-up",
+      "Early assessment, Prevention, Intervention, and Social advocacy",
+      "Screening, Psychoeducation, Counseling, and Case management"
+    ],
+    "correct_index": 2,
+    "rationale": "The framework is: Early assessment → Prevention → Intervention → Social advocacy. The inclusion of Social advocacy reflects the recognition that at-risk status is shaped by systems, requiring counselors to work beyond the individual."
+  }
+]

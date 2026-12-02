@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf08_f01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What does FAPE stand for and which federal law guarantees it?",
+    "back": "FAPE = Free Appropriate Public Education. Guaranteed by IDEA (2004). Means all eligible children with disabilities receive specialized instruction and related services at no cost to families, designed to meet their unique needs.",
+    "difficulty": "easy",
+    "confusable_with": "Section 504, which also uses the term FAPE but through a civil rights framework rather than a special education entitlement."
+  },
+  {
+    "id": "caf08_f02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is the key difference between an IEP and a 504 Plan?",
+    "back": "IEP (Individualized Education Program): Under IDEA; requires a qualifying disability category PLUS a need for specialized instruction; includes measurable goals, related services, and counseling. 504 Plan: Under Rehabilitation Act of 1973 (civil rights law); broader eligibility — any impairment that substantially limits a major life activity; provides accommodations only (not specialized instruction).",
+    "difficulty": "medium",
+    "confusable_with": "The critical distinction is IEP = specialized instruction under IDEA vs. 504 = accommodations under civil rights law."
+  },
+  {
+    "id": "caf08_f03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "Describe the three tiers of MTSS (Multi-Tiered System of Supports).",
+    "back": "Tier 1 (Universal/Primary): All students; whole-school prevention and quality instruction. Tier 2 (Targeted/Secondary): ~15% of students; small-group supplemental intervention. Tier 3 (Intensive/Tertiary): ~5% of students; individualized, intensive support. RTI and PBIS are both components of MTSS.",
+    "difficulty": "easy",
+    "confusable_with": "RTI (Response to Intervention) focuses on academic intervention tiers, PBIS focuses on behavioral tiers. Both are sub-components of MTSS."
+  },
+  {
+    "id": "caf08_f04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is a 'twice-exceptional' (2e) student and why is this clinically significant?",
+    "back": "A twice-exceptional student is both gifted/talented AND has a disability (e.g., ASD + high IQ; dyslexia + exceptional reasoning ability). Clinically significant because the gift can mask the disability (delayed diagnosis) AND the disability can mask the gift (gifted services denied). Counselors must screen for BOTH dimensions.",
+    "difficulty": "medium",
+    "confusable_with": "Students with comorbid conditions — 2e specifically requires a gifted or talented component alongside a disability category."
+  },
+  {
+    "id": "caf08_f05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What are the three core symptom clusters of ADHD?",
+    "back": "1. Inattention: Off-task behavior, difficulty sustaining focus, forgetfulness, disorganization. 2. Hyperactivity: Constant motion, fidgeting, excessive talking, leaving seat. 3. Impulsivity: Acting without forethought, blurting out answers, interrupting. ADHD occurs in ~5% of children and 2.5% of adults.",
+    "difficulty": "easy",
+    "confusable_with": "ADHD-Inattentive Type is often missed, especially in girls, because it lacks visible hyperactivity that prompts referral."
+  },
+  {
+    "id": "caf08_f06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "Under IDEA, under which disability category is ADHD most commonly classified, and why?",
+    "back": "ADHD is classified under Other Health Impairment (OHI). OHI refers to limited strength, vitality, or alertness — including heightened alertness to environmental stimuli — that adversely affects educational performance. ADHD is NOT a standalone IDEA category. Other OHI conditions include asthma, epilepsy, diabetes, Tourette syndrome.",
+    "difficulty": "medium",
+    "confusable_with": "Specific Learning Disability (SLD) — students with ADHD may ALSO have an LD, but ADHD itself qualifies under OHI, not SLD."
+  },
+  {
+    "id": "caf08_f07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What are the two core diagnostic domains for Autism Spectrum Disorder (ASD) per DSM-5?",
+    "back": "Domain 1: Persistent deficits in social communication and social interaction (difficulty with reciprocal conversation, nonverbal communication, maintaining relationships). Domain 2: Restricted, repetitive patterns of behavior, interests, or activities (stereotyped movements, insistence on sameness, fixated interests, hyper/hypo-reactivity to sensory input). Both must be present.",
+    "difficulty": "easy",
+    "confusable_with": "Older diagnostic categories: Asperger's Syndrome and PDD-NOS were absorbed into ASD in DSM-5 (2013) — these no longer exist as separate diagnoses."
+  },
+  {
+    "id": "caf08_f08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is the neurodiversity paradigm and how does it differ from the medical model of disability?",
+    "back": "Neurodiversity paradigm: Views neurological differences (autism, ADHD, dyslexia) as natural human variation — not deficits to be fixed. Advocates affirm neurological identities and critique interventions aimed at 'normalizing' behavior. Medical model: Views disability as a pathology residing in the individual that should be diagnosed, treated, and ideally cured.",
+    "difficulty": "hard",
+    "confusable_with": "Social model of disability — both challenge the medical model but differ: neurodiversity is identity-affirming while social model focuses on structural/environmental barriers."
+  },
+  {
+    "id": "caf08_f09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "Name the five exceptionalities focused on in Chapter 8 and their brief descriptors.",
+    "back": "1. Specific Learning Disability (SLD): Reading, writing, or math processing difficulties. 2. Other Health Impairment (OHI): Often ADHD; also chronic illness limiting alertness. 3. Autism Spectrum Disorder (ASD): Social communication and sensory differences. 4. Emotional Disturbance (ED): Federal term; describe the child behaviorally. 5. Giftedness: Advanced ability; served under state law (not IDEA).",
+    "difficulty": "medium",
+    "confusable_with": "Intellectual Disability (ID) — also an IDEA category but NOT one of the five chapter foci; confusing ID with SLD or ASD is a common error."
+  },
+  {
+    "id": "caf08_f10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What are the two main types of ADHD medications, and give an example of each?",
+    "back": "Stimulants (most common): Increase dopamine and norepinephrine; e.g., Ritalin (methylphenidate), Adderall, Vyvanse. Work quickly. Non-stimulants: Used when stimulants cause side effects or are ineffective; take longer to work; e.g., Strattera (atomoxetine), Intuniv (guanfacine). Both require close physician monitoring.",
+    "difficulty": "easy",
+    "confusable_with": "SSRIs (antidepressants) — commonly used for anxiety/depression but not for ADHD."
+  },
+  {
+    "id": "caf08_f11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is 'Child Find' under IDEA, and what does it require of schools?",
+    "back": "Child Find (IDEA, 2004) is a proactive obligation requiring states and local education agencies to actively identify, locate, and evaluate all children who may have disabilities and need special education — including children not yet in school. Schools must publicize Child Find activities to communities and cannot wait passively for parents to request services.",
+    "difficulty": "medium",
+    "confusable_with": "Pre-referral interventions / MTSS — Child Find is about initial identification; MTSS/RTI is the response after identification."
+  },
+  {
+    "id": "caf08_f12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What are three evidence-based counseling approaches for use with students with exceptionalities?",
+    "back": "1. Solution-Focused Brief Counseling (SFBC): Uses exception-finding, scaling questions, and visuals. 2. Reality Therapy (WDEP): Uses concrete visual supports alongside Want/Doing/Evaluate/Plan framework. 3. REBT: Addresses perfectionism and self-downing common in gifted/LD students. Environment modification (sensory audit) and medication coordination are also named.",
+    "difficulty": "hard",
+    "confusable_with": "ABA — while widely used with ASD, it is listed separately and noted as contested; the three theory-based counseling approaches above are distinct from behavioral modification."
+  },
+  {
+    "id": "caf08_f13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What does disproportionality in special education mean, and which racial groups are overrepresented vs. underrepresented?",
+    "back": "Disproportionality: Racial, ethnic, linguistic, or SES groups being identified for special education at rates significantly different from their proportion in the general population. Overrepresented: African American students in emotional disability and intellectual disability categories. Underrepresented: Asian students across all disability categories. This reflects systemic bias in referral, assessment, and eligibility determination.",
+    "difficulty": "hard",
+    "confusable_with": "Achievement gap data — disproportionality specifically concerns special education identification rates, not general academic performance differences."
+  },
+  {
+    "id": "caf08_f14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is a sensory audit and when would a counselor use it?",
+    "back": "A sensory audit is an environmental assessment to identify sensory triggers in the classroom or counseling office (e.g., fluorescent lighting, noise level, smells, seating). It is used proactively with students who have ASD or sensory sensitivities to redesign the environment and reduce sensory overload before meltdowns occur.",
+    "difficulty": "medium",
+    "confusable_with": "Sensory processing disorder (SPD) — SPD is not an IDEA category and is distinct from ASD, though sensory differences are common across both."
+  },
+  {
+    "id": "caf08_f15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is the specific role of counseling services within an IEP per IDEA?",
+    "back": "Counseling is a 'related service' under IDEA (Sec. 300.34). It may be provided by qualified social workers, psychologists, school counselors, or mental health counselors. Counseling services in an IEP must have measurable results documented and be reviewed annually. The school counselor is a key IEP team member: advocating, consulting, and providing direct services.",
+    "difficulty": "medium",
+    "confusable_with": "School counselor as IEP case manager — IDEA does not require school counselors to be case managers; their role is as a collaborative team member."
+  },
+  {
+    "id": "caf08_f16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is the PBIS framework and how does it relate to MTSS?",
+    "back": "PBIS (Positive Behavioral Interventions and Supports) is a school-wide, three-tiered framework for reinforcing appropriate behaviors using proactive, positive strategies rather than punishment. PBIS is a component of MTSS — MTSS is the umbrella framework that includes both RTI (academic focus) and PBIS (behavioral focus). They operate in parallel tiers.",
+    "difficulty": "hard",
+    "confusable_with": "RTI focuses on academic intervention tiers; PBIS focuses on behavioral tiers. Both are sub-components of MTSS."
+  },
+  {
+    "id": "caf08_f17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What are three key counseling interventions for students with specific learning disabilities (LD)?",
+    "back": "1. Strength-based counseling: Builds self-esteem, teaches coping skills for frustration and anxiety related to LD. 2. Organizational support: Graphic organizers, visual aids, written notes, extended time, small-group testing. 3. Postsecondary planning: Counselors help LD students explore options early; transition planning boosts outcomes. Solution-focused and REBT approaches are also cited.",
+    "difficulty": "medium",
+    "confusable_with": "Remediation/tutoring — the counselor's role addresses emotional, social, and self-efficacy dimensions, not academic tutoring."
+  },
+  {
+    "id": "caf08_f18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is the 'feelings thermometer' tool and what purpose does it serve?",
+    "back": "The feelings thermometer is a visual self-regulation tool with three zones: 'Cool' (fine, can stay in class), 'Warm' (overwhelmed, needs a break), and 'Hot' (needs to leave with adult support). Shared with teacher, instructional assistant, and parents for consistent language. Builds self-awareness, provides shared communication, and prevents escalation.",
+    "difficulty": "easy",
+    "confusable_with": "Zones of Regulation — a commercial curriculum with similar color-coded zones; the feelings thermometer is a simpler, individualized tool, not the formal program."
+  },
+  {
+    "id": "caf08_f19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What are the three models of disability and the central premise of each?",
+    "back": "1. Medical model: Disability is a pathology in the individual — the person needs to be fixed or cured. 2. Social model: Disability is created by societal barriers (attitudinal, environmental, structural) — the environment needs to change. 3. Neurodiversity paradigm: Neurological differences (autism, ADHD, dyslexia) are natural human variation — not disorders needing normalization.",
+    "difficulty": "medium",
+    "confusable_with": "Biopsychosocial model — common in medical education and counseling but NOT one of the three models presented in this chapter."
+  },
+  {
+    "id": "caf08_f20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "front": "What is the key multi-stakeholder approach recommended when supporting a student with ADHD in a school setting?",
+    "back": "Team-based, multi-modal intervention including: (1) environmental accommodations (preferential seating, movement breaks, pedal desk); (2) self-regulation tools (traffic light system); (3) medication consultation with physician; (4) solution-focused counseling sessions; and (5) team reconvening to evaluate progress. No single intervention is sufficient; collaboration among counselor, teacher, parent, and physician is essential.",
+    "difficulty": "hard",
+    "confusable_with": "Medication-only or counseling-only approaches — ADHD requires a multi-stakeholder, multi-modal intervention system."
+  }
+]

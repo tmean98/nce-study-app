@@ -1,0 +1,282 @@
+[
+  {
+    "id": "caf10_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "How is trauma best defined in the context of working with young people?",
+    "options": [
+      "A diagnosable psychiatric disorder requiring DSM criteria",
+      "Events that change how a young person sees themselves, other people, and the world",
+      "Any experience that causes visible behavioral problems in school",
+      "Physical injury resulting from abuse or neglect"
+    ],
+    "correct_index": 1,
+    "rationale": "Trauma is defined as 'events that change how a young person sees themselves, other people, and the world' — a broad, meaning-centered definition that goes beyond diagnosis or visible behavior."
+  },
+  {
+    "id": "caf10_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Which of the following best describes Complex / Type II trauma, as distinguished from Acute / Type I trauma?",
+    "options": [
+      "A single catastrophic event such as a car crash or natural disaster",
+      "Trauma that occurs only in adolescents, not young children",
+      "Ongoing, inescapable trauma that often occurs within caregiving relationships",
+      "Trauma that produces no outward behavioral symptoms"
+    ],
+    "correct_index": 2,
+    "rationale": "Complex (Type II) trauma is characterized as 'ongoing, inescapable, often inside caregiving relationships,' distinguishing it from acute (Type I) single-incident trauma like a crash or dog bite."
+  },
+  {
+    "id": "caf10_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "The ACE (Adverse Childhood Experiences) score is best understood as which of the following?",
+    "options": [
+      "A formal diagnostic label that determines treatment eligibility",
+      "A useful screening tool, but not a destiny",
+      "The definitive predictor of adult psychopathology",
+      "A measure used exclusively with children under age 5"
+    ],
+    "correct_index": 1,
+    "rationale": "ACEs are 'a useful screen, not a destiny,' emphasizing that high ACE scores indicate elevated risk but do not determine outcome, especially when protective factors are present."
+  },
+  {
+    "id": "caf10_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "A 4-year-old who experienced a house fire now repeatedly re-enacts the fire in play and has regressed to bedwetting. Which age-band do these symptoms belong to?",
+    "options": [
+      "Ages 6–11: withdraws from friends, new aggression",
+      "Ages 0–5: regression in toileting/sleep/speech, event repeated in play",
+      "Ages 12–18: withdraws or resists authority, high-risk behavior",
+      "All age groups equally; developmental stage does not affect trauma presentation"
+    ],
+    "correct_index": 1,
+    "rationale": "Regression in toileting, sleep, or speech and the event repeated in play are hallmark warning signs for the 0–5 age group, distinguishing them from presentations seen in older children."
+  },
+  {
+    "id": "caf10_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Which trauma symptom is present across ALL age groups, regardless of developmental stage?",
+    "options": [
+      "Giving away personal belongings",
+      "Refusing to leave home",
+      "Somatic complaints, sleep changes, trouble concentrating, startle response, and irritability",
+      "Reenacting trauma events in fantasy play"
+    ],
+    "correct_index": 2,
+    "rationale": "At every age: somatic complaints, sleep changes, trouble concentrating, startle and irritability. These cross-cutting symptoms should alert counselors at any developmental level."
+  },
+  {
+    "id": "caf10_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "According to SAMHSA (2014), which of the following is NOT one of the six principles of trauma-informed practice?",
+    "options": [
+      "Safety",
+      "Trustworthiness and transparency",
+      "Confrontation and exposure",
+      "Culture and history"
+    ],
+    "correct_index": 2,
+    "rationale": "The six SAMHSA principles are Safety, Trustworthiness, Peer Support, Collaboration, Voice and Choice, and Culture and History. 'Confrontation and exposure' is not among them; it confuses TIC principles with exposure-based treatment techniques."
+  },
+  {
+    "id": "caf10_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "The 'Trustworthiness' principle in trauma-informed practice is operationalized primarily through which counselor behavior?",
+    "options": [
+      "Giving the client homework between sessions",
+      "Transparency about what happens next",
+      "Requiring clients to sign confidentiality agreements",
+      "Sharing the counselor's own trauma history to build rapport"
+    ],
+    "correct_index": 1,
+    "rationale": "Trustworthiness is 'transparency about what happens next,' meaning the counselor consistently keeps clients informed so predictability replaces the unpredictability that characterizes traumatic environments."
+  },
+  {
+    "id": "caf10_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "TF-CBT uses the acronym PRACTICE to describe its eight components. Which phase of treatment does the 'T' component (Trauma narrative and processing) belong to?",
+    "options": [
+      "Stabilization phase",
+      "Narrative phase",
+      "Integration phase",
+      "Assessment phase"
+    ],
+    "correct_index": 1,
+    "rationale": "The PRACTICE model divides into three phases: Stabilization (P-R-A-C), Narrative (T), and Integration (I-C-E). The 'T' — Trauma narrative and processing — is the singular component in the Narrative phase, the core exposure element of TF-CBT."
+  },
+  {
+    "id": "caf10_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Which of the following accurately describes the 'P' component in the TF-CBT PRACTICE acronym?",
+    "options": [
+      "Psychoeducation and parenting skills",
+      "Processing the trauma narrative",
+      "Polyvagal regulation techniques",
+      "Play-based exposure activities"
+    ],
+    "correct_index": 0,
+    "rationale": "P stands for 'Psychoeducation and parenting,' the foundational first component of TF-CBT's stabilization phase. It is frequently confused with the T (Trauma narrative) component."
+  },
+  {
+    "id": "caf10_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "One distinguishing feature of TF-CBT compared to other trauma models is:",
+    "options": [
+      "It is delivered exclusively in group format",
+      "Caregivers are involved and join most sessions throughout treatment",
+      "It is designed only for adolescents aged 13 and older",
+      "It avoids any discussion of the traumatic event to prevent re-traumatization"
+    ],
+    "correct_index": 1,
+    "rationale": "In TF-CBT 'caregivers join most sessions' and 'gradual exposure runs through every component.' Active caregiver involvement is a defining and evidence-supported feature of this model."
+  },
+  {
+    "id": "caf10_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "EMDR is grounded in which theoretical framework?",
+    "options": [
+      "Cognitive behavioral theory",
+      "Polyvagal theory",
+      "Adaptive Information Processing (AIP)",
+      "Attachment theory"
+    ],
+    "correct_index": 2,
+    "rationale": "EMDR is an eight-phase model based on Adaptive Information Processing (AIP), the theory that trauma blocks the brain's natural information-processing system, and bilateral stimulation facilitates reprocessing."
+  },
+  {
+    "id": "caf10_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Play therapy is particularly well-suited for which trauma population?",
+    "options": [
+      "Adolescents aged 15–18 who resist verbal processing",
+      "Young or less verbal children who process experientially through play",
+      "Adults with complex PTSD who have failed other treatments",
+      "School-aged children exclusively between ages 6 and 11"
+    ],
+    "correct_index": 1,
+    "rationale": "Play therapy offers 'experiential processing through play' and 'fits young or less verbal children,' making it ideal when children cannot or will not engage in the verbal demands of TF-CBT or EMDR."
+  },
+  {
+    "id": "caf10_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "When selecting a trauma treatment model, which four factors should guide the counselor's choice?",
+    "options": [
+      "Client insurance coverage, session length, and office location",
+      "Age, verbal ability, caregiver availability, and counselor training",
+      "Diagnosis severity, school grade, and referral source",
+      "Client gender, ethnicity, and ACE score only"
+    ],
+    "correct_index": 1,
+    "rationale": "Choose by 'age, verbal ability, caregiver availability, and your training.' These four practical factors guide model selection rather than diagnosis alone."
+  },
+  {
+    "id": "caf10_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "An individual-level RISK factor for trauma impact is:",
+    "options": [
+      "Access to economic help and mental health care",
+      "Positive peer friendships and networks",
+      "Fun, positive activities with the family",
+      "Does not feel close to caregivers and cannot talk to them"
+    ],
+    "correct_index": 3,
+    "rationale": "Individual-level risk is 'does not feel close to caregivers; cannot talk to them,' in direct contrast to the individual-level protective factor of 'positive friendships and peer networks.'"
+  },
+  {
+    "id": "caf10_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Which of the following represents a COMMUNITY-level protective factor against trauma impact?",
+    "options": [
+      "Neighbors who do not know or look out for each other",
+      "Caregivers with limited understanding of child development",
+      "Access to economic help, health and mental health care, and safe childcare",
+      "Fun, positive family activities together"
+    ],
+    "correct_index": 2,
+    "rationale": "Community-level protective factor: 'access to economic help, health and mental health care, safe childcare,' in contrast to the community risk factor of neighbors who are disconnected from one another."
+  },
+  {
+    "id": "caf10_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "An 8-year-old was in a car crash in August. He now refuses to ride in cars, re-enacts the crash with toy cars at recess, and has daily stomachaches before school. His mom avoids talking about the crash. What type of trauma does his presentation most closely reflect?",
+    "options": [
+      "Complex / Type II trauma, because the trauma is ongoing within a caregiving relationship",
+      "Chronic trauma, because he has had many separate traumatic events",
+      "Acute / Type I trauma, a single-incident event with PTSD-like symptoms in the 6–11 age range",
+      "Developmental trauma, because the crash occurred during a sensitive period"
+    ],
+    "correct_index": 2,
+    "rationale": "A car crash is a single event (Acute/Type I). Symptoms — avoidance, somatic complaints, and repetitive re-enactment — are consistent with Type I PTSD presentation in the 6–11 age group."
+  },
+  {
+    "id": "caf10_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "The 'Voice and choice' principle of trauma-informed practice primarily addresses which therapeutic need?",
+    "options": [
+      "Helping clients verbally process their trauma narrative",
+      "Giving clients options at every step to restore a sense of agency and control",
+      "Ensuring the counselor makes all clinical decisions to prevent client overwhelm",
+      "Teaching clients to advocate for themselves in legal proceedings"
+    ],
+    "correct_index": 1,
+    "rationale": "Voice and Choice is 'options at every step.' Because trauma — especially complex trauma — involves loss of control, restoring agency through choice is a core healing mechanism in trauma-informed practice."
+  },
+  {
+    "id": "caf10_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Which trauma-focused model specifically addresses 'patterns that affect the whole family' rather than focusing treatment on the individual child alone?",
+    "options": [
+      "TF-CBT",
+      "EMDR",
+      "Play therapy",
+      "Family systems approach"
+    ],
+    "correct_index": 3,
+    "rationale": "The Family Systems approach 'addresses patterns that affect the whole family.' While TF-CBT involves caregivers, the family systems model explicitly conceptualizes trauma impact at the family-system level."
+  },
+  {
+    "id": "caf10_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "Which is a characteristic warning sign of trauma in adolescents aged 12–18 that is DISTINCT from younger age groups?",
+    "options": [
+      "Regression in toileting or speech",
+      "Separation distress and clinginess",
+      "Withdrawing from friends and refusing to leave home",
+      "Withdrawing or resisting authority, disruptive behavior, and high-risk behavior"
+    ],
+    "correct_index": 3,
+    "rationale": "Ages 12–18 warning signs: 'withdraws or resists authority, disruptive at home or school, high-risk behavior' — age-appropriate externalized responses that differ from the regression (0–5) and withdrawal/aggression (6–11) patterns."
+  },
+  {
+    "id": "caf10_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 10: Trauma & Trauma-Informed Practice",
+    "question": "The 'Collaboration' principle of trauma-informed care means:",
+    "options": [
+      "The counselor collaborates with other professionals without informing the client",
+      "Power is shared and decisions are made with the client, not for them",
+      "The client must agree to every treatment decision before sessions begin",
+      "Peer counselors and clients co-lead group therapy sessions"
+    ],
+    "correct_index": 1,
+    "rationale": "Collaboration is 'power shared, decisions made with' — an explicitly non-hierarchical stance that counters the powerlessness of trauma. It is distinct from Peer Support (shared experience as healing) or simple consent procedures."
+  }
+]

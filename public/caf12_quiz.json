@@ -1,0 +1,282 @@
+[
+  {
+    "id": "caf12_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "Which of the following best distinguishes 'grief' from 'bereavement'?",
+    "options": [
+      "Grief is the objective fact of loss; bereavement is the internal emotional response",
+      "Bereavement is the state of having experienced a loss; grief is the internal emotional and psychological response to that loss",
+      "Mourning refers to private feelings while grief refers to public rituals",
+      "Grief and bereavement are interchangeable clinical terms with no meaningful distinction"
+    ],
+    "correct_index": 1,
+    "rationale": "Bereavement is the objective condition — the state of having lost someone or something. Grief is the internal cognitive, emotional, and physical response to that loss. Mourning refers to the outward, often culturally influenced expression of grief. The three terms are related but distinct."
+  },
+  {
+    "id": "caf12_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "According to Maria Nagy's (1948) research on childhood understanding of death, a child between approximately ages 5–9 typically understands death as:",
+    "options": [
+      "A permanent, universal, and inevitable biological event",
+      "A temporary and reversible absence, like sleep or a trip",
+      "A personified external entity (e.g., 'the death man') that takes people away",
+      "A purely abstract concept with no personal relevance"
+    ],
+    "correct_index": 2,
+    "rationale": "In Nagy's Stage 2 (approximately ages 5–9), children personify death — often as a skeleton, ghost, or 'death man.' They understand death is real but believe it can be escaped if one is clever enough or lucky enough to avoid the personified figure. Stage 1 (0–5) views death as reversible; Stage 3 (9+) understands death as universal, inevitable, and biological."
+  },
+  {
+    "id": "caf12_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "Worden's Task II in his four tasks of mourning requires the bereaved to:",
+    "options": [
+      "Accept the reality that the person has died",
+      "Find an enduring connection with the deceased while embarking on a new life",
+      "Work through the pain of grief rather than avoiding or suppressing it",
+      "Adjust to an environment in which the deceased is missing"
+    ],
+    "correct_index": 2,
+    "rationale": "Worden's four tasks are: (1) Accept the reality of the loss; (2) Work through the pain of grief — allowing grief to be felt rather than bypassed; (3) Adjust to an environment without the deceased; (4) Find an enduring connection with the deceased while embarking on a new life. Task II is about processing, not avoiding, the pain."
+  },
+  {
+    "id": "caf12_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "A major evidence-based critique of Kübler-Ross's DABDA stage model is that:",
+    "options": [
+      "The model only applies to adults and has never been tested with children",
+      "It omits depression as a core grief response",
+      "Research does not support a linear progression through stages, and not all individuals experience every stage",
+      "Acceptance is clinically harmful because it prematurely ends grief work"
+    ],
+    "correct_index": 2,
+    "rationale": "The primary critique of DABDA (Denial, Anger, Bargaining, Depression, Acceptance) is that stages are not sequential or universal. Empirical research shows grievers cycle through states in variable order, skip stages, or return to earlier ones. Kübler-Ross herself clarified the stages were never meant to be linear, though they are frequently misapplied that way in clinical settings."
+  },
+  {
+    "id": "caf12_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "Ken Doka's concept of 'disenfranchised grief' refers to grief that:",
+    "options": [
+      "Is accompanied by a clinical diagnosis of complicated grief disorder",
+      "Is not openly acknowledged, publicly mourned, or socially supported because the relationship or loss is not recognized",
+      "Occurs in children who have not yet developed language to express emotional pain",
+      "Is culturally stigmatized only in Western societies"
+    ],
+    "correct_index": 1,
+    "rationale": "Doka (1989) defined disenfranchised grief as grief that is not publicly acknowledged or socially validated. Examples include grief over a pet, grief following a miscarriage, grief over a secret relationship, grief when the deceased was an ex-partner, or grief experienced by an estranged family member. Without social recognition, the griever lacks permission to grieve and community support."
+  },
+  {
+    "id": "caf12_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "Which of the following scenarios most clearly represents complicated (prolonged) grief disorder rather than uncomplicated grief?",
+    "options": [
+      "A child cries daily for two weeks after a grandparent's death",
+      "An adolescent feels sad and distracted for several months following a parent's death",
+      "An adult continues to experience debilitating yearning, identity disruption, and inability to function 18 months after a spouse's death with no improvement",
+      "A child temporarily regresses to bedwetting in the first month after a sibling dies"
+    ],
+    "correct_index": 2,
+    "rationale": "Complicated grief (Prolonged Grief Disorder in DSM-5-TR) is marked by prolonged duration beyond expected cultural norms (often 12+ months), high intensity, significant functional impairment, and no natural trajectory toward adaptation. Brief regression, sadness, and distraction in the weeks or months immediately following a death are within the range of normal (uncomplicated) grief responses."
+  },
+  {
+    "id": "caf12_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "Anticipatory grief is best described as:",
+    "options": [
+      "Grief that begins only after the official diagnosis of terminal illness",
+      "Grief that occurs before an expected loss, such as during a loved one's terminal illness or a military deployment",
+      "A maladaptive pattern where the griever mourns excessively in advance and then feels no grief after the actual death",
+      "Grief that is anticipatory only in children; adults cannot experience it"
+    ],
+    "correct_index": 1,
+    "rationale": "Anticipatory grief is the mourning process that begins before the actual death or loss occurs. Common triggers include terminal illness, progressive neurodegenerative disease, or prolonged military deployment. It allows some preparation but does not eliminate grief after the loss; it may also complicate the griever's relationship with the dying person during the remaining time."
+  },
+  {
+    "id": "caf12_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "When a parent dies and the surviving family loses their primary income, the family home, and the routine structured around that parent's schedule, these additional losses are called:",
+    "options": [
+      "Traumatic loss extensions",
+      "Secondary losses",
+      "Anticipatory stressors",
+      "Complicated bereavement multipliers"
+    ],
+    "correct_index": 1,
+    "rationale": "Secondary losses are the cascade of additional losses that follow a primary loss. Examples include loss of financial security, loss of the family home, loss of daily routines, loss of a parental role model, and loss of identity. Clinically, counselors must assess secondary losses because they can be as painful as the primary loss and significantly complicate the grief process."
+  },
+  {
+    "id": "caf12_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "A school-age child (ages 6–11) who appears to show little outward emotion after a parent's death and quickly returns to playing with friends is most likely:",
+    "options": [
+      "Experiencing prolonged grief disorder and should be referred for inpatient treatment",
+      "In denial, which requires immediate therapeutic confrontation",
+      "Exhibiting a developmentally typical grief response — school-age children often compartmentalize and may appear unaffected between grief bursts",
+      "Showing signs of reactive attachment disorder triggered by the death"
+    ],
+    "correct_index": 2,
+    "rationale": "School-age children typically grieve in doses — they can be visibly distressed one moment and playing normally the next. This compartmentalization is developmentally normal, not a pathological absence of grief. Counselors should not interpret the apparent return to normal functioning as a sign the child does not need support; grief resurfaces around developmental milestones."
+  },
+  {
+    "id": "caf12_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "When a child's loss involves a sudden, violent, or witnessed death, the clinically recommended sequence of treatment is:",
+    "options": [
+      "Begin grief work immediately, as early processing prevents traumatization",
+      "Address trauma symptoms first before beginning grief work, since unprocessed trauma blocks healthy grieving",
+      "Refer immediately to psychiatry for medication evaluation before beginning any counseling",
+      "Use the DABDA model exclusively because it is validated for traumatic loss"
+    ],
+    "correct_index": 1,
+    "rationale": "Traumatic grief — involving sudden, violent, or witnessed death — requires that trauma processing precede grief work. When a child is in a state of trauma-based hyperarousal, avoidance, or intrusion, traditional grief interventions are ineffective and can even be retraumatizing. Trauma-focused approaches (e.g., TF-CBT) must stabilize the trauma response before the child can engage in the tasks of mourning."
+  },
+  {
+    "id": "caf12_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "When using bibliotherapy with a grieving child, which principle is most important for the counselor to follow?",
+    "options": [
+      "Only books written by licensed mental health professionals should be used",
+      "The book should contain graphic descriptions of death to desensitize the child",
+      "Select age-appropriate books that match the child's loss experience, and always follow up with discussion to process the child's reactions",
+      "Books should be assigned as homework and read by the child independently to build autonomy"
+    ],
+    "correct_index": 2,
+    "rationale": "Effective bibliotherapy requires two components: (1) selecting books that are developmentally appropriate and relevant to the child's specific loss, and (2) following up with guided discussion. The discussion component is essential — without it, the therapeutic benefit is minimal. Books serve as projective distance that can lower defenses, but the counselor must actively facilitate processing of what emerges."
+  },
+  {
+    "id": "caf12_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "In play therapy with grieving children, sand tray and symbolic play serve which primary therapeutic function?",
+    "options": [
+      "Providing an accurate behavioral measure of the child's stage of grief",
+      "Replacing verbal therapy entirely, since children cannot articulate grief",
+      "Giving the child a projective medium to externalize, symbolize, and process loss experiences that may be preverbal or too overwhelming for direct verbal expression",
+      "Entertaining the child while parents complete intake paperwork"
+    ],
+    "correct_index": 2,
+    "rationale": "Play therapy techniques, including sand tray and symbolic play, leverage the child's natural language of play to externalize internal experiences. For grief, these modalities allow children to symbolically re-enact the loss, give voice to feelings they cannot articulate, and experiment with resolution. The projective distance of symbolic play reduces the threat of direct emotional confrontation."
+  },
+  {
+    "id": "caf12_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "In the immediate aftermath of a student suicide, the primary goals of school-based postvention are:",
+    "options": [
+      "Identify and punish students who may have encouraged the deceased and conduct a threat assessment of all students",
+      "Prevent suicide contagion (copycat suicides), provide emotional support to affected students and staff, and stabilize the school community",
+      "Immediately remove all reminders of the deceased from the school environment and discourage open discussion",
+      "Notify all families by social media to ensure rapid, wide-reaching communication"
+    ],
+    "correct_index": 1,
+    "rationale": "Postvention after school suicide follows evidence-based protocols (e.g., from AFSP, SAMHSA) with the dual goals of preventing suicide contagion — the well-documented phenomenon of cluster suicides following a peer's death — and providing grief support to the community. Schools should avoid glamorizing or sensationalizing the death while still allowing open, supported grieving. Social media notification and removal of all reminders are contraindicated practices."
+  },
+  {
+    "id": "caf12_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "A child tells her school counselor that her dog died and she is devastated. Her teacher said, 'It's just a dog — get over it.' From a grief counseling perspective, the counselor should understand this situation as:",
+    "options": [
+      "Appropriate — pet loss is not a clinically significant grief event",
+      "An example of disenfranchised grief, where the child's loss is not recognized as legitimate, and the counselor should validate the child's grief fully",
+      "A complicated grief situation requiring a full psychological assessment",
+      "A sign that the child is using the pet's death as a displacement defense for another underlying issue"
+    ],
+    "correct_index": 1,
+    "rationale": "Pet loss is a classic example of disenfranchised grief (Doka). It is frequently the first death experience a child has, and the relationship with the pet may be one of the most emotionally significant in the child's life. When the loss is minimized by adults ('it's just a dog'), the child is doubly harmed: by the loss itself and by the removal of permission to grieve. The counselor's role is to fully validate the grief."
+  },
+  {
+    "id": "caf12_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "From a systemic perspective, when a parent is in acute grief following the death of a spouse, the counselor working with the children should:",
+    "options": [
+      "Treat only the children in isolation and avoid involving the grieving parent to protect them from further stress",
+      "Refer the family to inpatient psychiatric care as the first step",
+      "Recognize that the surviving parent's grief capacity directly affects the children's grief experience, and consider supporting the parent's grief as part of the systemic intervention",
+      "Tell the surviving parent to suppress their own grief until the children's grief is fully resolved"
+    ],
+    "correct_index": 2,
+    "rationale": "A systemic perspective recognizes that children's grief is embedded in the family system. When a surviving parent is overwhelmed by their own grief, parental availability — emotional, physical, and regulatory — is compromised, leaving children without the co-regulation support they need. Effective family grief intervention includes attending to the surviving parent's grief, as parental coping is one of the strongest predictors of children's grief outcomes."
+  },
+  {
+    "id": "caf12_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "An 8-year-old whose parents are divorcing tells her counselor, 'Maybe if I'm really good, Mom and Dad will get back together.' This statement reflects which grief-related developmental phenomenon?",
+    "options": [
+      "Prolonged grief disorder with magical thinking features",
+      "Magical thinking — a developmentally expected cognitive distortion in which the child believes their behavior can reverse or undo the loss",
+      "An appropriate coping strategy that the counselor should reinforce",
+      "Parentification, indicating the child has assumed excessive family responsibility"
+    ],
+    "correct_index": 1,
+    "rationale": "Magical thinking is common in children processing loss, including divorce. Children in the preoperational and early concrete operational stages often believe they caused the loss or can undo it through behavior. Divorce triggers grief responses across developmental stages, and magical thinking is particularly prominent in younger school-age children. The counselor should gently reality-test while validating the child's wish and underlying feelings."
+  },
+  {
+    "id": "caf12_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "When explaining death to a young child (ages 3–6), which approach is most developmentally appropriate?",
+    "options": [
+      "Use euphemisms such as 'passed away,' 'went to sleep,' or 'we lost them' to soften the concept",
+      "Avoid any discussion of death and redirect the child to play activities until they are old enough to understand",
+      "Use honest, concrete, and direct language (e.g., 'Grandma died — her body stopped working and she will not come back') matched to the child's developmental level",
+      "Provide a detailed biological explanation of the dying process to satisfy the child's curiosity"
+    ],
+    "correct_index": 2,
+    "rationale": "Research and clinical consensus strongly recommend honest, concrete, developmentally appropriate language when explaining death to young children. Euphemisms like 'passed away,' 'went to sleep,' or 'went on a journey' are confusing and can create anxiety (e.g., fear of sleeping). Young children need direct, simple language that affirms the finality of death without frightening details, and they need space to ask questions."
+  },
+  {
+    "id": "caf12_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "Which of the following is a unique clinical consideration when a child experiences the death of a sibling?",
+    "options": [
+      "Sibling grief is typically less intense than parental grief and rarely requires clinical attention",
+      "Surviving children may experience survivor guilt, feel invisible in a grief-consumed family, and may have reduced access to parental support due to the parents' own profound grief",
+      "Children who lose a sibling are at lower risk for complicated grief because they are less attached to siblings than to parents",
+      "The primary intervention is to quickly replace the child's focus with new activities and friendships"
+    ],
+    "correct_index": 1,
+    "rationale": "Death of a sibling creates multiple compounding risks: (1) survivor guilt — 'Why did I survive and not them?'; (2) the 'forgotten mourner' phenomenon — parents are so consumed by grief that surviving children's needs go unmet; (3) loss of a peer relationship, potential playmate, and confidant. Clinicians must actively address the surviving child's grief while also attending to the whole family system."
+  },
+  {
+    "id": "caf12_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "An adolescent who recently lost a close friend to an overdose begins skipping school, increasing substance use, and engaging in reckless behavior. This pattern most likely reflects:",
+    "options": [
+      "Conduct disorder triggered by the peer's death",
+      "A developmentally characteristic grief response in adolescents, who often externalize grief through risk behaviors rather than verbal expression",
+      "Antisocial personality features that predate the loss",
+      "Malingering to avoid academic obligations"
+    ],
+    "correct_index": 1,
+    "rationale": "Adolescents commonly externalize grief through behavioral changes rather than direct emotional expression. Risk behaviors (substance use, recklessness, school avoidance), 'grief bursts' — sudden waves of intense emotion — and social withdrawal are all characteristic adolescent grief responses. The counselor should understand these behaviors as grief expressions and work with the adolescent to build healthier coping, not simply address the behaviors in isolation."
+  },
+  {
+    "id": "caf12_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 12: Grief & Loss Counseling",
+    "question": "A counselor working with a family from a culture that practices elaborate multi-day mourning rituals, ancestor veneration, and believes the deceased continues to communicate with the living should:",
+    "options": [
+      "Gently challenge these beliefs as they may interfere with Worden's Task IV (relocating the deceased)",
+      "Refer the family to a culturally specific bereavement program and decline to work with them directly",
+      "Recognize that grief expression is profoundly shaped by cultural and spiritual frameworks and incorporate the family's beliefs and practices as strengths in the counseling process",
+      "Apply the DABDA model universally, as Kübler-Ross's stages have been validated across all cultures"
+    ],
+    "correct_index": 2,
+    "rationale": "Cultural humility is essential in grief counseling. Mourning practices, timelines, beliefs about the afterlife, ancestor relationships, and acceptable expressions of grief vary enormously across cultures. What appears as 'pathological' from a Western secular framework (e.g., ongoing communication with the deceased) may be normative and adaptive within a specific cultural or spiritual context. Counselors must assess grief through the client's cultural lens, not impose a culturally specific model."
+  }
+]

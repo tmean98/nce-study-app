@@ -39,6 +39,17 @@ const CAF_CHAPTERS = [
   { id: 'caf07', name: 'CAF Ch 7', num: '7', title: 'REBT with Children & Adolescents',  questions: 10 },
 ]
 
+const CAF_FINAL_CHAPTERS = [
+  { id: 'caf08', name: 'CAF Ch 8',  num: '8',  title: 'Exceptionalities',                       questions: 20 },
+  { id: 'caf09', name: 'CAF Ch 9',  num: '9',  title: 'Diverse Backgrounds & Culture',           questions: 20 },
+  { id: 'caf10', name: 'CAF Ch 10', num: '10', title: 'Trauma & Trauma-Informed Practice',       questions: 20 },
+  { id: 'caf11', name: 'CAF Ch 11', num: '11', title: 'At-Risk Youth & Mandated Reporting',      questions: 20 },
+  { id: 'caf12', name: 'CAF Ch 12', num: '12', title: 'Grief & Loss Counseling',                 questions: 20 },
+  { id: 'caf13', name: 'CAF Ch 13', num: '13', title: 'Small Group Counseling',                  questions: 20 },
+  { id: 'caf14', name: 'CAF Ch 14', num: '14', title: 'Working with Parents',                    questions: 20 },
+  { id: 'caf15', name: 'CAF Ch 15', num: '15', title: 'Working with Families',                   questions: 20 },
+]
+
 const CHAPTERS = [
   { id: 'ch03', name: 'Ch 3',  num: '03', title: 'Human Growth & Development',       questions: 100 },
   { id: 'ch04', name: 'Ch 4',  num: '04', title: 'Social & Cultural Diversity',       questions: 100 },
@@ -201,6 +212,18 @@ export default function App() {
     const shuffled = allData.flat().sort(() => Math.random() - 0.5)
     setData(shuffled)
     setActiveChapter({ id: 'caf_exam', name: 'CAF', title: 'Midterm Practice Exam' })
+    setView('caf_exam')
+    setLoading(false)
+  }
+
+  async function openCAFFinalExam() {
+    setLoading(true)
+    const allData = await Promise.all(
+      CAF_FINAL_CHAPTERS.map(ch => fetch(`/${ch.id}_quiz.json?v=3`, { cache: 'no-store' }).then(r => r.json()))
+    )
+    const shuffled = allData.flat().sort(() => Math.random() - 0.5)
+    setData(shuffled)
+    setActiveChapter({ id: 'caf_final_exam', name: 'CAF', title: 'Final Exam Practice' })
     setView('caf_exam')
     setLoading(false)
   }
@@ -494,6 +517,56 @@ export default function App() {
                 )
               })}
             </div>
+
+            {/* ── Final Exam Section ── */}
+            <div style={{ marginTop: '3rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', marginBottom: '0.5rem' }}>
+                <div>
+                  <p style={{ fontSize: '0.7rem', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>COUN 6103 · FINAL EXAM DEC 3 · 90 MIN</p>
+                  <h2 style={{ fontSize: '1.5rem', fontWeight: 700 }}>Final Exam — Chapters 8–15</h2>
+                </div>
+                <button className="exam-hero-cta" style={{ fontSize: '0.78rem', padding: '10px 20px' }} onClick={openCAFFinalExam} disabled={loading}>
+                  {loading ? 'LOADING…' : '160-Q Final Practice Exam →'}
+                </button>
+              </div>
+              <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '2rem' }}>Vernon &amp; Schimmel — Chapters 8–15</p>
+              <div className="chapter-grid">
+                {CAF_FINAL_CHAPTERS.map(ch => {
+                  const chMastered = masteredByChapter[ch.id] || 0
+                  const chTotal = ch.questions
+                  const chPct = Math.round((chMastered / chTotal) * 100)
+                  const complete = chMastered === chTotal
+                  const started = chMastered > 0
+                  return (
+                    <div key={ch.id} className={`chapter-card${complete ? ' chapter-card-complete' : ''}`}>
+                      <div className="chapter-card-inner">
+                        <div className="chapter-card-numeral">{ch.num}</div>
+                        <div className="chapter-card-body">
+                          <p className="chapter-card-title">{ch.title}</p>
+                          <p className="chapter-card-meta">{ch.questions} QUESTIONS</p>
+                          {started && (
+                            <div className="chapter-card-bar-wrap">
+                              <div className="chapter-card-bar" style={{ width: `${chPct}%`, background: complete ? '#22c55e' : undefined }} />
+                            </div>
+                          )}
+                          <div className="chapter-card-footer">
+                            <span className="chapter-card-score">
+                              {complete ? '✓ Complete' : started ? `${chMastered} / ${chTotal} mastered` : 'Not started'}
+                            </span>
+                            <div className="chapter-card-actions">
+                              <button className="ch-btn ch-btn-primary" onClick={() => openView(ch, 'quiz')}>
+                                {started ? 'Continue →' : 'Study →'}
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  )
+                })}
+              </div>
+            </div>
+
           </div>
         </main>
       )}

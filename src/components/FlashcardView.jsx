@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useStarred } from '../lib/useStarred'
 import FlagModal from './FlagModal'
 
-export default function FlashcardView({ cards, chapterName, onBack }) {
+export default function FlashcardView({ cards, chapterName, onBack, userId }) {
   const [index, setIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [starredOnly, setStarredOnly] = useState(false)
@@ -99,7 +99,7 @@ export default function FlashcardView({ cards, chapterName, onBack }) {
         <button className="btn btn-primary" onClick={() => go(1)} disabled={index === total - 1}>Next →</button>
       </div>
 
-      {flagged && <FlagModal item={flagged} type="card" onClose={() => setFlagged(null)} />}
+      {flagged && <FlagModal item={flagged} type="card" onClose={() => setFlagged(null)} userId={userId} />}
     </div>
   )
 }

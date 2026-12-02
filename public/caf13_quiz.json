@@ -1,0 +1,182 @@
+[
+  {
+    "id": "caf13_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "According to the ASCA National Model, which type of group is primarily designed to provide students with knowledge and skills related to a specific topic such as study skills or career planning?",
+    "options": ["Counseling group", "Therapy group", "Psychoeducational group", "Task/work group"],
+    "correct_index": 2,
+    "rationale": "Psychoeducational groups focus on providing information and teaching skills related to a specific topic (e.g., study skills, career planning, social skills). They are preventive in nature and appropriate for school settings where the goal is skill-building and education rather than remediation."
+  },
+  {
+    "id": "caf13_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "A school counselor notices that one member of a counseling group is beginning to disclose highly traumatic material that is beyond the group's scope and may retraumatize the member. Which group leader skill is MOST appropriate in this moment?",
+    "options": ["Linking", "Drawing out", "Blocking", "Cutting off"],
+    "correct_index": 2,
+    "rationale": "Blocking is the leader skill used to protect group members from harmful or inappropriate disclosures. It is different from cutting off, which redirects a monopolizer; blocking specifically prevents content that could be damaging to the disclosing member or the group."
+  },
+  {
+    "id": "caf13_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "In Corey's model of group development, which stage is characterized by members testing the leader, challenging group norms, and experiencing conflict and resistance?",
+    "options": ["Initial stage", "Transition stage", "Working stage", "Termination stage"],
+    "correct_index": 1,
+    "rationale": "The transition stage in Corey's model is marked by anxiety, defensiveness, resistance, and power struggles. Members may challenge the leader and each other. This stage parallels Tuckman's 'storming' phase and must be navigated successfully to reach productive work."
+  },
+  {
+    "id": "caf13_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which of Yalom's therapeutic factors refers to the experience of discovering that one's problems are not unique and that others share similar struggles?",
+    "options": ["Altruism", "Instillation of hope", "Universality", "Cohesion"],
+    "correct_index": 2,
+    "rationale": "Universality is the therapeutic factor describing the relief and validation members experience when they learn that others share their problems and feelings. This is often cited as one of the most powerful early benefits of group participation."
+  },
+  {
+    "id": "caf13_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "What is the recommended group size for a counseling group with elementary school-aged children?",
+    "options": ["2–3 members", "4–6 members", "6–8 members", "8–10 members"],
+    "correct_index": 1,
+    "rationale": "For elementary-aged children, a group size of 4–6 members is recommended. Younger children need more individualized attention and smaller groups allow the leader to manage developmental needs. Middle and high school groups can accommodate 6–8 members."
+  },
+  {
+    "id": "caf13_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "During informed consent for a school counseling group, a student asks whether the counselor can guarantee that what is shared in the group will stay private. The ethically correct response is:",
+    "options": ["Yes, group confidentiality is legally protected in schools.", "The counselor can guarantee their own silence but cannot guarantee other members will not disclose information.", "Confidentiality in groups works exactly the same as in individual counseling.", "The counselor should avoid discussing confidentiality limitations to prevent anxiety."],
+    "correct_index": 1,
+    "rationale": "A critical ethical limitation in group counseling is that the counselor can pledge their own confidentiality but cannot control or guarantee the behavior of other group members. This limitation must be clearly addressed during informed consent and group orientation."
+  },
+  {
+    "id": "caf13_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Tuckman's 'norming' stage of group development most closely corresponds to which stage in Corey's model?",
+    "options": ["Initial stage", "Transition stage", "Working stage", "Termination stage"],
+    "correct_index": 2,
+    "rationale": "Tuckman's norming stage, where the group establishes cohesion and cooperative norms, corresponds to the beginning of Corey's working stage. In both models, conflict has been resolved and members are ready to engage productively with the group's goals."
+  },
+  {
+    "id": "caf13_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "A school counselor is running a group and observes that one member consistently dominates the conversation, preventing others from participating. The MOST appropriate leader skill to use is:",
+    "options": ["Blocking", "Linking", "Cutting off", "Drawing out"],
+    "correct_index": 2,
+    "rationale": "Cutting off is used to redirect a member who is monopolizing group time, telling lengthy stories, or dominating discussion. This is distinct from blocking, which addresses potentially harmful disclosures. Cutting off is a process intervention to restore equitable participation."
+  },
+  {
+    "id": "caf13_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which of the following BEST describes the purpose of pre-group screening in school counseling?",
+    "options": ["To ensure the group has an even gender balance", "To assess each potential member's suitability for the group and identify contraindications", "To obtain parental permission for all group activities", "To determine the theoretical orientation the counselor will use"],
+    "correct_index": 1,
+    "rationale": "Pre-group screening allows the counselor to assess whether a student is appropriate for the specific group, identify any contraindications (e.g., acute crisis, severe psychopathology), and prepare members for the group experience. It is an essential ethical and clinical step."
+  },
+  {
+    "id": "caf13_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which Yalom therapeutic factor is operating when a group member who struggled with authority figures as a child begins to relate differently to the group leader, working through those earlier relational patterns?",
+    "options": ["Catharsis", "Imitative behavior", "Corrective recapitulation of the primary family group", "Interpersonal learning"],
+    "correct_index": 2,
+    "rationale": "Corrective recapitulation of the primary family group refers to members re-experiencing and reworking early family dynamics within the group. The group becomes a 'family analog' where members can practice new ways of relating that were not possible in their families of origin."
+  },
+  {
+    "id": "caf13_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which of the following is an ADVANTAGE of a closed group format compared to an open group format?",
+    "options": ["New members can join at any time, increasing diversity", "The group develops greater cohesion because membership remains stable", "Members who leave are easily replaced without disrupting the group", "Open enrollment allows the group to continue indefinitely"],
+    "correct_index": 1,
+    "rationale": "Closed groups, in which membership is fixed from the start, tend to develop greater cohesion and trust because members go through the stages of group development together without disruption. This stability is especially valuable in school-based counseling groups."
+  },
+  {
+    "id": "caf13_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "In school-based group counseling, which of the following represents the BEST practice recommendation for session frequency and duration?",
+    "options": ["Daily sessions of 20–30 minutes", "Biweekly sessions of 90 minutes each", "Weekly sessions of 45–60 minutes", "Monthly sessions of 2 hours each"],
+    "correct_index": 2,
+    "rationale": "Best practice in school counseling recommends weekly group sessions lasting 45–60 minutes. This frequency maintains continuity and momentum while fitting within school scheduling constraints. Daily sessions are impractical, and monthly sessions are insufficient for therapeutic progress."
+  },
+  {
+    "id": "caf13_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "An 8th-grade student in a group begins experiencing a crisis that exceeds the group's scope and requires intensive individual attention. The ethically appropriate action is to:",
+    "options": ["Address the crisis within the group to model transparency", "Refer the student to individual counseling while possibly maintaining group membership", "Remove the student from the group permanently without explanation", "Continue group treatment because individual referral would stigmatize the student"],
+    "correct_index": 1,
+    "rationale": "When a group member's needs exceed what the group can provide, the counselor is ethically obligated to refer the student to individual counseling or more intensive services. In some cases the student may continue in the group as a supplement, but the individual needs must be addressed."
+  },
+  {
+    "id": "caf13_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which of the following BEST distinguishes 'process' from 'content' in group counseling?",
+    "options": ["Content is the leader's theoretical model; process is the members' responses to it", "Content refers to what is being discussed; process refers to how the group is interacting and relating", "Process is the written curriculum; content is spontaneous member discussion", "Content is verbal communication; process is nonverbal communication only"],
+    "correct_index": 1,
+    "rationale": "In group work, content refers to the subject matter or topics being discussed, while process refers to the underlying dynamics — how members interact, relate, respond emotionally, and function as a group. Skilled leaders attend to both but especially use process observations to deepen group work."
+  },
+  {
+    "id": "caf13_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Mandatory group membership — requiring students to attend a counseling group — raises which primary ethical concern?",
+    "options": ["It violates school district scheduling policies", "It undermines member autonomy and informed consent, potentially reducing therapeutic benefit", "It is prohibited by ASCA standards in all circumstances", "It increases group cohesion because all members are equally committed"],
+    "correct_index": 1,
+    "rationale": "Mandatory group participation raises ethical concerns around autonomy and informed consent. Counseling is most effective when members choose to participate. Coerced attendance can create resistance and undermine the therapeutic alliance. Counselors should explore options for voluntary participation whenever possible."
+  },
+  {
+    "id": "caf13_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "According to Vernon and Schimmel, how does the developmental level of group members MOST influence the group counselor's approach?",
+    "options": ["Older adolescents require more structured activities than younger children", "Younger children need more concrete, activity-based approaches while adolescents can handle more verbal processing", "Developmental level determines only the topic selection, not the leader's style", "All developmental levels benefit equally from the same group structure"],
+    "correct_index": 1,
+    "rationale": "Developmental considerations are central to effective group work with children and adolescents. Younger children benefit from concrete activities, games, and shorter processing segments. Adolescents can engage in more abstract discussion, deeper self-disclosure, and verbal processing of complex emotions."
+  },
+  {
+    "id": "caf13_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which of Yalom's therapeutic factors is MOST directly operating when a group member stops feeling alone with their problem after hearing that peers have experienced the same thing?",
+    "options": ["Altruism", "Universality", "Cohesion", "Instillation of hope"],
+    "correct_index": 1,
+    "rationale": "Universality specifically addresses the relief of discovering that one is not alone in one's struggles. While cohesion and hope are related factors, universality is the precise term for the experience of shared humanity and normalized suffering that occurs when members recognize common experiences."
+  },
+  {
+    "id": "caf13_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "During the termination stage of a counseling group, what is the counselor's PRIMARY responsibility?",
+    "options": ["Introducing new topics to keep members engaged until the final session", "Helping members consolidate gains, process endings, and apply learning to life outside the group", "Transitioning immediately to a new group without processing the ending", "Focusing exclusively on unresolved conflicts to clear the air"],
+    "correct_index": 1,
+    "rationale": "Termination requires the counselor to help members review progress, consolidate learning, process the emotional experience of ending, and plan for transfer of gains to daily life. Ending a group without adequate processing can undermine the work accomplished and leave members feeling abandoned."
+  },
+  {
+    "id": "caf13_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "A school counselor who also teaches a class that includes one of the group members is experiencing which ethical issue?",
+    "options": ["Informed consent violation", "Dual relationship", "Breach of confidentiality", "Scope of practice violation"],
+    "correct_index": 1,
+    "rationale": "A dual relationship exists when the counselor occupies more than one role with a client simultaneously (e.g., counselor and teacher). In school settings this is a significant ethical concern because the evaluative teacher role can undermine the trust and safety essential to therapeutic group work."
+  },
+  {
+    "id": "caf13_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 13: Small Group Counseling",
+    "question": "Which of the following is the BEST example of the leader skill of 'linking' in a group session?",
+    "options": ["Stopping a member from disclosing information that could be harmful to them", "Pointing out to two members that they have both described feeling invisible in their families", "Encouraging a shy member to share their thoughts with the group", "Redirecting a member who has been talking for an extended period"],
+    "correct_index": 1,
+    "rationale": "Linking is the skill of connecting themes, feelings, or experiences across group members to build cohesion and demonstrate universality. By pointing out that two members share a common experience, the leader deepens connection and shows how members can be resources for one another."
+  }
+]

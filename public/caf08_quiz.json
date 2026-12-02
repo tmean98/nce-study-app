@@ -1,0 +1,282 @@
+[
+  {
+    "id": "caf08_q01",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "The Individuals with Disabilities Education Act (IDEA, 2004) guarantees children with disabilities access to which of the following?",
+    "options": [
+      "A free appropriate public education (FAPE) in the least restrictive environment",
+      "A private school placement funded by the federal government",
+      "An annual psychiatric evaluation at no cost to the family",
+      "A one-on-one instructional assistant in every classroom"
+    ],
+    "correct_index": 0,
+    "rationale": "IDEA (2004) mandates FAPE in the least restrictive environment (LRE). It does not guarantee private placement, psychiatric evaluations, or dedicated aides for every child. The IEP process operationalizes FAPE for each eligible student."
+  },
+  {
+    "id": "caf08_q02",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which federal law serves as the legal basis for Section 504 plans in schools, and how does it differ from IDEA?",
+    "options": [
+      "The Every Student Succeeds Act; it focuses on academic accountability rather than disability services",
+      "The Rehabilitation Act of 1973; it is a civil rights law covering any disability that impairs a major life activity, with a broader eligibility threshold than IDEA",
+      "The Americans with Disabilities Act; it applies only to post-secondary institutions and workplaces",
+      "The Elementary and Secondary Education Act; it funds Title I programs for low-income students"
+    ],
+    "correct_index": 1,
+    "rationale": "Section 504 flows from the Rehabilitation Act of 1973 and is a civil rights statute. Its eligibility standard is broader than IDEA — a student only needs a physical or mental impairment that substantially limits a major life activity. IDEA requires both a disability category AND an educational need for specialized instruction."
+  },
+  {
+    "id": "caf08_q03",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "In the Multi-Tiered System of Supports (MTSS) framework, which tier provides universal, whole-group prevention and instruction for ALL students?",
+    "options": [
+      "Tier 3 — intensive, individualized intervention for a few students",
+      "Tier 2 — targeted small-group supplemental support",
+      "Tier 1 — universal supports for all students",
+      "Tier 0 — pre-referral informal accommodations"
+    ],
+    "correct_index": 2,
+    "rationale": "MTSS is a three-tiered pyramid. Tier 1 (universal/primary) serves all students. Tier 2 (targeted/secondary) provides supplemental small-group support. Tier 3 (intensive/tertiary) is for the few students who need individualized, specialized intervention."
+  },
+  {
+    "id": "caf08_q04",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "What is the defining feature of a 'twice-exceptional' (2e) student?",
+    "options": [
+      "A student who has repeated a grade twice due to academic failure",
+      "A student who is both gifted or talented AND has a disability, where each condition can mask the other",
+      "A student who qualifies for two separate IEPs in different disability categories",
+      "A student enrolled in two different special education programs simultaneously"
+    ],
+    "correct_index": 1,
+    "rationale": "Twice-exceptional (2e) refers specifically to students who are gifted or talented AND have a disability (e.g., ASD + high IQ, dyslexia + exceptional reasoning). The critical clinical issue is that the gift can mask the disability and vice versa, delaying identification of both."
+  },
+  {
+    "id": "caf08_q05",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which of the following is the most accurate prevalence estimate for learning disorders among school-aged children according to the American Psychiatric Association?",
+    "options": [
+      "1% to 3%",
+      "5% to 15%",
+      "20% to 25%",
+      "30% to 35%"
+    ],
+    "correct_index": 1,
+    "rationale": "The APA (DSM-5, 2013) estimates the prevalence of specific learning disorders at approximately 5% to 15% of school-aged children. Learning disabilities are the single largest category of students receiving special education services under IDEA."
+  },
+  {
+    "id": "caf08_q06",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Under the IDEA (2004) disability categories, ADHD is most commonly classified under which category when it qualifies a student for special education?",
+    "options": [
+      "Specific Learning Disability (SLD)",
+      "Emotional Disturbance (ED)",
+      "Other Health Impairment (OHI)",
+      "Autism Spectrum Disorder (ASD)"
+    ],
+    "correct_index": 2,
+    "rationale": "ADHD is not a standalone IDEA category. When ADHD substantially limits a child's alertness in the educational environment, it qualifies under Other Health Impairment (OHI). OHI refers to limited strength, vitality, or alertness due to chronic or acute health conditions including ADHD, asthma, epilepsy, and similar conditions."
+  },
+  {
+    "id": "caf08_q07",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which ADHD symptom presentation is MOST prominent in young children and tends to become relatively less obvious by adolescence?",
+    "options": [
+      "Inattention and forgetfulness",
+      "Physical hyperactivity and impulsivity",
+      "Executive function deficits such as poor planning",
+      "Emotional dysregulation and low frustration tolerance"
+    ],
+    "correct_index": 1,
+    "rationale": "In young children, hyperactivity-impulsivity is the primary symptom. As children reach elementary school, inattention becomes more pronounced. In adolescence, overt physical hyperactivity may be replaced by restlessness, fidgeting, and impatience — but inattention and impulsivity often remain."
+  },
+  {
+    "id": "caf08_q08",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Stimulant medications used to treat ADHD (e.g., Ritalin, Adderall, Vyvanse) work primarily by affecting which neurotransmitters?",
+    "options": [
+      "Serotonin and GABA",
+      "Dopamine and norepinephrine",
+      "Acetylcholine and glutamate",
+      "Oxytocin and cortisol"
+    ],
+    "correct_index": 1,
+    "rationale": "Stimulant medications increase brain chemicals dopamine and norepinephrine, which play important roles in thinking and attention. Non-stimulants such as Strattera also affect these systems but through different mechanisms and take longer to show effect."
+  },
+  {
+    "id": "caf08_q09",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Autism Spectrum Disorder (ASD) is characterized by persistent deficits in which two core domains according to DSM-5 criteria?",
+    "options": [
+      "Academic achievement and adaptive behavior",
+      "Social communication/interaction AND restricted, repetitive behaviors/interests",
+      "Attention regulation and sensory processing exclusively",
+      "Language delay and intellectual disability"
+    ],
+    "correct_index": 1,
+    "rationale": "DSM-5 ASD criteria center on two core domains: (1) persistent deficits in social communication and social interaction, and (2) restricted, repetitive patterns of behavior, interests, or activities. Sensory sensitivities fall within the second domain. Not all children with ASD have intellectual disability or language delay."
+  },
+  {
+    "id": "caf08_q10",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which pairing CORRECTLY matches a stigmatizing label with the more accurate, person-first description from the neurodiversity paradigm?",
+    "options": [
+      "'Low functioning' → 'Cognitively impaired'",
+      "'Manipulative meltdown' → 'Overwhelm; nervous system overload'",
+      "'Obsessed with trains' → 'Fixated; needs redirection'",
+      "'She is lazy' → 'Unmotivated; lacks intrinsic drive'"
+    ],
+    "correct_index": 1,
+    "rationale": "The neurodiversity paradigm maps 'manipulative meltdown' to 'overwhelm; nervous system overload,' reflecting that meltdowns are physiological responses, not manipulative behavior. 'Low functioning' maps to 'support needs described by domain,' and 'obsessed with trains' maps to 'deep interest in trains.'"
+  },
+  {
+    "id": "caf08_q11",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "When writing a referral for a student with an exceptionality, best-practice language requires which four criteria?",
+    "options": [
+      "Diagnostic, specific, strength-focused, and time-stamped",
+      "Observable, specific, includes one strength or interest, and uses no motive labels",
+      "Confidential, jargon-free, parent-approved, and IEP-aligned",
+      "Behavioral, historical, teacher-verified, and culturally sensitive"
+    ],
+    "correct_index": 1,
+    "rationale": "Best-practice referral language should be: observable, specific, include one strength or interest, and use no motive labels. This framework moves away from 'manipulative,' 'lazy,' or 'low functioning' language and toward concrete, strengths-aware descriptions."
+  },
+  {
+    "id": "caf08_q12",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Disproportionate representation in special education is a documented concern. Which specific finding regarding African American students is cited in the research?",
+    "options": [
+      "African American students are underrepresented in all disability categories due to under-referral",
+      "African American students are overrepresented in emotional disability and intellectual disability categories",
+      "African American students are overrepresented in gifted and talented programs",
+      "African American students show equal representation across all categories"
+    ],
+    "correct_index": 1,
+    "rationale": "Research (Cruz & Rodl, 2018) found that African American students are overrepresented in emotional disability and intellectual disability categories. Asian students were underrepresented across all categories. This disproportionality reflects systemic issues of race, culture, and bias in referral and assessment processes."
+  },
+  {
+    "id": "caf08_q13",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "An IEP (Individualized Education Program) must reflect which components as specified in IDEA 2004?",
+    "options": [
+      "Only the student's academic deficits and grade-level benchmarks",
+      "The child's strengths, parental concerns, results of the most recent evaluation, and academic, developmental, and functional needs",
+      "Teacher recommendations, administrator approval, and state test scores",
+      "Medical diagnoses, insurance coverage, and community mental health referrals"
+    ],
+    "correct_index": 1,
+    "rationale": "IDEA (2004) specifies that the IEP must reflect: the child's strengths; parental concerns; results of the child's most recent evaluation; and academic, developmental, and functional needs. It is a strength-informed document, not deficit-only."
+  },
+  {
+    "id": "caf08_q14",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which intervention specifically helps students with learning disabilities with organization and information retention?",
+    "options": [
+      "Applied Behavior Analysis (ABA) with token economy systems",
+      "Graphic organizers, visual aids, and extended time on tests",
+      "Sensory diet and proprioceptive input activities",
+      "Psychopharmacological consultation as the primary support"
+    ],
+    "correct_index": 1,
+    "rationale": "Students with LD often think and learn visually. Graphic organizers, visual aids, written copies of class notes, reading tests aloud, and extended time are specifically beneficial accommodations. ABA is primarily associated with ASD, and sensory diets are for sensory processing concerns."
+  },
+  {
+    "id": "caf08_q15",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Giftedness is notably different from other IDEA disability categories in one important legal way. What is it?",
+    "options": [
+      "Gifted students are covered under Section 504 but not IDEA",
+      "Giftedness is not defined as a category under IDEA; it is served under state law and varies by state",
+      "Gifted students automatically qualify for IEPs by federal mandate",
+      "Giftedness requires a medical diagnosis before school services can be provided"
+    ],
+    "correct_index": 1,
+    "rationale": "Giftedness is NOT included as a category defined by IDEA. Services for gifted students are governed by individual state laws and policies, which vary considerably. This is why giftedness is described as 'Advanced ability; served under state law.'"
+  },
+  {
+    "id": "caf08_q16",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which model of disability focuses on how societal structures and environments create barriers — rather than the individual's impairment — as the primary source of disability?",
+    "options": [
+      "The medical model",
+      "The neurodiversity paradigm",
+      "The social model",
+      "The diagnostic-statistical model"
+    ],
+    "correct_index": 2,
+    "rationale": "The social model of disability holds that people are disabled not by their impairments but by social, environmental, and attitudinal barriers. The medical model views disability as an individual pathology to be treated. The neurodiversity paradigm frames neurological differences as natural human variation rather than deficits."
+  },
+  {
+    "id": "caf08_q17",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Which solution-focused technique did a counselor use to help a student with ADHD identify what was working on his best days at school?",
+    "options": [
+      "A token economy system with daily behavior charts",
+      "Exception-finding questions — asking what things were like on his very best days",
+      "Cognitive restructuring of irrational beliefs about school failure",
+      "Desensitization to classroom triggers using relaxation training"
+    ],
+    "correct_index": 1,
+    "rationale": "The solution-focused exception-finding technique involves asking what the student was doing on 'very best days at school.' The student identified medication adherence and self-reminders as contributing factors. This aligns with SFBC's focus on strengths and exceptions rather than problems."
+  },
+  {
+    "id": "caf08_q18",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Applied Behavior Analysis (ABA) is noted as 'widely used but contested by self-advocates.' Which population is ABA most commonly associated with?",
+    "options": [
+      "Students with specific learning disabilities and reading disorders",
+      "Students with ADHD who have not responded to medication",
+      "Students with Autism Spectrum Disorder (ASD)",
+      "Students with emotional disturbance and conduct disorders"
+    ],
+    "correct_index": 2,
+    "rationale": "ABA is most widely associated with Autism Spectrum Disorder as a behavior-based intervention. While it is widely used, autistic self-advocates have raised significant concerns about its goals and methods, reflecting ongoing ethical debates within the field about neurodiversity-affirming approaches."
+  },
+  {
+    "id": "caf08_q19",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "When discussing students who meet the 'Emotional Disturbance' (ED) IDEA category, what guidance should counselors follow?",
+    "options": [
+      "Use 'ED' as a shorthand label freely in team meetings for efficiency",
+      "Describe the child plainly and behaviorally rather than relying on the federal label",
+      "Replace 'ED' with 'conduct disorder' because it is a more precise clinical term",
+      "Reserve the term 'ED' exclusively for students with a formal psychiatric diagnosis"
+    ],
+    "correct_index": 1,
+    "rationale": "While 'Emotional Disturbance' is the federal term, counselors should 'describe the child plainly' rather than defaulting to labels. This reflects person-first, behavioral specificity and reduces the stigma and misinterpretation that can accompany categorical labels when communicating with teachers and families."
+  },
+  {
+    "id": "caf08_q20",
+    "domain": "Child & Adolescent Counseling",
+    "chapter": "Chapter 8: Exceptionalities",
+    "question": "Child Find is a component of IDEA that requires schools to do which of the following?",
+    "options": [
+      "Report missing children to law enforcement within 24 hours",
+      "Proactively identify and evaluate children who may have disabilities and need special education services",
+      "Find and place homeless children in appropriate schools",
+      "Create a database of all children referred to child protective services"
+    ],
+    "correct_index": 1,
+    "rationale": "Child Find (IDEA, 2004) requires states and local education agencies to actively seek out, identify, locate, and evaluate children with disabilities who may need special education and related services — including those not yet enrolled in school. It is a proactive outreach obligation."
+  }
+]
