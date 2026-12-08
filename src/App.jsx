@@ -643,11 +643,11 @@ export default function App() {
                       <div className="chapter-card-bar-label">{pct}% mastered</div>
                       <div className="chapter-card-actions">
                         <button className="ch-btn ch-btn-primary" style={{ background: '#d47fa8', borderColor: '#d47fa8' }}
-                          onClick={() => openChapter(ch, 'quiz')}>
+                          onClick={() => openView(ch, 'quiz')}>
                           {chMastered > 0 ? 'Continue' : 'Study'}
                         </button>
                         <button className="ch-btn ch-btn-ghost"
-                          onClick={() => openChapter(ch, 'flashcards')}>
+                          onClick={() => openView(ch, 'flashcards')}>
                           Cards
                         </button>
                       </div>
