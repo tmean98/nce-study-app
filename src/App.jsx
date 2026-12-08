@@ -205,11 +205,17 @@ export default function App() {
     fetchStats()
   }, [user])
 
+  function shuffleOptions(q) {
+    const correct = q.options[q.correct_index]
+    const opts = [...q.options].sort(() => Math.random() - 0.5)
+    return { ...q, options: opts, correct_index: opts.indexOf(correct) }
+  }
+
   async function openView(ch, mode) {
     setLoading(true)
     const res = await fetch(`/${ch.id}_${mode}.json?v=3`, { cache: 'no-store' })
     const json = await res.json()
-    setData(json)
+    setData(mode === 'flashcards' ? json : json.map(shuffleOptions))
     setActiveChapter(ch)
     setView(mode === 'flashcards' ? 'flashcards' : 'quiz')
     setLoading(false)
@@ -220,7 +226,7 @@ export default function App() {
     const allData = await Promise.all(
       MC_CHAPTERS.map(ch => fetch(`/${ch.id}_quiz.json?v=3`, { cache: 'no-store' }).then(r => r.json()))
     )
-    const shuffled = allData.flat().sort(() => Math.random() - 0.5)
+    const shuffled = allData.flat().map(shuffleOptions).sort(() => Math.random() - 0.5)
     setData(shuffled)
     setActiveChapter({ id: 'mc_exam', name: 'MC', title: 'Marriage & Couples Final Practice' })
     setView('caf_exam')
@@ -232,7 +238,7 @@ export default function App() {
     const allData = await Promise.all(
       CAF_CHAPTERS.map(ch => fetch(`/${ch.id}_quiz.json?v=3`, { cache: 'no-store' }).then(r => r.json()))
     )
-    const shuffled = allData.flat().sort(() => Math.random() - 0.5)
+    const shuffled = allData.flat().map(shuffleOptions).sort(() => Math.random() - 0.5)
     setData(shuffled)
     setActiveChapter({ id: 'caf_exam', name: 'CAF', title: 'Midterm Practice Exam' })
     setView('caf_exam')
@@ -244,7 +250,7 @@ export default function App() {
     const allData = await Promise.all(
       CAF_FINAL_CHAPTERS.map(ch => fetch(`/${ch.id}_quiz.json?v=3`, { cache: 'no-store' }).then(r => r.json()))
     )
-    const shuffled = allData.flat().sort(() => Math.random() - 0.5)
+    const shuffled = allData.flat().map(shuffleOptions).sort(() => Math.random() - 0.5)
     setData(shuffled)
     setActiveChapter({ id: 'caf_final_exam', name: 'CAF', title: 'Final Exam Practice' })
     setView('caf_exam')
@@ -259,7 +265,7 @@ export default function App() {
     const pool = []
     allData.forEach((questions, i) => {
       const { count } = EXAM_DOMAINS[i]
-      const shuffled = [...questions].sort(() => Math.random() - 0.5)
+      const shuffled = [...questions].map(shuffleOptions).sort(() => Math.random() - 0.5)
       pool.push(...shuffled.slice(0, Math.min(count, shuffled.length)))
     })
     const shuffled = pool.sort(() => Math.random() - 0.5)
@@ -283,7 +289,7 @@ export default function App() {
     setLoading(true)
     const files = ['ch05', 'ch09', 'ch11', 'ch12']
     const allData = await Promise.all(files.map(id => fetch(`/${id}_quiz.json?v=3`, { cache: 'no-store' }).then(r => r.json())))
-    const questions = allData.flat().filter(q => CONTEXT_QUESTION_IDS.has(q.id))
+    const questions = allData.flat().filter(q => CONTEXT_QUESTION_IDS.has(q.id)).map(shuffleOptions)
     setData(questions)
     setActiveChapter({ id: 'admin_context_test', name: 'Admin', title: 'Context Questions Test' })
     setView('quiz')
@@ -316,7 +322,7 @@ export default function App() {
     }
 
     const shuffled = [...unseen].sort(() => Math.random() - 0.5)
-    const selected = shuffled.slice(0, 20)
+    const selected = shuffled.slice(0, 20).map(shuffleOptions)
 
     selected.forEach(q => seenIds.add(q.id))
     localStorage.setItem(seenKey, JSON.stringify([...seenIds]))
