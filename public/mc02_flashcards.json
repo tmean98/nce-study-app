@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc02_f01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "What is the 'Cohabitation Effect'?",
+    "back": "The phenomenon where couples who cohabitate before marriage report lower satisfaction and commitment, poorer communication quality, greater instability, and an increased rate of divorce compared to couples who do not cohabitate premaritally.",
+    "difficulty": "medium",
+    "confusable_with": "Correlation vs. causation — the cohabitation effect is an association, not a proven causal relationship; selection bias may explain it"
+  },
+  {
+    "id": "mc02_f02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Oklahoma DHS Cohabitation Study finding",
+    "back": "N=3,023. Showed a 48% decrease in divorce risk when no premarital cohabitation occurred. One of the most cited statistics supporting concerns about the cohabitation effect.",
+    "difficulty": "hard",
+    "confusable_with": "The 5-year longitudinal study result (48% separated) — both use the number 48% but refer to completely different findings"
+  },
+  {
+    "id": "mc02_f03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "What were the outcomes of a 5-year longitudinal follow-up study of cohabitating couples?",
+    "back": "26% were still cohabitating, 26% had married, and 48% had separated — meaning nearly half of all cohabitating couples did not remain together in any form.",
+    "difficulty": "medium",
+    "confusable_with": "Oklahoma DHS study, which also involves the number 48% but measures divorce decrease, not separation rate"
+  },
+  {
+    "id": "mc02_f04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "By how much has cohabitation increased in the U.S. since the 1960s?",
+    "back": "1000% — from approximately 440,000 cohabitating couples in the 1960s to 17 million today.",
+    "difficulty": "easy",
+    "confusable_with": "The 40% statistic (births outside of marriage) — both are dramatic social change statistics from the same slide topic"
+  },
+  {
+    "id": "mc02_f05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Divorce Clustering (Brown University)",
+    "back": "Having a divorced friend makes you 75% more likely to divorce yourself. Having a divorced friend-of-a-friend makes you 33% more likely to divorce. Social networks significantly influence divorce probability.",
+    "difficulty": "medium",
+    "confusable_with": "General social contagion theory — divorce clustering is a specific empirically studied phenomenon, not just a theoretical concept"
+  },
+  {
+    "id": "mc02_f06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Top U.S. divorce risk demographic factors",
+    "back": "Cohabitation before marriage, poverty, lack of premarital counseling, parents who divorced, urban residence, marrying before age 25, no college education, early parenthood, and being non-religious.",
+    "difficulty": "medium",
+    "confusable_with": "Reasons people cite for divorce (incompatibility, infidelity) — these are demographic predictors before marriage, not stated causes after the fact"
+  },
+  {
+    "id": "mc02_f07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "What is the #1 reason people cite for divorce per the Institute for Divorce Financial Analysts?",
+    "back": "Basic incompatibility — cited by 43% of participants as the primary reason for divorce. Lack of commitment (75%), infidelity (59.6%), and constant arguing (57.7%) are top self-reported causes.",
+    "difficulty": "easy",
+    "confusable_with": "Lack of commitment (75%) — this is the most common self-reported reason in one survey but not the same as the Institute for Divorce Financial Analysts finding"
+  },
+  {
+    "id": "mc02_f08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Current U.S. divorce rate trend",
+    "back": "Divorce rates have been on a steady decline since the 1980s. The U.S. is not currently experiencing historically high divorce rates, contrary to popular belief.",
+    "difficulty": "easy",
+    "confusable_with": "The common misconception that divorce rates are at or near 50% and still rising — the actual trend has been downward for decades"
+  },
+  {
+    "id": "mc02_f09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Sleeper Effect in children of divorce",
+    "back": "Girls show a 'sleeper effect' — they appear less affected by divorce initially, but problems emerge later, often in adolescence or early adulthood, particularly in romantic relationships. Boys are more adversely affected immediately.",
+    "difficulty": "hard",
+    "confusable_with": "Boys' immediate reactions to divorce — it is boys who show stronger initial effects, not girls; the sleeper effect belongs to girls"
+  },
+  {
+    "id": "mc02_f10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "'Diminished Capacity to Parent' (EPPP term)",
+    "back": "A term from the EPPP exam body of knowledge describing how parents experiencing divorce often show reduced parenting capacity — less consistent discipline, emotional availability, and supervision — which contributes to adverse outcomes in children.",
+    "difficulty": "hard",
+    "confusable_with": "Parental conflict as a cause of child maladjustment — both affect children post-divorce but diminished capacity to parent specifically refers to the parent's functional impairment"
+  },
+  {
+    "id": "mc02_f11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Parental conflict vs. divorce as a predictor of child outcomes",
+    "back": "Research shows children with divorced parents and children with unhappily married (high-conflict) parents do not differ significantly in behavior problems. Children actually do better psychologically after a divorce if the pre-divorce marriage had high levels of conflict.",
+    "difficulty": "hard",
+    "confusable_with": "The assumption that divorce itself causes child maladjustment — it is parental conflict, not legal divorce status, that is the primary driver of adverse outcomes"
+  },
+  {
+    "id": "mc02_f12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Factors associated with better child adjustment post-divorce",
+    "back": "Consistent discipline and parental acceptance, living with the same-sex parent, teens living with mothers (increased monitoring), and frequent reliable contact with the noncustodial parent.",
+    "difficulty": "medium",
+    "confusable_with": "Protective factors against divorce risk in adults — these are specifically post-divorce child adjustment factors, not adult resilience factors"
+  },
+  {
+    "id": "mc02_f13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Kearns & Lenard (2004) — first-year marital quality",
+    "back": "Social relationships strongly impact marriage quality. Couples with highly interdependent friend and family networks have better adjustment in the first year. This was especially true for the wife's sense of marital quality.",
+    "difficulty": "medium",
+    "confusable_with": "Huntington et al. (2021) — also studies first-year marriage outcomes but focuses on life satisfaction differences by gender, not social network effects"
+  },
+  {
+    "id": "mc02_f14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Huntington et al. (2021) — life satisfaction after marriage",
+    "back": "Life satisfaction following marriage decreased for women and increased for men. Men and women had differing expectations of behavior after the wedding day, explaining this gendered divergence.",
+    "difficulty": "medium",
+    "confusable_with": "Kearns & Lenard (2004) — both examine first-year marriage but different variables; Huntington focuses on gendered life satisfaction shifts"
+  },
+  {
+    "id": "mc02_f15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Arranged marriage vs. forced marriage",
+    "back": "Arranged marriages are NOT forced marriages. Modern arranged marriages typically involve some consent and choice by both parties, family involvement with chaperoned dating, and the expectation that love develops after marriage. They show lower divorce rates and similar long-term satisfaction to love marriages.",
+    "difficulty": "easy",
+    "confusable_with": "Forced marriage — arranged marriage implies family facilitation and consent; forced marriage involves coercion and is considered a human rights violation"
+  },
+  {
+    "id": "mc02_f16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Global prevalence of arranged marriages",
+    "back": "Approximately 60% of marriages worldwide are arranged. In India, the figure is approximately 90%. Arranged marriages consider 10 primary factors: religion, character, education, caste, dowry, appearance, employment, geography, financial status, and family tradition.",
+    "difficulty": "medium",
+    "confusable_with": "Western marriage norms — the global majority uses arranged marriage; the Western love-based model is actually the global minority"
+  },
+  {
+    "id": "mc02_f17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Francis-Tan & Mialon (2015) — wedding spending & marriage duration",
+    "back": "N=3,151. High spending on engagement rings was inversely related to marriage duration for males. High wedding spending was associated with shorter marriage. Low wedding spending was associated with longer marriage. Large attendance and a honeymoon were positively associated with marriage duration.",
+    "difficulty": "hard",
+    "confusable_with": "The intuitive assumption that more investment predicts better outcomes — the data actually shows the opposite for spending, while attendance (social support) predicts positively"
+  },
+  {
+    "id": "mc02_f18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Diversity Gap in marriage rates",
+    "back": "Marriage rates have dropped significantly by race: 13% for white women but 25% for Black women. By 2011, 70% of Black women were unmarried. Contributing factors include loss of manufacturing jobs, income disparities, educational gender gaps (Black women outnumber Black men in college 2:1), and social stigma around interracial dating.",
+    "difficulty": "hard",
+    "confusable_with": "General marriage decline trends — the diversity gap refers specifically to racially unequal declines in marriage rates, not universal trends"
+  },
+  {
+    "id": "mc02_f19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Romantic Racism (Auelua-Toomey & Roberts, 2024)",
+    "back": "Study of 3,728 participants. Asian, Black, and White Americans hold beliefs about others' racial preferences that mirror their own. These beliefs have causal implications — both Asian and Black Americans believe they are more attractive to White Americans than to each other, leading them to be more attracted to White Americans, reinforcing racial hierarchy in dating.",
+    "difficulty": "hard",
+    "confusable_with": "General racial preference in dating — romantic racism specifically describes how beliefs about others' preferences (not just one's own) causally shape attraction and reinforce White advantage"
+  },
+  {
+    "id": "mc02_f20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "front": "Eastern vs. Western marriage: key value differences",
+    "back": "Western marriages prioritize communication and emotional connection. Eastern/arranged marriages prioritize stability, long-term unity, and clear gender roles over verbal/emotional connection. Women in Eastern models often value stability over emotional excitement. Dating apps like eHarmony & Match.com now replicate Eastern compatibility-matching styles.",
+    "difficulty": "medium",
+    "confusable_with": "Arranged vs. forced marriage distinction — this flashcard is about value system differences in marriage models, not about consent or coercion"
+  }
+]

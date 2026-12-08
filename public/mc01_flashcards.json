@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc01_f01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What percentage of Americans will marry at some point in their lives?",
+    "back": "Approximately 80-90%, though this number is declining. About 47% of Americans are currently unmarried.",
+    "difficulty": "easy",
+    "confusable_with": "The percentage currently married vs. the lifetime likelihood of marrying — 47% are currently unmarried, but 80-90% will marry at some point"
+  },
+  {
+    "id": "mc01_f02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What is the current U.S. divorce rate, and is the rate higher in first or second marriages?",
+    "back": "The divorce rate is 40-50%. Second marriages have higher divorce rates than first marriages — the idea that second marriages succeed more is false.",
+    "difficulty": "easy",
+    "confusable_with": "The common misconception that second marriages are more successful due to prior experience"
+  },
+  {
+    "id": "mc01_f03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What were the key findings of the Harvard Study of Adult Development regarding relationships and health?",
+    "back": "1) Relationship satisfaction at 50 was a more accurate predictor of physical health at 80 than cholesterol or genetics. 2) Secure relationships protect brain function and memory. 3) Chronic isolation and high-conflict relationships are as damaging as smoking or alcoholism.",
+    "difficulty": "medium",
+    "confusable_with": "General stress research — the Harvard study specifically traced 268 Harvard sophomores and their offspring (~1,300 people) for over 80 years, beginning during the Great Depression"
+  },
+  {
+    "id": "mc01_f04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What is the 'no double dipping' rule in couples therapy?",
+    "back": "A therapist generally should not provide both individual therapy and couples therapy to the same person. It creates dual role and confidentiality complications.",
+    "difficulty": "medium",
+    "confusable_with": "The insurance billing rule against billing both partners' insurance plans for the same couples session — a separate but related 'no double dipping' concept"
+  },
+  {
+    "id": "mc01_f05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What are the requirements for billing insurance for couples therapy?",
+    "back": "There must be at least one diagnosis (an identified patient), treatment must be medically necessary (documented in notes), the couple does not need to be legally married, and you cannot bill both partners' insurances for the same session.",
+    "difficulty": "medium",
+    "confusable_with": "The assumption that insurance never covers couples therapy — many insurers do cover it under the right clinical conditions"
+  },
+  {
+    "id": "mc01_f06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "How does education level affect divorce rates in women?",
+    "back": "78% of women with bachelor's degrees who married in 2006-2010 can expect their marriage to last 20+ years, compared to 49% with some college and only 40% with a high school diploma or less.",
+    "difficulty": "medium",
+    "confusable_with": "The older stereotype that college-educated women are MORE likely to divorce — that was once true but reversed; today education is protective against divorce"
+  },
+  {
+    "id": "mc01_f07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What percentage of therapy referrals involve family or marital issues, and who most often initiates divorce?",
+    "back": "50% of therapy referrals are for family/marital issues. Women initiate approximately 70% of divorces.",
+    "difficulty": "easy",
+    "confusable_with": "Conflating who initiates divorce with who is 'at fault' — initiation reflects unhappiness and willingness to leave, not causation of the marital breakdown"
+  },
+  {
+    "id": "mc01_f08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What does LIEM stand for and what does the APA say about its impact on relationships?",
+    "back": "LIEM = Low Income and Economic Marginalization. APA states LIEM individuals are more likely to live in high-stress environments, directly contributing to relational issues and family discord. Financial stress, work, and healthcare access are consistently top stressors.",
+    "difficulty": "hard",
+    "confusable_with": "Individual pathology models that attribute relationship problems to personal skill deficits — LIEM research shows structural/economic factors are often the primary drivers"
+  },
+  {
+    "id": "mc01_f09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What are the current average ages of first marriage in the U.S.?",
+    "back": "28.4 years for women and 30.8 years for men — significantly older than previous generations.",
+    "difficulty": "easy",
+    "confusable_with": "Median age vs. average age of marriage, or confusing men's and women's ages (men marry later on average)"
+  },
+  {
+    "id": "mc01_f10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What impact do assets have on divorce risk in the early years of marriage?",
+    "back": "Couples with no assets are 70% more likely to divorce within three years compared to couples with $10,000 in assets (2009 University of Virginia National Marriage Project).",
+    "difficulty": "medium",
+    "confusable_with": "Income vs. assets — it is the presence of savings/assets that is protective, not just current income level"
+  },
+  {
+    "id": "mc01_f11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What states have the lowest and highest divorce rates in the U.S.?",
+    "back": "Lowest: Massachusetts (also CT, VT, NY, ME). Highest: Oklahoma, Arkansas, Idaho, and Nevada.",
+    "difficulty": "medium",
+    "confusable_with": "Assuming high population states like CA or TX have the highest or lowest rates — the pattern correlates more with education and income levels than population size"
+  },
+  {
+    "id": "mc01_f12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What percentage of married women are primary or sole breadwinners, and what percentage of child-rearing do women still perform?",
+    "back": "41% of married women are the primary or sole breadwinner, and 23% are co-breadwinners. Despite this, women still perform approximately 70% of child-rearing — the 'second shift' dynamic.",
+    "difficulty": "hard",
+    "confusable_with": "Assuming that increased female earning power has proportionally reduced the domestic labor gap — the data shows the breadwinner role has shifted more than the caregiving role"
+  },
+  {
+    "id": "mc01_f13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What percentage of marriages in the U.S. are interracial?",
+    "back": "17% of marriages in the U.S. are interracial, a figure made possible by landmark legislation and reflecting shifting social norms.",
+    "difficulty": "easy",
+    "confusable_with": "Same-sex marriage rates, which are tracked separately and vary by region"
+  },
+  {
+    "id": "mc01_f14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What is Hypergamy, and why is it relevant to contemporary marriage trends?",
+    "back": "Hypergamy refers to the practice of marrying someone of a higher social, economic, or educational status. It is a trending topic in pop culture and relates to historical patterns where women married for financial security — a dynamic shifting as women achieve greater economic independence.",
+    "difficulty": "hard",
+    "confusable_with": "General mate selection preferences — hypergamy specifically refers to upward social/economic mobility through marriage, not just attraction-based partner selection"
+  },
+  {
+    "id": "mc01_f15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What was the 'poor man's divorce' and when did it occur?",
+    "back": "During the Great Depression (1930s), divorce rates dropped but rates of abandonment increased. Many husbands simply left their families rather than divorce, an informal separation called the 'poor man's divorce' because formal divorce was costly.",
+    "difficulty": "medium",
+    "confusable_with": "The actual decline in divorce rates during the Depression being interpreted as improved marital satisfaction — it was driven by the cost and stigma of divorce, not relationship quality"
+  },
+  {
+    "id": "mc01_f16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What are the key ways in which legislation has historically impacted marriage and divorce?",
+    "back": "Legislation reflects social climate, validates social positions, and directly accounts for statistical trends. For example: 1% divorce rate in the 1800s when divorce was illegal; introduction of 'no-fault' divorce in the 1950s-1970s drove rising divorce rates; laws governing inheritance and property ownership historically disadvantaged women.",
+    "difficulty": "hard",
+    "confusable_with": "Conflating legal divorce rates with actual relationship dissolution — in eras when divorce was illegal, separation and abandonment still occurred (e.g., the 'poor man's divorce')"
+  },
+  {
+    "id": "mc01_f17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What unique ethical challenge does couples therapy present compared to individual therapy?",
+    "back": "The couple is the client (not one individual), there is often one reluctant partner, a 'no secrets' policy typically applies, double-dipping (providing both individual and couples therapy) is avoided, and the therapeutic focus is on improving communication between the partners — not between therapist and each individual.",
+    "difficulty": "medium",
+    "confusable_with": "Individual therapy ethics — many individual therapy rules apply differently or inversely in couples work, particularly around confidentiality and the 'no secrets' policy"
+  },
+  {
+    "id": "mc01_f18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What does the research say about children growing up in distressed marriages vs. intact, stable marriages?",
+    "back": "Children of distressed marriages are more likely to suffer from depression, anxiety, medical problems, and conduct problems. Intact, stable two-parent homes create more stable economies and communities and reduce Adverse Childhood Experiences (ACEs).",
+    "difficulty": "medium",
+    "confusable_with": "Research on single-parent households vs. research on high-conflict intact families — a high-conflict intact marriage can be more harmful to children than a stable single-parent home"
+  },
+  {
+    "id": "mc01_f19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What was the significance of the 1920s Jazz Era in the history of marriage?",
+    "back": "In the 1920s, couples began viewing marriage as a matter of personal choice rather than obligation. For the first time, emotional needs and personal fulfillment became accepted reasons for divorce — a cultural shift in what marriage was expected to provide.",
+    "difficulty": "medium",
+    "confusable_with": "The post-WWII marriage and divorce surge in the 1940s — that surge was driven by rapid wartime marriages and reunification stress, not a philosophical shift in marriage expectations"
+  },
+  {
+    "id": "mc01_f20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "front": "What percentage of the unpartnered (not married or cohabitating) are Americans ages 25-54, and how has this changed since 1990?",
+    "back": "38% of Americans ages 25-54 are unpartnered, up from 29% in 1990. This reflects major demographic shifts including delayed marriage, increased cohabitation without formalization, and rising rates of staying single.",
+    "difficulty": "easy",
+    "confusable_with": "The overall percentage of unmarried Americans (47%) — the 38% figure specifically refers to unpartnered adults ages 25-54, a narrower and more analytically useful demographic window"
+  }
+]

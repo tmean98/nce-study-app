@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc01_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "Approximately what percentage of Americans will marry at some point in their lives?",
+    "options": ["80-90%", "50-60%", "65-75%", "95-100%"],
+    "correct_index": 0,
+    "rationale": "The slides state that approximately 80-90% of Americans will marry, though this number is declining over time."
+  },
+  {
+    "id": "mc01_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "According to current statistics, what percentage of Americans are currently unmarried?",
+    "options": ["About 47%", "About 25%", "About 33%", "About 60%"],
+    "correct_index": 0,
+    "rationale": "The slides state that about 47% of Americans are currently unmarried, reflecting significant demographic shifts in marriage patterns."
+  },
+  {
+    "id": "mc01_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What is the current divorce rate in the United States?",
+    "options": ["40-50%", "25-30%", "60-70%", "15-20%"],
+    "correct_index": 0,
+    "rationale": "The slides cite a 40-50% divorce rate. This is a commonly tested statistic in couples therapy coursework."
+  },
+  {
+    "id": "mc01_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "True or False: Second marriages have a better success rate than first marriages.",
+    "options": ["False — second marriages have higher divorce rates", "True — second marriages benefit from prior experience", "True — people choose more carefully the second time", "False — second and first marriages have identical divorce rates"],
+    "correct_index": 0,
+    "rationale": "The slides explicitly state this is False. Second marriages actually have higher divorce rates than first marriages, contrary to popular belief."
+  },
+  {
+    "id": "mc01_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "According to the Harvard Study of Adult Development, what was a more accurate predictor of physical health at age 80 than cholesterol levels or genetics?",
+    "options": ["Relationship satisfaction at age 50", "Income level at age 40", "Exercise habits throughout adulthood", "Education level completed by age 30"],
+    "correct_index": 0,
+    "rationale": "The Harvard Study of Adult Development, which followed ~1,300 individuals for over 80 years, found that relationship satisfaction at 50 was a stronger predictor of physical health at 80 than cholesterol levels or genetics."
+  },
+  {
+    "id": "mc01_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What percentage of therapy referrals are for family or marital issues?",
+    "options": ["50%", "25%", "75%", "10%"],
+    "correct_index": 0,
+    "rationale": "The slides state that 50% of therapy referrals involve family or marital issues, underscoring the importance of couples therapy training for clinicians."
+  },
+  {
+    "id": "mc01_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "Who initiates divorce more frequently in the United States?",
+    "options": ["Women, approximately 70% of the time", "Men, approximately 70% of the time", "Both genders initiate at roughly equal rates", "Women, approximately 50% of the time"],
+    "correct_index": 0,
+    "rationale": "The slides state that women initiate approximately 70% of divorces in the United States."
+  },
+  {
+    "id": "mc01_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "True or False: Higher income and education levels are linked to lower divorce rates.",
+    "options": ["True", "False — income and education have no effect on divorce rates", "False — higher education is linked to higher divorce rates in women", "True, but only for men, not for women"],
+    "correct_index": 0,
+    "rationale": "The slides confirm this is True. Education and higher income are protective factors against divorce. 78% of women with bachelor's degrees who married in 2006-2010 can expect their marriage to last at least 20 years, compared to 40% of those with a high school diploma or less."
+  },
+  {
+    "id": "mc01_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What are the current average ages of marriage in the United States?",
+    "options": ["28.4 for women and 30.8 for men", "22 for women and 24 for men", "25 for women and 27 for men", "31 for women and 33 for men"],
+    "correct_index": 0,
+    "rationale": "The slides state the average age of marriage is 28.4 for women and 30.8 for men, reflecting a significant trend of delaying marriage compared to previous generations."
+  },
+  {
+    "id": "mc01_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "According to a 2009 University of Virginia National Marriage Project report, couples with no assets are what percentage more likely to divorce within three years compared to couples with $10,000 in assets?",
+    "options": ["70% more likely", "30% more likely", "50% more likely", "100% more likely"],
+    "correct_index": 0,
+    "rationale": "The 2009 UVA National Marriage Project found that couples with no assets are 70% more likely to divorce within three years than those with $10,000 in assets, highlighting the strong link between financial stability and marital stability."
+  },
+  {
+    "id": "mc01_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What percentage of married women are the primary or sole breadwinner in their household?",
+    "options": ["41%", "25%", "15%", "55%"],
+    "correct_index": 0,
+    "rationale": "The slides state that 41% of married women are the primary or sole breadwinner, reflecting the dramatic shift in women's economic roles since the mid-20th century."
+  },
+  {
+    "id": "mc01_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What is the key ethical rule regarding individual vs. couples therapy known as 'no double dipping' in couples work?",
+    "options": ["A therapist generally should not see the same client for both individual and couples therapy", "A therapist cannot bill two insurance companies for one couples session", "A therapist cannot see both partners of a couple as individual clients simultaneously", "A therapist should not use two different therapy modalities in one session"],
+    "correct_index": 0,
+    "rationale": "The 'no double dipping' rule means you generally do not provide both individual and couples therapy to the same person, as this creates dual role and confidentiality complications. The slides also address the separate issue of not billing both parties' insurances for the same session."
+  },
+  {
+    "id": "mc01_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "For insurance billing in couples therapy, which of the following is typically required?",
+    "options": ["At least one partner must have a diagnosable condition making treatment medically necessary", "Both partners must carry the same insurance provider", "The couple must be legally married", "The therapist must be licensed as an LMFT specifically"],
+    "correct_index": 0,
+    "rationale": "Insurance typically requires an identified patient (IP) with a diagnosis and medical necessity. The slides note the couple does not need to be married, and many insurances do cover couples therapy under these conditions."
+  },
+  {
+    "id": "mc01_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "According to the Harvard Study of Adult Development, which of the following was found to be as damaging to health as smoking or alcoholism?",
+    "options": ["Chronic isolation and high-conflict relationships", "Sedentary lifestyle and poor diet", "Financial stress and job insecurity", "Low relationship satisfaction in one's 30s"],
+    "correct_index": 0,
+    "rationale": "The Harvard Study found that chronic isolation and high-conflict relationships were as damaging to health as smoking or alcoholism, emphasizing the profound health consequences of poor relational quality."
+  },
+  {
+    "id": "mc01_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What percentage of the unpartnered population (not married or cohabitating) among Americans ages 25-54 was reported, and how does it compare to 1990?",
+    "options": ["38%, up from 29% in 1990", "38%, down from 45% in 1990", "29%, up from 20% in 1990", "47%, up from 38% in 1990"],
+    "correct_index": 0,
+    "rationale": "The slides state that 38% of Americans ages 25-54 are unpartnered, an increase from 29% in 1990, reflecting the growing trend of delayed or foregone partnership."
+  },
+  {
+    "id": "mc01_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What is lack of assets estimated to account for in terms of the racial gap in marriage rates?",
+    "options": ["Approximately 30%", "Approximately 10%", "Approximately 50%", "Approximately 70%"],
+    "correct_index": 0,
+    "rationale": "The slides state that lack of assets accounts for an estimated 30% of the racial gap in marriage rates, linking economic inequality to disparities in marriage and family formation."
+  },
+  {
+    "id": "mc01_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "According to marriage and family therapy workforce projections, by what percentage is the field expected to grow from 2021 to 2031?",
+    "options": ["14%", "5%", "22%", "30%"],
+    "correct_index": 0,
+    "rationale": "The slides state that marriage and family therapy is predicted to grow 14% over the decade from 2021 to 2031, making it a growing career field for counseling students."
+  },
+  {
+    "id": "mc01_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "Which U.S. state has the lowest divorce rate according to the slides?",
+    "options": ["Massachusetts", "California", "Texas", "Florida"],
+    "correct_index": 0,
+    "rationale": "The slides identify Massachusetts as having the lowest divorce rate. Other low-rate states include Connecticut, Vermont, New York, and Maine — largely Northeastern states with higher average education and income levels."
+  },
+  {
+    "id": "mc01_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "What percentage of college attendees in the U.S. are currently women?",
+    "options": ["58-60%", "45-48%", "50-52%", "65-70%"],
+    "correct_index": 0,
+    "rationale": "The slides state that 58-60% of college attendees are women, a significant reversal from historical patterns and a factor shaping modern marriage demographics and economic roles."
+  },
+  {
+    "id": "mc01_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 1: Marriage Foundations & Statistics",
+    "question": "According to the Early Years of Marriage Project (longitudinal study of 373 couples married in 1986), what percentage of couples named finances as a cause of relationship trouble?",
+    "options": ["7 out of 10 couples (70%)", "3 out of 10 couples (30%)", "5 out of 10 couples (50%)", "9 out of 10 couples (90%)"],
+    "correct_index": 0,
+    "rationale": "The Early Years of Marriage Project found that 7 out of 10 couples name finances as a cause of relationship trouble, making financial conflict one of the most common presenting issues in couples therapy."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc03_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "How many core relationship areas does PREPARE/ENRICH assess?",
+    "options": ["7", "9", "11", "12"],
+    "correct_index": 1,
+    "rationale": "PREPARE/ENRICH assesses 9 relationship areas: Communication, Conflict Resolution, Partner Style & Habits, Financial Management, Leisure Activities, Sexuality & Affection, Family & Friends, Relationship Roles, and Children & Parenting. Spiritual Beliefs is a 10th area sometimes listed, but the core battery covers 9 primary domains."
+  },
+  {
+    "id": "mc03_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Which of the following is NOT one of the five couple types identified by PREPARE/ENRICH for married couples?",
+    "options": ["Vitalized", "Harmonious", "Enmeshed", "Devitalized"],
+    "correct_index": 2,
+    "rationale": "The five PREPARE/ENRICH couple types for married couples are Vitalized, Harmonious, Conventional, Conflicted, and Devitalized. 'Enmeshed' is a term from Olson's Circumplex Model describing cohesion levels, not a couple type category."
+  },
+  {
+    "id": "mc03_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "PREPARE/ENRICH is grounded in which theoretical model?",
+    "options": ["Gottman's Sound Marital House", "Bowen's Family Systems Theory", "Olson's Family Circumplex Model", "Johnson's Attachment Theory"],
+    "correct_index": 2,
+    "rationale": "PREPARE/ENRICH is based on Olson's (2020) Family Circumplex Model, which assesses three dimensions: cohesion, flexibility, and communication. These dimensions form the theoretical backbone of the assessment."
+  },
+  {
+    "id": "mc03_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "What is the approximate cost per couple to take the PREPARE/ENRICH assessment?",
+    "options": ["$15", "$25", "$35", "$50"],
+    "correct_index": 2,
+    "rationale": "The PREPARE/ENRICH assessment costs approximately $35 per couple. Clinician certification costs approximately $250 and requires about 6 hours of training."
+  },
+  {
+    "id": "mc03_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "According to Gottman's research, what percentage accuracy did his model achieve in predicting divorce?",
+    "options": ["72.1%", "78.6%", "84.4%", "91.2%"],
+    "correct_index": 2,
+    "rationale": "Gottman's model, based largely on identifying the Four Horsemen and other negative interaction patterns, achieved 84.4% accuracy in predicting divorce. This high predictive validity is a hallmark of the Gottman method's empirical foundation."
+  },
+  {
+    "id": "mc03_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "In Gottman's framework, what percentage of couples' problems are considered 'perpetual' rather than 'solvable'?",
+    "options": ["31%", "50%", "62%", "69%"],
+    "correct_index": 3,
+    "rationale": "Gottman found that 69% of couples' problems are perpetual — recurring, unsolvable conflicts rooted in fundamental personality differences. Only 31% are solvable problems. The goal with perpetual problems is dialogue and management, not resolution."
+  },
+  {
+    "id": "mc03_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Which of the Four Horsemen does Gottman consider most corrosive because it communicates global contempt for the partner as a person?",
+    "options": ["Criticism", "Defensiveness", "Contempt", "Stonewalling"],
+    "correct_index": 2,
+    "rationale": "Contempt is considered the most destructive of the Four Horsemen because it conveys a sense of superiority and global disgust toward the partner as a person — not just their behavior. It is the single strongest predictor of divorce in Gottman's research."
+  },
+  {
+    "id": "mc03_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "In Emotionally Focused Therapy (EFT), Sue Johnson conceptualizes relational distress primarily as stemming from:",
+    "options": ["Poor communication skills and cognitive distortions", "Power imbalances and unresolved anger", "Emotional insecurity and unmet attachment needs", "Incompatible core values and belief systems"],
+    "correct_index": 2,
+    "rationale": "EFT, developed by Sue Johnson over 35+ years of work, frames relational distress as rooted in emotional insecurity and unmet attachment needs — not power dynamics or skill deficits. The solution involves controlling reactivity and acknowledging vulnerabilities and needs."
+  },
+  {
+    "id": "mc03_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "In CBT for couples, what does the therapist typically address FIRST when beginning treatment?",
+    "options": ["Automatic negative thoughts", "Core beliefs driving conflict", "What the couple does well and appreciation", "Avoidance and escape patterns"],
+    "correct_index": 2,
+    "rationale": "CBT for couples generally starts with what couples do well, beginning with appreciation exercises. This positive foundation helps build therapeutic alliance and motivation before addressing automatic thoughts, core beliefs, and maladaptive behavioral patterns."
+  },
+  {
+    "id": "mc03_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "The ACT acronym for couples therapy stands for:",
+    "options": ["Acknowledge, Connect, Transform", "Accept reactions and be present; Choose a valued direction; Take action", "Attend, Communicate, Trust", "Assess conflicts and thoughts"],
+    "correct_index": 1,
+    "rationale": "In ACT for couples, the acronym stands for: Accept reactions and be present; Choose a valued direction; Take action. The overarching goals are to clarify personal values and increase psychological flexibility through tools like mindfulness and cognitive diffusion."
+  },
+  {
+    "id": "mc03_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Gary Chapman's Five Love Languages were introduced in which year?",
+    "options": ["1995", "1999", "2004", "2009"],
+    "correct_index": 2,
+    "rationale": "Gary Chapman introduced the Five Love Languages in 2004. While clinically resonant and widely used, the Love Languages framework lacks strong statistical research support. It includes Words of Affirmation, Acts of Service, Quality Time, Gifts, and Physical Touch."
+  },
+  {
+    "id": "mc03_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Research by Orbuch (Early Years of Marriage Project) found that among happy couples, what fraction reported their spouse made them feel cared for or special often?",
+    "options": ["1 in 2", "2 in 3", "3 in 4", "4 in 5"],
+    "correct_index": 2,
+    "rationale": "Orbuch's Early Years of Marriage Project found that 3 out of 4 happy couples reported their spouse made them feel cared for or special often, compared to fewer than 1 in 2 unhappy couples. This supports the idea that doing small things frequently matters more than grand gestures."
+  },
+  {
+    "id": "mc03_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "What percentage of couples report that couples therapy helped them, regardless of modality?",
+    "options": ["55%", "65%", "75%", "85%"],
+    "correct_index": 2,
+    "rationale": "Research indicates that 75% of couples report that therapy helped them, regardless of which therapeutic modality was used. However, only 30–50% report that positive effects lasted one year, indicating significant challenges with long-term maintenance of gains."
+  },
+  {
+    "id": "mc03_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Among newlyweds who received couples therapy, what percentage found it helpful, and how did that rate change after 8 years of marriage?",
+    "options": ["Started at 75%, dropped to 40%", "Started at 87.5%, dropped to 50%", "Started at 90%, dropped to 60%", "Started at 80%, dropped to 45%"],
+    "correct_index": 1,
+    "rationale": "Research found that 87.5% of newlyweds found couples therapy helpful, but that rate dropped to 50% after 8 years of marriage. This highlights that therapy gains are harder to sustain over the long arc of a marriage without continued effort or maintenance sessions."
+  },
+  {
+    "id": "mc03_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "The OXYGEN premarital program is associated with which population and format?",
+    "options": ["College students; 4-week online course", "Military couples; a 1-day 9-hour seminar", "Faith communities; 6-session small group", "LGBTQ+ couples; weekend retreat"],
+    "correct_index": 1,
+    "rationale": "OXYGEN is a premarital program designed for military couples, run through Stronger Families as a 1-day, 9-hour seminar. It has worked with over 40,000 couples and is an example of an intensive premarital intervention format."
+  },
+  {
+    "id": "mc03_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Which of the following best describes the 'early therapist trap' in couples therapy?",
+    "options": ["Forming a stronger alliance with one partner", "Getting caught in content and trying to find solutions rather than focusing on process and patterns", "Using too many assessment tools before beginning treatment", "Introducing individual sessions too early in couples work"],
+    "correct_index": 1,
+    "rationale": "The early therapist trap is getting caught up in the content of couples' arguments and trying to find solutions, rather than stepping back to focus on the process and patterns of interaction. Effective couples therapists attend to how couples communicate, not just what they argue about."
+  },
+  {
+    "id": "mc03_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "According to the 'question behind the complaint' framework, what are the three categories that most couples fights are really about?",
+    "options": ["Money, sex, and parenting", "Trust, intimacy, and independence", "Power/control, care/closeness, or respect/recognition", "Communication, commitment, and compatibility"],
+    "correct_index": 2,
+    "rationale": "The framework holds that behind every complaint is a request, and behind every request is a need. Most fights ultimately trace back to one of three themes: power and control, care and closeness, or respect and recognition. Identifying this underlying need shifts the therapeutic work."
+  },
+  {
+    "id": "mc03_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "The 'flip side' reframing exercise in couples therapy helps partners recognize that:",
+    "options": ["Their differences are irreconcilable and need acceptance", "Traits they originally loved about their partner are the same traits that now frustrate them", "Positive traits develop over time while negative traits were hidden early on", "Attraction is based primarily on unconscious childhood patterns"],
+    "correct_index": 1,
+    "rationale": "The flip side exercise highlights that traits partners initially admired are often the same traits that later frustrate them (e.g., carefree becomes irresponsible; charismatic becomes attention-seeking). This reframing helps couples develop compassion and reduces pathologizing of the partner."
+  },
+  {
+    "id": "mc03_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Which statement best reflects the research evidence regarding couples therapy for same-sex couples?",
+    "options": ["Same-sex couples respond better to EFT than to CBT specifically", "Same-sex couples require specialized modalities not used with heterosexual couples", "Couples therapy is effective for same-sex couples regardless of modality", "Research is too limited to draw conclusions about same-sex couples therapy outcomes"],
+    "correct_index": 2,
+    "rationale": "Research indicates that couples therapy is effective for same-sex couples regardless of therapeutic modality, mirroring findings for heterosexual couples. No single modality has been found superior, and the same general efficacy benchmarks apply."
+  },
+  {
+    "id": "mc03_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "question": "Which personality assessment is included as part of the PREPARE/ENRICH assessment battery?",
+    "options": ["Myers-Briggs Type Indicator (MBTI)", "SCOPE personality scales", "Big Five Inventory (BFI)", "NEO Personality Inventory"],
+    "correct_index": 1,
+    "rationale": "The SCOPE personality scales are included as part of the PREPARE/ENRICH assessment battery. SCOPE assesses personality dimensions relevant to relationship functioning alongside the core relationship domain subscales."
+  }
+]

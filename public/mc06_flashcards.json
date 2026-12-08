@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc06_f01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What is the core message of Emotionally Focused Therapy (EFT) regarding adult romantic love?",
+    "back": "Adult romantic love is an attachment bond — adults are emotionally dependent on partners the same way children depend on parents for nurturing, soothing, and protection. EFT holds that recognizing this dependency is the key to understanding and repairing relationship distress.",
+    "difficulty": "easy",
+    "confusable_with": "Gottman's Sound Marital House model, which focuses on friendship, conflict management, and shared meaning rather than attachment dependency"
+  },
+  {
+    "id": "mc06_f02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "Who developed Emotionally Focused Therapy (EFT) for couples?",
+    "back": "Sue Johnson. She developed EFT in the 1980s drawing on John Bowlby's attachment theory. Her program 'Hold Me Tight' operationalizes EFT principles for couples.",
+    "difficulty": "easy",
+    "confusable_with": "John Gottman, who developed the Sound Marital House model — the two are frequently contrasted as the 'great debate' in couples therapy"
+  },
+  {
+    "id": "mc06_f03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are the 4 attachment styles identified in EFT?",
+    "back": "Secure, Avoidant (Dismissive), Anxious (Preoccupied), and Disorganized. Secure individuals can be both independent and reliant; avoidant individuals suppress attachment needs; anxious individuals hyperactivate; disorganized individuals have inconsistent coping strategies.",
+    "difficulty": "easy",
+    "confusable_with": "Ainsworth's original Strange Situation categories (secure, anxious-avoidant, anxious-ambivalent) — disorganized was added later by Main & Hesse"
+  },
+  {
+    "id": "mc06_f04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What is the 'dependency paradox' in attachment theory?",
+    "back": "The dependency paradox states that people become MORE independent when they know a secure attachment figure is beside them. Healthy dependency on a partner actually enables autonomous functioning rather than undermining it.",
+    "difficulty": "medium",
+    "confusable_with": "Codependency, which is a dysfunctional enmeshment — dependency paradox describes healthy secure base functioning, not pathological reliance"
+  },
+  {
+    "id": "mc06_f05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are activating strategies in attachment theory?",
+    "back": "Activating strategies are behaviors and thoughts used to seek reconnection with an attachment figure when the bond feels threatened. Examples: only remembering a partner's good qualities, anxiety that only subsides with contact, placing a partner on a pedestal, believing this is one's only chance at love. Associated with anxious attachment.",
+    "difficulty": "medium",
+    "confusable_with": "Deactivating strategies, which are the opposite — used by avoidant individuals to suppress and distance from attachment needs"
+  },
+  {
+    "id": "mc06_f06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are deactivating strategies in attachment theory?",
+    "back": "Deactivating strategies are behaviors used to suppress attachment needs and maintain emotional distance. Examples: avoiding commitment while staying together, focusing on a partner's flaws, not saying 'I love you,' keeping secrets, avoiding physical closeness, flirting with others, pining after a 'phantom ex.' Associated with avoidant attachment.",
+    "difficulty": "medium",
+    "confusable_with": "Activating strategies, which are used by anxiously attached individuals to increase proximity and reconnection"
+  },
+  {
+    "id": "mc06_f07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are protest behaviors and what attachment need do they serve?",
+    "back": "Protest behaviors are attempts to re-establish connection when the attachment bond feels threatened. They include excessive contact attempts, keeping score, acting hostile, threatening to leave, manipulation, and trying to make a partner jealous. They serve the underlying need for connection but are expressed through anger or desperation.",
+    "difficulty": "medium",
+    "confusable_with": "Deactivating strategies — protest behaviors are active pursuit under distress (anxious), while deactivating strategies are withdrawal and distancing (avoidant)"
+  },
+  {
+    "id": "mc06_f08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are the two 'A's of EFT?",
+    "back": "Attunement and Attachment. Attunement refers to emotional responsiveness and mirroring between partners; Attachment refers to the bond formed through consistent availability and responsiveness. Together they form the core of EFT's therapeutic targets.",
+    "difficulty": "easy",
+    "confusable_with": "Affect regulation and Alliance — these are general therapy concepts, not EFT's specific two A's"
+  },
+  {
+    "id": "mc06_f09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What genetic factors are associated with anxious and avoidant attachment styles?",
+    "back": "Anxious attachment is associated with the dopamine receptor gene DRD2. Avoidant attachment is linked to the serotonin receptor gene 5-HT1A. These findings suggest a biological predisposition to attachment style, though styles remain plastic.",
+    "difficulty": "hard",
+    "confusable_with": "Mixing up which gene goes with which style — DRD2 (dopamine) = anxious; 5-HT1A (serotonin) = avoidant"
+  },
+  {
+    "id": "mc06_f10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are the core beliefs of the disorganized attachment style?",
+    "back": "Core beliefs include: 'I deserve to suffer,' 'I hate you, don't leave me,' 'My life is in constant chaos,' and 'I cannot control my emotions.' Clinically, disorganized individuals struggle with consistent coping strategies and often present with features of multiple styles.",
+    "difficulty": "medium",
+    "confusable_with": "Anxious attachment, which also fears abandonment — disorganized is distinguished by simultaneous fear of intimacy AND fear of loss, often rooted in trauma or frightening caregiving"
+  },
+  {
+    "id": "mc06_f11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What is the pursue-withdraw cycle in EFT?",
+    "back": "The pursue-withdraw cycle is a negative interaction pattern ('demon dialogue') where one partner (pursuer, typically anxiously attached) escalates bids for connection while the other (withdrawer, typically avoidantly attached) pulls away. Each partner's behavior triggers and maintains the other's, creating a self-reinforcing negative cycle.",
+    "difficulty": "medium",
+    "confusable_with": "The 'find the bad guy' demon dialogue, where both partners blame each other — pursue-withdraw is specifically about the pursuer/withdrawer polarity"
+  },
+  {
+    "id": "mc06_f12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What is the role of oxytocin in EFT and bonding?",
+    "back": "Oxytocin is the key biological substrate of bonding, attunement, and secure attachment. It is released during physical closeness, mirroring, and responsive caregiving. EFT-informed interventions aim to create conditions (safety, vulnerability, responsiveness) that promote oxytocin-driven bonding between partners.",
+    "difficulty": "medium",
+    "confusable_with": "Dopamine, which drives the reward and pursuit aspects of early romantic attraction — oxytocin is specifically about bonding and secure attachment"
+  },
+  {
+    "id": "mc06_f13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What is the clinical presentation of dismissive (avoidant) attachment in therapy?",
+    "back": "Self-concept tied to achievement; may be workaholic; does not let others know when stressed; wants to appear invincible; treats needs as weakness. In therapy, the clinical work involves softening the self-sufficient defensive posture and accessing underlying attachment fears.",
+    "difficulty": "medium",
+    "confusable_with": "Secure attachment, which also involves healthy self-reliance — the dismissive style rigidly avoids vulnerability and denies attachment needs entirely"
+  },
+  {
+    "id": "mc06_f14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "How does anxious attachment manifest in sexual behavior, per the Dewitte & Mayer (2018) study?",
+    "back": "Anxiously attached individuals report higher sexual desire for their partners because they rely heavily on partners and need closeness. Their sexuality is partner-focused and driven by proximity-seeking needs rather than intrinsic desire.",
+    "difficulty": "hard",
+    "confusable_with": "Avoidant attachment sexual behavior — avoidant individuals are more self-focused sexually (e.g., pornography, masturbation) while anxious individuals are partner-focused"
+  },
+  {
+    "id": "mc06_f15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "According to EFT, why does conflict alone not explain relationship breakdown?",
+    "back": "EFT holds that 'divorce comes, not from conflict, but from decreased affection and emotional responsiveness.' The loss of emotional connection and attunement — not the presence of disagreement — is the core driver of relationship dissolution. This is why EFT targets emotional accessibility and responsiveness rather than conflict skills.",
+    "difficulty": "medium",
+    "confusable_with": "Gottman's model, which does emphasize conflict patterns (Four Horsemen) as predictors of divorce — EFT's framing prioritizes emotional bond over conflict management"
+  },
+  {
+    "id": "mc06_f16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What is a 'bonding event' in EFT?",
+    "back": "A bonding event is a moment of deep emotional vulnerability and responsiveness between partners in which new interactional patterns are created and the attachment bond is strengthened. These are pivotal moments in EFT Stage 2 where partners risk sharing core attachment fears and receive a comforting, attuned response.",
+    "difficulty": "hard",
+    "confusable_with": "Hold Me Tight conversations, which are structured exercises that create conditions for bonding events — the bonding event itself is the spontaneous moment of secure connection that emerges"
+  },
+  {
+    "id": "mc06_f17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are the three stages of EFT?",
+    "back": "Stage 1: De-escalation — identify and disrupt negative interaction cycles. Stage 2: Restructuring — create new patterns of emotional engagement and bonding events. Stage 3: Consolidation — integrate new patterns and reinforce the secure bond. EFT is a 9-step, 3-stage model.",
+    "difficulty": "hard",
+    "confusable_with": "The 9 steps of EFT, which are nested within the 3 stages — exam questions may conflate steps and stages"
+  },
+  {
+    "id": "mc06_f18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "Who originally developed attachment theory and what were the key contributions of Mary Ainsworth?",
+    "back": "John Bowlby developed attachment theory, proposing that humans have an innate need for proximity to attachment figures. Mary Ainsworth operationalized it with the Strange Situation procedure, identifying secure, anxious-avoidant, and anxious-ambivalent attachment patterns in infants. Sue Johnson applied this framework to adult romantic relationships.",
+    "difficulty": "medium",
+    "confusable_with": "Conflating Bowlby and Ainsworth's contributions — Bowlby developed the theory; Ainsworth created the empirical measurement methodology"
+  },
+  {
+    "id": "mc06_f19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "What are the behavioral manifestations of attunement described in the EFT slides?",
+    "back": "Attunement is behaviorally visible through: mirroring (matching partner's facial expressions and body language), syncing up (coordinating rhythms), responding to cries/bids for connection, and contagious yawning (a marker of empathic resonance). These are pre-verbal bonding mechanisms shared with early caregiver-infant attachment.",
+    "difficulty": "medium",
+    "confusable_with": "Active listening skills from CBT — attunement in EFT is a deeper, neurobiologically-grounded emotional synchrony, not simply a communication technique"
+  },
+  {
+    "id": "mc06_f20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "front": "Why is vulnerability considered essential in EFT, and what blocks it in modern relationships?",
+    "back": "Vulnerability is essential because 'there is no closeness without sensitivity' — partners must risk exposing attachment needs to create genuine connection. Modern relationships block vulnerability because 'adulting' norms demand independence and self-sufficiency. When people cannot express needs directly, they resort to demanding or anger-tinged calls for connection, which escalate negative cycles rather than creating safety.",
+    "difficulty": "medium",
+    "confusable_with": "Brene Brown's shame-resilience model — while both value vulnerability, EFT frames it specifically within attachment theory and negative interaction cycles rather than individual shame work"
+  }
+]

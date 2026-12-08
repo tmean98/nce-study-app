@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc05_f01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What is 'soft startup' and what are its four key features?",
+    "back": "Soft startup means beginning a conversation without criticism or blame. The four features are: (1) use 'I' not 'you' language, (2) describe what is happening without evaluation or judgment, (3) be clear about your experience, (4) be polite and appreciative.",
+    "difficulty": "easy",
+    "confusable_with": "I-statements — soft startup is the entry point to conversation; I-statements are the ongoing grammatical tool used throughout."
+  },
+  {
+    "id": "mc05_f02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What is a repair attempt, and why do failed repair attempts matter?",
+    "back": "A repair attempt is any effort — verbal, humorous, or physical — to 'pump the brakes' and de-escalate a conflict. Failed repair attempts are a predictor of divorce because they indicate that the couple cannot interrupt negative escalation cycles.",
+    "difficulty": "medium",
+    "confusable_with": "Active listening — repair attempts are discrete de-escalation moves; active listening is an ongoing stance that enables repair attempts to succeed."
+  },
+  {
+    "id": "mc05_f03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What are the four defining elements of gridlock according to Gottman?",
+    "back": "(1) Lack of compromise, (2) repeated arguments devoid of solutions, (3) increased polarization around the issue, (4) lack of empathy, intimacy, and humor when navigating differences.",
+    "difficulty": "medium",
+    "confusable_with": "Perpetual problems — gridlock is the stuck, escalated state within perpetual problems; not all perpetual problems reach gridlock."
+  },
+  {
+    "id": "mc05_f04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "List Gottman's five steps for overcoming gridlock in order.",
+    "back": "(1) Explore the deep dreams and needs behind the conflict, (2) identify non-negotiable areas, (3) identify areas of flexibility, (4) create a temporary compromise, (5) accept differences.",
+    "difficulty": "hard",
+    "confusable_with": "Conflict processing steps — overcoming gridlock is a macro-level intervention; processing a conflict event addresses a single incident's behavioral, cognitive, and emotional components."
+  },
+  {
+    "id": "mc05_f05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What does Gottman's research say about solvable versus perpetual problems?",
+    "back": "31% of couple conflicts are solvable; 69% are perpetual and will never be fully resolved. The therapeutic goal for perpetual problems is to manage them effectively, not eliminate them.",
+    "difficulty": "easy",
+    "confusable_with": "Gridlock — perpetual problems are ongoing unresolvable differences; gridlock is the dysfunctional, entrenched state that some perpetual problems reach."
+  },
+  {
+    "id": "mc05_f06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "How is an I-statement structured, and what is its purpose?",
+    "back": "Structure: 'When you ___, I feel ___.' Purpose: to provide honest, relevant information about how a partner's behavior affects you — not to judge the partner or tell them how to change. Core values should guide word choice.",
+    "difficulty": "easy",
+    "confusable_with": "Assertive communication — I-statements are a specific grammatical tool; assertive communication is the broader style and philosophy."
+  },
+  {
+    "id": "mc05_f07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What are the defining features of assertive communication?",
+    "back": "Goal is understanding. It acknowledges the value of both people, recognizes the partner cannot read your mind, gives an honest and open account, acknowledges the other person's feelings whether or not you agree, and commits to figuring it out together.",
+    "difficulty": "medium",
+    "confusable_with": "Aggressive communication — both are direct, but assertive communication seeks understanding while aggressive communication seeks to win."
+  },
+  {
+    "id": "mc05_f08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What are the hallmarks of passive communication in relationships?",
+    "back": "Insisting on others' feelings as more valid; fear of being punished for telling the truth or abandoned for having needs; growing bitterness; and feelings of martyrdom.",
+    "difficulty": "medium",
+    "confusable_with": "Healthy dependency — healthy dependency involves expressing attachment needs clearly; passive communication suppresses needs out of fear."
+  },
+  {
+    "id": "mc05_f09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "How does aggressive communication differ from assertive communication?",
+    "back": "Aggressive communication aims to manipulate, control, and intimidate; it is not focused on understanding but on winning. Assertive communication is focused on mutual understanding and acknowledges the value of both people.",
+    "difficulty": "easy",
+    "confusable_with": "Passive communication — both passive and aggressive styles avoid genuine connection; aggressive uses force, passive uses withdrawal."
+  },
+  {
+    "id": "mc05_f10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What does Danny Silk mean when he says fear is 'the great hijacker of communication'?",
+    "back": "When people lack the courage to face the truth of what they feel, they communicate confusing and inaccurate information. Fear prevents honest self-disclosure and results in distorted messages that derail productive dialogue.",
+    "difficulty": "medium",
+    "confusable_with": "Flooding — flooding is a physiological state; fear-as-hijacker refers to an emotional avoidance dynamic that distorts communication content."
+  },
+  {
+    "id": "mc05_f11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What are the three underlying needs Gottman says are present in virtually every couple fight?",
+    "back": "Power/control, care/closeness, and respect/recognition. The surface content of a fight often obscures these deeper relational needs.",
+    "difficulty": "medium",
+    "confusable_with": "The three components of conflict processing — those are behavioral, cognitive, and emotional; these three are deeper motivational needs beneath conflict content."
+  },
+  {
+    "id": "mc05_f12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What does the principle 'Behind every complaint is a request; behind every request is a need' mean clinically?",
+    "back": "Surface-level complaints encode a hidden request, and that request itself reflects a deeper unmet need. Clinically, it guides therapists to help partners move from criticism to need-expression, transforming conflict into connection.",
+    "difficulty": "medium",
+    "confusable_with": "I-statements — I-statements express need in the moment; this principle is a conceptual frame for understanding why complaints arise."
+  },
+  {
+    "id": "mc05_f13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What are the four communication principles taught in this course?",
+    "back": "(1) Prioritize the relationship above all else, (2) accept responsibility for your part — respond, don't react from fear, (3) don't try to control the other person, (4) the goal is to understand the other person's perspective.",
+    "difficulty": "hard",
+    "confusable_with": "Gottman's five gridlock steps — both are numbered frameworks but address different levels: principles guide overall stance; gridlock steps are a specific intervention."
+  },
+  {
+    "id": "mc05_f14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What are the three components involved in processing a conflict event?",
+    "back": "(1) Behavioral component — how partners treat each other; (2) cognitive component — the meaning and expectations attached to the event; (3) emotional component — how the event made you feel. Processing uses a shared responsibility lens.",
+    "difficulty": "medium",
+    "confusable_with": "The three underlying needs in every fight — those are motivational drivers; these three components are the dimensions used to analyze a specific conflict incident."
+  },
+  {
+    "id": "mc05_f15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "Why is timing important when raising difficult topics in a relationship?",
+    "back": "Constructive conversation requires good timing. Raising difficult topics when either partner is flooded, tired, or distracted significantly reduces the capacity for productive dialogue and increases the risk of escalation.",
+    "difficulty": "easy",
+    "confusable_with": "Soft startup — soft startup addresses how to begin the conversation; timing addresses when to begin it."
+  },
+  {
+    "id": "mc05_f16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "Name three unhealthy communication patterns that damage relational dialogue.",
+    "back": "(1) Deflecting blame ('that's not as bad as what YOU did when...'), (2) following positive statements with 'but' — which negates the affirmation, (3) discounting a partner's positive traits.",
+    "difficulty": "medium",
+    "confusable_with": "The Four Horsemen — the Four Horsemen are Gottman's major predictors of divorce; these unhealthy patterns are subtler, day-to-day communication habits."
+  },
+  {
+    "id": "mc05_f17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What does the 'this tastes salty' example illustrate about how partners receive each other?",
+    "back": "We hear our partner through our own interpretive lens, which can cause us to misread neutral statements as criticism. The example illustrates the importance of checking your interpretation before reacting rather than assuming intent.",
+    "difficulty": "medium",
+    "confusable_with": "Cognitive component of conflict processing — that component addresses meaning attached after an event; this principle addresses real-time distortion during reception of a message."
+  },
+  {
+    "id": "mc05_f18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "How does active listening function in Gottman's model of couples communication?",
+    "back": "Active listening allows partner influence, prevents negative thoughts from overwhelming positive ones, and supports successful repair attempts. Repair attempts depend on the partner feeling genuinely heard — which active listening enables.",
+    "difficulty": "medium",
+    "confusable_with": "Repair attempts — repair attempts are specific de-escalation moves; active listening is the ongoing relational stance that makes those moves land successfully."
+  },
+  {
+    "id": "mc05_f19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What is 'healthy dependency' and whose work does it draw from?",
+    "back": "Levine and Heller describe healthy dependency as the ability to communicate attachment needs clearly without resorting to attacks or defensiveness. In a healthy relationship, emotional wellbeing is the shared responsibility of both partners.",
+    "difficulty": "hard",
+    "confusable_with": "Passive communication — passive communication also involves attachment fear, but suppresses needs; healthy dependency involves expressing attachment needs openly and collaboratively."
+  },
+  {
+    "id": "mc05_f20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "front": "What did the 2012 UCLA longitudinal study find about conflict and divorce?",
+    "back": "In a study of 136 couples followed over 10 years, the most striking difference between couples who divorced and those who stayed together was how they handled conflict during the first year of marriage. Newlyweds who handled conflict poorly were most likely to divorce.",
+    "difficulty": "easy",
+    "confusable_with": "Gottman's repair attempt research — both predict divorce, but Gottman's repair research focuses on a specific in-the-moment dynamic; the UCLA study is a longitudinal finding about first-year conflict patterns broadly."
+  }
+]

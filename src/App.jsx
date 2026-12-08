@@ -29,6 +29,16 @@ const EXAM_DOMAINS = [
   { chId: 'ch10', count: 24 },
 ]
 
+const MC_CHAPTERS = [
+  { id: 'mc01', name: 'MC Class 1', num: '1', title: 'Marriage Foundations & Statistics',         questions: 20 },
+  { id: 'mc02', name: 'MC Class 2', num: '2', title: 'Cohabitation, Divorce & Compatibility',     questions: 20 },
+  { id: 'mc03', name: 'MC Class 3', num: '3', title: 'Assessment Tools & Therapy Modalities',     questions: 20 },
+  { id: 'mc04', name: 'MC Class 4', num: '4', title: 'Gottman I — 4 Horsemen & Friendship',       questions: 20 },
+  { id: 'mc05', name: 'MC Class 5', num: '5', title: 'Gottman II — Communication & Conflict',     questions: 20 },
+  { id: 'mc06', name: 'MC Class 6', num: '6', title: 'EFT & Attachment Theory',                   questions: 20 },
+  { id: 'mc07', name: 'MC Class 7', num: '7', title: 'Abuse, DARVO, Infidelity & Sexual Disorders', questions: 20 },
+]
+
 const CAF_CHAPTERS = [
   { id: 'caf01', name: 'CAF Ch 1', num: '1', title: 'Child & Adolescent Development',    questions: 11 },
   { id: 'caf02', name: 'CAF Ch 2', num: '2', title: 'Individual Counseling',             questions: 11 },
@@ -201,6 +211,18 @@ export default function App() {
     setData(json)
     setActiveChapter(ch)
     setView(mode === 'flashcards' ? 'flashcards' : 'quiz')
+    setLoading(false)
+  }
+
+  async function openMCExam() {
+    setLoading(true)
+    const allData = await Promise.all(
+      MC_CHAPTERS.map(ch => fetch(`/${ch.id}_quiz.json?v=3`, { cache: 'no-store' }).then(r => r.json()))
+    )
+    const shuffled = allData.flat().sort(() => Math.random() - 0.5)
+    setData(shuffled)
+    setActiveChapter({ id: 'mc_exam', name: 'MC', title: 'Marriage & Couples Final Practice' })
+    setView('caf_exam')
     setLoading(false)
   }
 
@@ -433,6 +455,22 @@ export default function App() {
                     </svg>
                   ),
                 },
+                {
+                  tag: 'COUN 5053 · MARRIAGE & COUPLES',
+                  title: 'Marriage & Couples Therapy',
+                  desc: '7 classes · Gottman, EFT, Infidelity, Abuse · 140 questions',
+                  action: () => setView('mc'),
+                  accentColor: '#d47fa8',
+                  glowColor: 'rgba(212,127,168,0.18)',
+                  icon: (
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <circle cx="10" cy="13" r="4" stroke="#d47fa8" strokeWidth="1.6" fill="none"/>
+                      <circle cx="22" cy="13" r="4" stroke="#d47fa8" strokeWidth="1.6" fill="none"/>
+                      <path d="M4 28c0-3.3 2.7-6 6-6h12c3.3 0 6 2.7 6 6" stroke="#d47fa8" strokeWidth="1.6" strokeLinecap="round" fill="none"/>
+                      <path d="M16 7 C16 7 13 4 10.5 5.5 C8 7 8 10 10 11.5 C12 13 16 15 16 15 C16 15 20 13 22 11.5 C24 10 24 7 21.5 5.5 C19 4 16 7 16 7Z" stroke="#d47fa8" strokeWidth="1.3" fill="none"/>
+                    </svg>
+                  ),
+                },
               ].map(mod => (
                 <div
                   key={mod.title}
@@ -567,6 +605,57 @@ export default function App() {
               </div>
             </div>
 
+          </div>
+        </main>
+      )}
+
+      {view === 'mc' && (
+        <main className="home">
+          <div style={{ maxWidth: '960px', margin: '0 auto', padding: '2rem 1.5rem' }}>
+            <button className="ch-btn ch-btn-ghost" style={{ marginBottom: '1.5rem' }} onClick={goHome}>← All Modules</button>
+
+            {/* ── MC Exam Hero ── */}
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', marginBottom: '0.5rem' }}>
+              <div>
+                <p style={{ fontSize: '0.7rem', letterSpacing: '0.1em', color: 'var(--text-muted)' }}>COUN 5053 · MARRIAGE & COUPLES THERAPY</p>
+                <h2 style={{ fontSize: '1.5rem', fontWeight: 700 }}>Marriage & Couples Therapy</h2>
+              </div>
+              <button className="exam-hero-cta" style={{ fontSize: '0.78rem', padding: '10px 20px', background: 'linear-gradient(135deg,#d47fa8,#a8558a)' }} onClick={openMCExam} disabled={loading}>
+                {loading ? 'LOADING…' : '140-Q Full Practice Exam →'}
+              </button>
+            </div>
+            <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '2rem' }}>Nikki Johnson, PsyD · Classes 1–7 · Gottman, EFT, Infidelity, Abuse & More</p>
+
+            <div className="chapter-grid">
+              {MC_CHAPTERS.map(ch => {
+                const chMastered = masteredByChapter[ch.id] || 0
+                const chTotal = ch.questions
+                const pct = Math.round((chMastered / chTotal) * 100)
+                return (
+                  <div key={ch.id} className="chapter-card">
+                    <div className="chapter-card-inner">
+                      <div className="chapter-card-numeral" style={{ color: '#d47fa8' }}>{ch.num}</div>
+                      <div className="chapter-card-title">{ch.title}</div>
+                      <div className="chapter-card-meta">{ch.questions} questions</div>
+                      <div className="chapter-card-bar-track">
+                        <div className="chapter-card-bar-fill" style={{ width: `${pct}%`, background: '#d47fa8' }} />
+                      </div>
+                      <div className="chapter-card-bar-label">{pct}% mastered</div>
+                      <div className="chapter-card-actions">
+                        <button className="ch-btn ch-btn-primary" style={{ background: '#d47fa8', borderColor: '#d47fa8' }}
+                          onClick={() => openChapter(ch, 'quiz')}>
+                          {chMastered > 0 ? 'Continue' : 'Study'}
+                        </button>
+                        <button className="ch-btn ch-btn-ghost"
+                          onClick={() => openChapter(ch, 'flashcards')}>
+                          Cards
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
           </div>
         </main>
       )}

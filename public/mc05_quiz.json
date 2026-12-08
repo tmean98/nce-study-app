@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc05_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Which of the following best describes the concept of 'soft startup' in Gottman's approach to couples communication?",
+    "options": ["Beginning a difficult conversation with criticism to establish importance", "Starting a conversation with 'I' statements, describing events without judgment, and remaining polite", "Opening with a complaint about the partner's personality to set expectations", "Initiating conflict resolution by listing all grievances at once"],
+    "correct_index": 1,
+    "rationale": "Soft startup involves beginning conversations without criticism or blame, using 'I' rather than 'you' language, describing what is happening without evaluation or judgment, and remaining clear, polite, and appreciative."
+  },
+  {
+    "id": "mc05_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "According to Gottman's research, failed repair attempts are significant because they:",
+    "options": ["Indicate the couple needs immediate medication evaluation", "Are a strong predictor of divorce", "Show one partner is more emotionally intelligent than the other", "Suggest the couple has too many perpetual problems"],
+    "correct_index": 1,
+    "rationale": "Failed repair attempts are a key divorce predictor in Gottman's model. Repair attempts serve to 'pump the brakes' on escalating conflict, and when they consistently fail it signals serious relational dysfunction."
+  },
+  {
+    "id": "mc05_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Gottman defines gridlock as including four elements. Which of the following is NOT one of those four elements?",
+    "options": ["Lack of compromise", "Repeated arguments devoid of solutions", "Increased polarization around the issue", "Frequent use of contempt and stonewalling"],
+    "correct_index": 3,
+    "rationale": "The four elements of gridlock are: (1) lack of compromise, (2) repeated arguments devoid of solutions, (3) increased polarization around the issue, and (4) lack of empathy, intimacy, and humor when navigating differences. Contempt and stonewalling belong to the Four Horsemen, not the gridlock definition."
+  },
+  {
+    "id": "mc05_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "The first step in Gottman's five-step process for overcoming gridlock is to:",
+    "options": ["Identify areas of flexibility in each partner's position", "Create a temporary compromise acceptable to both", "Explore the deep dreams and needs behind the conflict", "Accept permanent differences without resolution"],
+    "correct_index": 2,
+    "rationale": "The five steps for overcoming gridlock begin with (1) exploring deep dreams behind the conflict, then (2) identifying non-negotiable areas, (3) identifying areas of flexibility, (4) creating temporary compromise, and (5) accepting differences."
+  },
+  {
+    "id": "mc05_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "According to Gottman's research, approximately what percentage of couple conflicts are perpetual problems that will never be fully resolved?",
+    "options": ["31%", "50%", "69%", "85%"],
+    "correct_index": 2,
+    "rationale": "Gottman's research indicates that 69% of couple conflicts are perpetual — they are never fully resolved. Only 31% are solvable. The therapeutic goal with perpetual problems is management, not solution."
+  },
+  {
+    "id": "mc05_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "A well-formed I-statement in couples therapy primarily serves to:",
+    "options": ["Assign blame using verifiable facts", "Provide honest, relevant information about how a partner's behavior affects you without judging them", "Demand behavioral change from the partner", "Summarize the history of past conflicts in the relationship"],
+    "correct_index": 1,
+    "rationale": "I-statements such as 'When you ___, I feel ___' provide honest, relevant information about how a partner's behavior affects the speaker. They are not about judging or telling the partner how to change; core values guide word choice."
+  },
+  {
+    "id": "mc05_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Which communication style is characterized by acknowledging the value of both people, recognizing that a partner cannot read your mind, and committing to figuring things out together?",
+    "options": ["Passive communication", "Aggressive communication", "Assertive communication", "Defensive communication"],
+    "correct_index": 2,
+    "rationale": "Assertive communication has understanding as its goal, acknowledges both people's value, recognizes the partner cannot read minds, gives an honest and open account, acknowledges the other person's feelings whether or not you agree, and commits to figuring it out together."
+  },
+  {
+    "id": "mc05_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Passive communication is best characterized by which of the following patterns?",
+    "options": ["Focusing on winning the argument rather than understanding", "Insisting others' feelings are more valid; fear of punishment for honesty; growing bitterness and feelings of martyrdom", "Openly disclosing needs and expecting immediate resolution", "Using humor to deflect serious emotional conversations"],
+    "correct_index": 1,
+    "rationale": "Passive communication involves insisting on others' feelings as more valid, fear of being punished for telling the truth or abandoned for having needs, growing bitterness, and feelings of martyrdom."
+  },
+  {
+    "id": "mc05_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Aggressive communication differs from assertive communication primarily in that aggressive communication is:",
+    "options": ["Focused on mutual understanding and shared problem-solving", "Aimed at manipulating, controlling, and intimidating rather than understanding", "Characterized by avoidance of emotional topics", "Built on a foundation of active listening skills"],
+    "correct_index": 1,
+    "rationale": "Aggressive communication seeks to manipulate, control, and intimidate. Unlike assertive communication — which is focused on understanding — aggressive communication is focused on winning."
+  },
+  {
+    "id": "mc05_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Danny Silk's quote in the course material states that fear hijacks communication because:",
+    "options": ["Partners forget their attachment styles under stress", "When people lack the courage to face what they feel, they communicate confusing and inaccurate information", "Physiological flooding prevents any rational processing", "Fear activates the Four Horsemen automatically"],
+    "correct_index": 1,
+    "rationale": "Danny Silk's quote states: 'Fear is the great hijacker of communication. When you don't have the courage to face the truth of what you feel, you end up communicating confusing and inaccurate information.'"
+  },
+  {
+    "id": "mc05_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Gottman identifies three underlying needs present in virtually every couple fight. Which set correctly identifies all three?",
+    "options": ["Safety, trust, and commitment", "Power/control, care/closeness, and respect/recognition", "Autonomy, belonging, and fairness", "Validation, affirmation, and security"],
+    "correct_index": 1,
+    "rationale": "The three underlying needs present in every fight are power/control, care/closeness, and respect/recognition. The surface content of fights often masks these deeper needs."
+  },
+  {
+    "id": "mc05_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "The principle 'Behind every complaint is a request; behind every request is a need' is most useful clinically because it helps therapists:",
+    "options": ["Redirect couples away from complaining toward positive communication only", "Identify the deeper unmet need beneath surface-level conflict content", "Teach partners to suppress complaints in favor of direct requests", "Classify which complaints are solvable versus perpetual"],
+    "correct_index": 1,
+    "rationale": "This principle helps therapists and couples move beneath surface complaints to understand the underlying request being made and, more deeply, the unmet need driving that request — shifting the conversation from criticism to vulnerable need-expression."
+  },
+  {
+    "id": "mc05_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "According to the four communication principles taught in this course, the second principle — 'accept responsibility for your part' — is paired with which key instruction?",
+    "options": ["Control the other person's response to prevent escalation", "Respond; don't react from fear", "Prioritize your own needs above the relationship", "Always agree with your partner to maintain harmony"],
+    "correct_index": 1,
+    "rationale": "The four principles are: (1) prioritize the relationship above all else, (2) accept responsibility for your part — respond, don't react from fear, (3) don't try to control the other person, and (4) goal = understanding the other person's perspective."
+  },
+  {
+    "id": "mc05_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Processing a conflict event involves three components. Which component addresses the meaning and expectations partners attach to an event?",
+    "options": ["Behavioral component", "Emotional component", "Cognitive component", "Physiological component"],
+    "correct_index": 2,
+    "rationale": "The three components of processing a conflict event are: behavioral (how partners treat each other), cognitive (meaning and expectations attached to the event), and emotional (how it made you feel). The cognitive component addresses meaning-making."
+  },
+  {
+    "id": "mc05_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Why is timing critical when initiating a difficult conversation in a relationship?",
+    "options": ["Partners are statistically more receptive in the morning hours", "Difficult topics should only be discussed during scheduled therapy sessions", "Bringing up difficult topics when flooded, tired, or distracted undermines constructive conversation", "Timing ensures the more emotionally reactive partner goes second"],
+    "correct_index": 2,
+    "rationale": "A constructive conversation requires good timing. Raising difficult topics when either partner is flooded, tired, or distracted significantly reduces the likelihood of productive dialogue."
+  },
+  {
+    "id": "mc05_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "Which of the following is identified as an unhealthy communication pattern that damages relational dialogue?",
+    "options": ["Using I-statements to describe emotional impact", "Following positive statements with 'but,' which negates the affirmation", "Making repair attempts before the partner has fully expressed distress", "Naming feelings before describing the triggering behavior"],
+    "correct_index": 1,
+    "rationale": "Unhealthy patterns include deflecting blame, following positive statements with 'but' (which undermines the affirmation), and discounting a partner's positive traits."
+  },
+  {
+    "id": "mc05_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "The course material uses the example of 'this tastes salty' being heard as 'I barely added any salt' to illustrate which concept?",
+    "options": ["The importance of repair attempts in de-escalation", "How we receive our partner's communication through our own lens and may misinterpret it", "Why assertive communication requires explicit word choice", "The relationship between flooding and listening capacity"],
+    "correct_index": 1,
+    "rationale": "This example illustrates how we hear our partner through our own interpretive lens, which can lead to misinterpretation. The course emphasizes checking your interpretation before reacting."
+  },
+  {
+    "id": "mc05_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "According to Gottman, active listening serves couples by:",
+    "options": ["Eliminating all perpetual problems over time", "Allowing partner influence and preventing negative thoughts from overwhelming positive ones, supporting successful repair attempts", "Training partners to suppress emotional reactivity permanently", "Replacing the need for structured conflict-resolution techniques"],
+    "correct_index": 1,
+    "rationale": "Active listening per Gottman allows partner influence, prevents negative thoughts from overwhelming positive ones, and supports successful repair attempts — all of which are dependent on each partner feeling genuinely heard."
+  },
+  {
+    "id": "mc05_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "The concept of 'healthy dependency' as described by Levine and Heller asserts that emotional wellbeing in a relationship is:",
+    "options": ["Primarily the responsibility of the more securely attached partner", "The responsibility of both partners, requiring clear communication of attachment needs without attacks or defensiveness", "Best managed through individual therapy rather than couples work", "A sign of codependency that couples therapists should address directly"],
+    "correct_index": 1,
+    "rationale": "Levine and Heller's concept of healthy dependency holds that emotional wellbeing is the responsibility of both partners, and that couples need to communicate attachment needs clearly without resorting to attacks or defensiveness."
+  },
+  {
+    "id": "mc05_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 5: Gottman II — Communication & Conflict",
+    "question": "The 2012 UCLA study of 136 couples over 10 years found that the most striking difference between couples who divorced and those who stayed together was:",
+    "options": ["The frequency of sexual intimacy in the first year", "How they handled conflict during the first year of marriage", "Whether they had completed premarital counseling", "Their agreement on financial management strategies"],
+    "correct_index": 1,
+    "rationale": "The 2012 UCLA study found that the most striking difference between divorced and intact couples was how they handled conflict in the first year of marriage. Newlyweds who handled conflict poorly were most likely to divorce."
+  }
+]

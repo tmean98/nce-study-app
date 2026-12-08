@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc03_f01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What are the 9 core relationship areas assessed by PREPARE/ENRICH?",
+    "back": "Communication, Conflict Resolution, Partner Style & Habits, Financial Management, Leisure Activities, Sexuality & Affection, Family & Friends, Relationship Roles, and Children & Parenting. The assessment also covers Spiritual Beliefs, overall satisfaction, idealistic distortion, commitment, abuse, personal stress, and relationship dynamics.",
+    "difficulty": "medium",
+    "confusable_with": "Students often confuse the count (9 vs 10) or omit Spiritual Beliefs, which is sometimes listed as a 10th area."
+  },
+  {
+    "id": "mc03_f02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What are the five couple types identified by PREPARE/ENRICH for married couples?",
+    "back": "Vitalized, Harmonious, Conventional, Conflicted, and Devitalized. Vitalized couples score high across most areas; Devitalized couples score low. These types help clinicians tailor feedback and intervention priorities.",
+    "difficulty": "medium",
+    "confusable_with": "Olson's Circumplex Model terms (enmeshed, disengaged, rigid, chaotic) describe cohesion/flexibility levels — not the same as couple types."
+  },
+  {
+    "id": "mc03_f03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What theoretical model underpins PREPARE/ENRICH, and what three dimensions does it assess?",
+    "back": "Olson's (2020) Family Circumplex Model. The three dimensions are cohesion (togetherness), flexibility (ability to change), and communication (the facilitating dimension). Balanced levels of cohesion and flexibility are associated with healthier functioning.",
+    "difficulty": "hard",
+    "confusable_with": "Sue Johnson's attachment model for EFT — both emphasize relational security but are distinct frameworks."
+  },
+  {
+    "id": "mc03_f04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What are the Four Horsemen in Gottman's model, and which is considered most destructive?",
+    "back": "The Four Horsemen are Criticism, Contempt, Defensiveness, and Stonewalling. Contempt is the most destructive — it communicates global disgust and superiority toward the partner as a person, not just a behavior, and is the single strongest predictor of divorce.",
+    "difficulty": "easy",
+    "confusable_with": "Criticism vs. Contempt: criticism attacks behavior ('you never listen'); contempt attacks the person's character ('you are worthless')."
+  },
+  {
+    "id": "mc03_f05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "In Gottman's research, what is the ratio of solvable to perpetual problems in couples?",
+    "back": "31% of couples' problems are solvable; 69% are perpetual — recurring conflicts rooted in fundamental personality or value differences. The clinical goal for perpetual problems is dialogue and management, not resolution.",
+    "difficulty": "medium",
+    "confusable_with": "Students often assume most problems are solvable. The 69% perpetual figure is counterintuitive but central to Gottman's approach."
+  },
+  {
+    "id": "mc03_f06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is EFT's core explanation for relational distress, and who developed it?",
+    "back": "EFT was developed by Sue Johnson over 35+ years of work. It frames relational distress as stemming from emotional insecurity and unmet attachment needs — not power struggles or communication deficits. 'Demon dialogues' are the negative interaction cycles that result. The solution involves controlling reactivity and helping partners acknowledge their deeper needs and vulnerabilities.",
+    "difficulty": "medium",
+    "confusable_with": "Gottman also addresses negative cycles, but Gottman focuses on behavioral patterns and physiology; EFT focuses on attachment emotions underneath the cycle."
+  },
+  {
+    "id": "mc03_f07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What does ACT stand for in couples therapy, and what are its primary goals?",
+    "back": "Accept reactions and be present; Choose a valued direction; Take action. The goals are to clarify personal values and increase psychological flexibility. Core techniques include mindfulness, cognitive diffusion, decontextualization, and valued action. A 2009 study of ACT with couples taught these four elements explicitly.",
+    "difficulty": "medium",
+    "confusable_with": "ACT (Acceptance and Commitment Therapy) differs from EFT in that it emphasizes values clarification and defusion rather than attachment restructuring."
+  },
+  {
+    "id": "mc03_f08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What are Gary Chapman's Five Love Languages, and what is their evidence status?",
+    "back": "Words of Affirmation, Acts of Service, Quality Time, Gifts, and Physical Touch (Chapman, 2004). They are NOT statistically supported by research but are clinically resonant and widely used. Orbuch's Early Years of Marriage Project provides indirect support: 3/4 of happy couples felt their spouse made them feel cared for or special often vs. fewer than 1/2 of unhappy couples.",
+    "difficulty": "easy",
+    "confusable_with": "Students sometimes treat the Love Languages as empirically validated — they are clinically useful but lack statistical research support."
+  },
+  {
+    "id": "mc03_f09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What does couples therapy efficacy research show about short-term vs. long-term outcomes?",
+    "back": "75% of couples report therapy helped regardless of modality. However, only 30–50% report positive effects lasting one year. Among newlyweds, 87.5% found therapy helpful, dropping to 50% after 8 years. Overall, couples therapy has lower long-term satisfaction rates than individual therapy — most gains occur early and fade without maintenance.",
+    "difficulty": "hard",
+    "confusable_with": "The 75% short-term figure sounds strong; the 30–50% one-year figure reveals the maintenance challenge that distinguishes couples from individual therapy outcomes."
+  },
+  {
+    "id": "mc03_f10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is the 'early therapist trap' in couples therapy?",
+    "back": "Getting caught in the content of couples' arguments and trying to find solutions, rather than focusing on the process and patterns of interaction. Effective couples therapists step back from the specifics of what couples fight about and instead attend to how they communicate — the relational dance, not the content.",
+    "difficulty": "easy",
+    "confusable_with": "This trap is different from taking sides (alignment error) — it's about getting pulled into problem-solving mode instead of process observation."
+  },
+  {
+    "id": "mc03_f11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is the OXYGEN premarital program and who is its target population?",
+    "back": "OXYGEN is a premarital program run through Stronger Families, designed for military couples. It is delivered as a 1-day, 9-hour seminar and has worked with over 40,000 couples. It represents an intensive, single-day format contrasting with multi-session approaches like PREPARE/ENRICH or Relationship Enhancement.",
+    "difficulty": "hard",
+    "confusable_with": "Relationship Enhancement (RE) is a different premarital approach focused on skills-based communication and problem solving — not the same as OXYGEN."
+  },
+  {
+    "id": "mc03_f12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is the 'flip side' reframing exercise in couples therapy?",
+    "back": "Traits partners initially loved often become sources of frustration: carefree becomes irresponsible; charismatic becomes attention-seeking; disciplined becomes joyless; strong becomes insensitive; reliable becomes boring. The exercise helps partners develop compassion by recognizing that their frustrations are the shadow side of what attracted them.",
+    "difficulty": "easy",
+    "confusable_with": "This is a reframing exercise, not an acceptance intervention like ACT — though both involve changing relationship to partner traits."
+  },
+  {
+    "id": "mc03_f13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is the 'question behind the complaint' framework?",
+    "back": "Behind every complaint is a request. Behind every request is a need. Most couples' fights are ultimately about one of three things: power and control, care and closeness, or respect and recognition. Identifying the underlying need — rather than engaging with the surface complaint — is the therapeutic move.",
+    "difficulty": "medium",
+    "confusable_with": "This framework is content-focused (what needs are present) vs. Gottman's Four Horsemen, which are process-focused (how conflict is expressed)."
+  },
+  {
+    "id": "mc03_f14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "How does premarital counseling affect divorce risk?",
+    "back": "Lack of premarital counseling is a recognized divorce risk factor. Engaging in premarital counseling — through programs like PREPARE/ENRICH, OXYGEN, or Relationship Enhancement — reduces divorce risk. This positions premarital work as a primary prevention strategy in couples counseling.",
+    "difficulty": "easy",
+    "confusable_with": "Students sometimes assume premarital counseling is only beneficial for high-conflict couples; it has protective value for all couples."
+  },
+  {
+    "id": "mc03_f15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What role do play and humor serve in couples therapy and relationships?",
+    "back": "Play and humor serve as containers for risk-taking and difficult conversations, making it safer to explore vulnerability. The principle: 'people won't remember what you said but they'll remember how you made them feel.' Therapists can use playfulness to lower defenses and model a different relational tone.",
+    "difficulty": "easy",
+    "confusable_with": "Play is not avoidance of serious issues — it functions as a relational lubricant that facilitates rather than dodges difficult conversations."
+  },
+  {
+    "id": "mc03_f16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What PREPARE/ENRICH versions exist, and what is included in its assessment battery beyond the 9 relationship areas?",
+    "back": "Versions exist for dating, engaged, married, and parenting couples. Beyond the 9 core relationship areas, the battery includes the SCOPE personality scales, overall satisfaction, idealistic distortion, commitment, abuse screening, personal stress, and relationship dynamics.",
+    "difficulty": "hard",
+    "confusable_with": "Students sometimes think PREPARE is for premarital only — ENRICH and the parenting version extend it to married and parenting couples."
+  },
+  {
+    "id": "mc03_f17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "How does CBT approach couples therapy, and in what order does it address issues?",
+    "back": "CBT identifies situations and their subsequent thoughts, feelings, and behaviors. Treatment typically begins with appreciation — focusing on what the couple does well. It then addresses avoidance and escape patterns, automatic thoughts, and finally core beliefs. This sequencing builds alliance before challenging deeply held cognitions.",
+    "difficulty": "medium",
+    "confusable_with": "EFT also addresses emotions but from an attachment lens; CBT maps the cognitive-behavioral chain and intervenes at multiple points in that chain."
+  },
+  {
+    "id": "mc03_f18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is Gottman's Sound Marital House, and what are two key concepts from it?",
+    "back": "The Sound Marital House is Gottman's model of relationship health, structured as a building with foundational to upper levels. Two key concepts: (1) Softened startup — raising concerns gently without blame, as opposed to harsh startup; (2) Repair attempts — efforts to de-escalate conflict before it becomes destructive. Together these mitigate the damage of the Four Horsemen.",
+    "difficulty": "medium",
+    "confusable_with": "The Sound Marital House model is broader than just the Four Horsemen — students sometimes conflate Gottman's work solely with the Four Horsemen and miss the positive elements like friendship and meaning."
+  },
+  {
+    "id": "mc03_f19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "What is Relationship Enhancement (RE) as a premarital approach?",
+    "back": "Relationship Enhancement (RE) is a premarital counseling approach focused on skills-based communication and problem solving. It is distinct from the assessment-driven PREPARE/ENRICH model and the intensive seminar format of OXYGEN. RE builds practical interaction skills as its primary mechanism of change.",
+    "difficulty": "hard",
+    "confusable_with": "RE is not the same as PREPARE/ENRICH (which is assessment-first) or OXYGEN (which is seminar-based for military couples)."
+  },
+  {
+    "id": "mc03_f20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 3: Assessment Tools & Therapy Modalities",
+    "front": "How does couples therapy compare to individual therapy in terms of long-term effectiveness?",
+    "back": "Couples therapy has lower long-term satisfaction rates than individual therapy. While 75% report short-term benefit, only 30–50% sustain gains at one year. Most therapeutic gains are made early and fade without maintenance. Individual therapy tends to show more durable outcomes, possibly because change is located within the individual rather than dependent on dyadic behavior change.",
+    "difficulty": "hard",
+    "confusable_with": "Short-term efficacy data for couples therapy (75%) looks comparable to individual therapy; the difference emerges in long-term follow-up data."
+  }
+]

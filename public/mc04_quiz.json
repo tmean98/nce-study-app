@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc04_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "According to Gottman's research, what is the claimed accuracy rate for predicting divorce based on observing couples for as little as 5 minutes?",
+    "options": ["60–70%", "70–80%", "80–90%", "95–99%"],
+    "correct_index": 2,
+    "rationale": "Gottman claims 80–90% accuracy in predicting divorce, sometimes within just 5 minutes of observing a couple's interaction patterns."
+  },
+  {
+    "id": "mc04_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Which of the 4 Horsemen is considered the MOST corrosive to a relationship?",
+    "options": ["Criticism", "Defensiveness", "Stonewalling", "Contempt"],
+    "correct_index": 3,
+    "rationale": "Contempt is identified by Gottman as the most corrosive of the 4 Horsemen because it communicates disgust and treats the partner as inferior, fundamentally undermining the relationship."
+  },
+  {
+    "id": "mc04_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "A wife says to her husband, 'You never help with the dishes — you're just selfish and lazy.' This is best categorized as which Horseman?",
+    "options": ["Contempt", "Defensiveness", "Criticism", "Stonewalling"],
+    "correct_index": 2,
+    "rationale": "This statement attacks the partner's character ('selfish and lazy') rather than addressing a specific behavior, which is the hallmark of Criticism as a Horseman."
+  },
+  {
+    "id": "mc04_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "What distinguishes a complaint from criticism in Gottman's framework?",
+    "options": ["A complaint is always about past events; criticism is about future expectations", "A complaint addresses a specific behavior; criticism attacks the person's character", "A complaint is delivered softly; criticism is delivered harshly", "A complaint involves one partner; criticism involves both partners"],
+    "correct_index": 1,
+    "rationale": "Gottman differentiates a complaint ('I wish you had done X') from criticism ('You never do X, you're so lazy'). A complaint targets a behavior; criticism targets who the person is."
+  },
+  {
+    "id": "mc04_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "What is the antidote to Stonewalling according to Gottman?",
+    "options": ["Gentle startup", "Taking responsibility", "Building a culture of appreciation", "Physiological self-soothing (taking a break)"],
+    "correct_index": 3,
+    "rationale": "The antidote to Stonewalling is physiological self-soothing — taking a break to calm the nervous system before re-engaging, because stonewallers are typically flooded and cannot process information effectively."
+  },
+  {
+    "id": "mc04_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "A husband responds to his wife's concern by saying, 'I wouldn't have to work late if you weren't so demanding about money.' This is an example of which Horseman?",
+    "options": ["Contempt", "Defensiveness", "Stonewalling", "Criticism"],
+    "correct_index": 1,
+    "rationale": "Defensiveness involves counter-attacking or playing the innocent victim in response to perceived criticism, as this husband is doing by deflecting blame back onto his wife."
+  },
+  {
+    "id": "mc04_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "According to Gottman, what is a 'repair attempt'?",
+    "options": ["A formal apology offered after a major conflict", "Any action that prevents an argument from escalating", "A scheduled therapy session following a fight", "A written agreement to change specific behaviors"],
+    "correct_index": 1,
+    "rationale": "A repair attempt is any action — verbal, humorous, or physical — that works to de-escalate conflict and prevent an argument from spiraling. Failed repair attempts are a key predictor of divorce."
+  },
+  {
+    "id": "mc04_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "What positive-to-negative interaction ratio do Gottman's stable, happy couples maintain?",
+    "options": ["1:1", "2:1", "3:1", "5:1"],
+    "correct_index": 3,
+    "rationale": "Gottman's research identifies a 5:1 positive-to-negative ratio as characteristic of stable, happy couples, meaning five positive interactions for every one negative interaction."
+  },
+  {
+    "id": "mc04_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Negative sentiment override refers to which of the following?",
+    "options": ["A pattern where couples only fight about negative topics", "When negative feelings are so pervasive that neutral or positive behaviors are interpreted negatively", "The tendency of one partner to override the other's negative emotions", "A therapeutic technique for reframing negative experiences"],
+    "correct_index": 1,
+    "rationale": "Negative sentiment override occurs when a partner's negative emotional state is so pervasive that even neutral or positive behaviors from their partner are perceived through a negative lens."
+  },
+  {
+    "id": "mc04_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "According to Gottman, what is the antidote to Contempt?",
+    "options": ["Gentle startup", "Active listening", "Building a culture of appreciation and admiration", "Physiological self-soothing"],
+    "correct_index": 2,
+    "rationale": "The antidote to Contempt is building a culture of appreciation and admiration — the fondness and admiration system — which reinstates the fundamental belief that one's spouse is worthy of honor and respect."
+  },
+  {
+    "id": "mc04_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Gottman's concept of 'Love Maps' refers to which of the following?",
+    "options": ["A visual diagram couples create showing their relationship history", "A partner's awareness of the other's inner world — worries, friends, aspirations, and fears", "Geographic locations that hold emotional significance for the couple", "A tool for mapping communication patterns in conflict"],
+    "correct_index": 1,
+    "rationale": "Love Maps is Gottman's term for the cognitive understanding a partner has of the other's inner psychological world, including their current worries, best friends, and major aspirations — 'to know you is to love you.'"
+  },
+  {
+    "id": "mc04_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Gottman's 'Bird Theory' is used to illustrate which concept?",
+    "options": ["The 4 Horsemen escalation cycle", "Turning towards — small bids for connection and attention", "The importance of shared meaning in marriage", "Negative sentiment override in long-term couples"],
+    "correct_index": 1,
+    "rationale": "Gottman's Bird Theory (the story of watching birds together) illustrates the concept of 'turning towards' — small, everyday bids for connection and attention that build or erode the relationship over time."
+  },
+  {
+    "id": "mc04_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Research by Orbuch at the University of Michigan on happiest couples found that they tend to share which of the following?",
+    "options": ["Household responsibilities equally", "Finances transparently and without secrets", "Hopes, dreams, and fears — not just logistics", "At least one common hobby or interest"],
+    "correct_index": 2,
+    "rationale": "Orbuch's research found that the happiest couples spend time sharing their existential inner worlds — hopes, dreams, and fears — rather than limiting conversation to chores and logistics."
+  },
+  {
+    "id": "mc04_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "According to Gottman's research on bids for connection, unhappily married couples underestimate their partner's bids by approximately how much?",
+    "options": ["10%", "25%", "50%", "75%"],
+    "correct_index": 2,
+    "rationale": "Gottman found that unhappily married couples underestimate their partner's bids for connection by 50%, while happily married couples notice and respond to these bids far more frequently."
+  },
+  {
+    "id": "mc04_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "A 2017 study by Yee and Garanzini, published in the Journal of Marital and Family Therapy, demonstrated which of the following?",
+    "options": ["The 4 Horsemen are more prevalent in heterosexual couples than same-sex couples", "Gottman Method is effective with gay and lesbian couples", "Same-sex couples have higher rates of stonewalling than opposite-sex couples", "Love Maps are less applicable to same-sex relationships"],
+    "correct_index": 1,
+    "rationale": "The Yee and Garanzini study of 106 gay and lesbian couples demonstrated that the Gottman Method is effective with same-sex couples, extending its evidence base beyond heterosexual couples."
+  },
+  {
+    "id": "mc04_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "According to Gottman, approximately what percentage of couple conflicts are perpetual and cannot be resolved?",
+    "options": ["30%", "49%", "59%", "69%"],
+    "correct_index": 3,
+    "rationale": "Gottman's research indicates that approximately 69% of couple conflicts are perpetual — they cannot be resolved — which is why the quality of the friendship and how couples manage (not solve) conflict is so critical."
+  },
+  {
+    "id": "mc04_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "In the Sound Marital House metaphor, what occupies the foundation?",
+    "options": ["Shared meaning", "Conflict management", "Friendship", "Commitment and trust"],
+    "correct_index": 2,
+    "rationale": "In Gottman's Sound Marital House, friendship is the foundation. Managing conflict is a floor above the foundation, and creating shared meaning is the top floor. Without friendship, the house cannot stand."
+  },
+  {
+    "id": "mc04_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "A 2012 UC Santa Barbara study on couples found which counterintuitive finding about support?",
+    "options": ["Supporting a partner during bad times is more important than previously thought", "Supporting a spouse when times are GOOD may go further than supporting during bad times", "Emotional support matters more than instrumental support in all contexts", "Couples who support each other equally report lower satisfaction than those with one primary supporter"],
+    "correct_index": 1,
+    "rationale": "The 2012 UC Santa Barbara study found that supporting a spouse when times are good — celebrating their triumphs — may actually go further in building the relationship than support during difficult times."
+  },
+  {
+    "id": "mc04_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Gottman states, 'If the couple still has a functioning fondness and admiration system, their marriage is ________.'",
+    "options": ["resistant to the 4 Horsemen", "salvageable", "ready for deeper work", "protected from contempt"],
+    "correct_index": 1,
+    "rationale": "Gottman's direct quote is that if the fondness and admiration system is still functioning, the marriage is 'salvageable.' This underscores how central that system is to the couple's prognosis."
+  },
+  {
+    "id": "mc04_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 4: Gottman I — 4 Horsemen & Friendship",
+    "question": "Which of the following BEST describes Gottman's approach to the theoretical basis of his method?",
+    "options": ["It is rooted primarily in psychodynamic theory", "It draws equally from CBT and systems theory", "It is research-based and observational; Gottman states 'this works, I don't care why'", "It is grounded in attachment theory as developed by Bowlby"],
+    "correct_index": 2,
+    "rationale": "Gottman's method is explicitly research-based, drawing from over 3 decades of observational studies. Gottman himself has stated he doesn't focus on theory — his interest is in what empirically predicts marital outcomes."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc06_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Who is the primary developer of Emotionally Focused Therapy (EFT) for couples?",
+    "options": ["Sue Johnson", "John Gottman", "John Bowlby", "Mary Ainsworth"],
+    "correct_index": 0,
+    "rationale": "Sue Johnson developed EFT for couples. The slide explicitly contrasts 'Sue Johnson- Emotionally Focused Therapy (EFT)' with 'Gottman - Sound Marital House' as 'the great debate' in couples therapy."
+  },
+  {
+    "id": "mc06_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "According to the core message of EFT, what is the fundamental nature of adult romantic attachment?",
+    "options": ["Adults are emotionally attached to and dependent on partners similarly to how a child is on a parent", "Adults must unlearn childhood dependency to function in healthy romantic relationships", "Adult attachment is primarily sexual and physical rather than emotional", "Romantic love is a learned behavior that can be modified through cognitive restructuring"],
+    "correct_index": 0,
+    "rationale": "The EFT message states adults are 'emotionally attached to and dependent on your partner in much the same way that a child is on a parent for nurturing, soothing and protection.' This is the foundational premise of EFT."
+  },
+  {
+    "id": "mc06_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "According to the slide on modern relationships, what is the primary driver of divorce?",
+    "options": ["Decreased affection and emotional responsiveness", "Frequent unresolved conflict", "Financial disagreements", "Incompatible attachment styles"],
+    "correct_index": 0,
+    "rationale": "The slide quotes: 'Divorce comes, not from conflict, but from decreased affection and emotional responsiveness.' This is a key EFT principle distinguishing it from conflict-focused models."
+  },
+  {
+    "id": "mc06_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "The 'dependency paradox' in attachment theory refers to which of the following?",
+    "options": ["People become more independent once they know a secure figure is beside them", "Dependence on a partner creates emotional instability over time", "Independent individuals are paradoxically more anxious in relationships", "Dependency needs in adults conflict with societal expectations of self-sufficiency"],
+    "correct_index": 0,
+    "rationale": "The slides state the 'dependency paradox' means 'we become more independent once we know someone is beside us.' Secure attachment to a base actually enables autonomous functioning."
+  },
+  {
+    "id": "mc06_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Which neurotransmitter receptor gene is associated with the anxious attachment style?",
+    "options": ["Dopamine receptor DRD2", "Serotonin receptor 5-HT1A", "Oxytocin receptor OXTR", "Norepinephrine receptor ADRA2A"],
+    "correct_index": 0,
+    "rationale": "The slides specify that 'Dopamine receptor DRD2 is associated with anxious style' while 'Serotonin receptor 5-HT1A is linked to avoidant.' This highlights the biological underpinnings of attachment."
+  },
+  {
+    "id": "mc06_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Which neurotransmitter receptor gene is linked to avoidant attachment style?",
+    "options": ["Serotonin receptor 5-HT1A", "Dopamine receptor DRD2", "Oxytocin receptor OXTR", "GABA receptor GABRA2"],
+    "correct_index": 0,
+    "rationale": "The slides indicate 'Serotonin receptor 5-HT1A is linked to avoidant' attachment style, while DRD2 is associated with anxious attachment."
+  },
+  {
+    "id": "mc06_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Activating strategies in attachment theory are best defined as:",
+    "options": ["Strategies used to seek reconnection with one's partner when threatened", "Cognitive techniques to activate emotional processing in therapy", "Behavioral patterns that increase physiological arousal during conflict", "Skills used to initiate secure bonding events with a partner"],
+    "correct_index": 0,
+    "rationale": "The slides define activating strategies as 'strategies to seek reconnection with your partner,' including thoughts like only remembering a partner's good qualities and believing this is one's only chance at love. These are associated with anxious attachment."
+  },
+  {
+    "id": "mc06_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Which of the following is an example of a deactivating strategy?",
+    "options": ["Pining after a 'phantom ex' while remaining in a relationship", "Excessive texting and calling an unavailable partner", "Placing a partner on a pedestal", "Threatening to leave during arguments"],
+    "correct_index": 0,
+    "rationale": "Deactivating strategies include 'pining after a phantom ex' and other distancing behaviors. These are used by avoidantly attached individuals to suppress attachment needs and maintain emotional distance."
+  },
+  {
+    "id": "mc06_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Protest behaviors in attachment theory primarily serve what function?",
+    "options": ["Attempts to re-establish connection when attachment is threatened", "Expressions of anger meant to punish a partner for past wrongs", "Cognitive distortions that escalate conflict without purpose", "Conscious strategies to manipulate a partner's behavior"],
+    "correct_index": 0,
+    "rationale": "Protest behaviors — such as excessive contact attempts, threatening to leave, and acting hostile — are attachment-driven attempts to re-establish connection when the bond feels threatened. They are not calculated manipulation but attachment distress in action."
+  },
+  {
+    "id": "mc06_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "According to a 2018 study by Dewitte and Mayer referenced in the slides, which attachment style is associated with relying on oneself (e.g., pornography) rather than a partner for sexual gratification?",
+    "options": ["Avoidant attachment", "Anxious attachment", "Secure attachment", "Disorganized attachment"],
+    "correct_index": 0,
+    "rationale": "The 2018 Dewitte & Mayer study found 'those with avoidant attachment may depend on themselves for sexual pleasure... as opposed to seeking their partner for sexual gratification,' consistent with their broader pattern of emotional and physical distancing."
+  },
+  {
+    "id": "mc06_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "The two 'A's of EFT refer to which core concepts?",
+    "options": ["Attunement and Attachment", "Affect and Authenticity", "Awareness and Acceptance", "Alliance and Attunement"],
+    "correct_index": 0,
+    "rationale": "The slides explicitly identify the two A's of EFT as 'Attunement' and 'Attachment,' reflecting EFT's roots in both emotional responsiveness and Bowlby's attachment theory."
+  },
+  {
+    "id": "mc06_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Which core belief is most characteristic of the dismissive (avoidant) attachment style?",
+    "options": ["'I'm only as good as my last achievement' and 'needs are weakness'", "'I need to rescue everyone' and 'I am not as worthy as others'", "'I deserve to suffer' and 'my life is in constant chaos'", "'I believe in and like myself' and 'I can be independent AND rely on others'"],
+    "correct_index": 0,
+    "rationale": "The slides list dismissive core beliefs including 'I'm only as good as my last achievement,' 'I keep others at arm's length,' and the clinical feature that 'needs are weakness.' This contrasts with the anxious style's fear of abandonment."
+  },
+  {
+    "id": "mc06_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Which attachment style is clinically characterized by a self-concept tied to how others perceive them and a goal of reassurance in the absence of chronic validation?",
+    "options": ["Anxious attachment", "Avoidant/dismissive attachment", "Disorganized attachment", "Secure attachment"],
+    "correct_index": 0,
+    "rationale": "The slides note that the anxious style has a 'self concept based on how others perceive them' with a clinical goal of 'reassurance and confidence in the absence of chronic validation,' reflecting hyperactivation of attachment needs."
+  },
+  {
+    "id": "mc06_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "The disorganized attachment style is clinically described as struggling with which key challenge?",
+    "options": ["Consistent coping strategies", "Emotional expressiveness", "Over-reliance on romantic partners", "Achievement-based self-worth"],
+    "correct_index": 0,
+    "rationale": "The slides note that the disorganized style 'struggles with consistent coping strategies' and that therapy involves 'addressing the facets of the self image they resonate with the most.'"
+  },
+  {
+    "id": "mc06_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "According to EFT, insecurely attached individuals respond to perceived abandonment in one of two ways. Which answer correctly identifies both?",
+    "options": ["Become demanding and clingy, OR detach to self-soothe", "Pursue aggressively, OR attack the partner's character", "Withdraw emotionally, OR become physically aggressive", "Express vulnerability, OR intellectualize the experience"],
+    "correct_index": 0,
+    "rationale": "The slides state: 'Insecure attachment does 2 things: 1. Become demanding and clingy or 2. Detach in an attempt to soothe themselves.' These map onto the pursuer and withdrawer roles in the pursue-withdraw cycle."
+  },
+  {
+    "id": "mc06_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "In EFT, which interaction pattern is considered a 'demon dialogue' where one partner chases connection while the other pulls away?",
+    "options": ["Pursue-withdraw cycle", "Find the bad guy", "Freeze and flee", "Protest-collapse sequence"],
+    "correct_index": 0,
+    "rationale": "The pursue-withdraw cycle is the most common demon dialogue in EFT. One partner pursues connection (often the anxiously attached) while the other withdraws (often avoidantly attached), creating a negative cycle that escalates attachment distress."
+  },
+  {
+    "id": "mc06_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Sue Johnson's book and clinical program designed to help couples create secure bonding is titled:",
+    "options": ["Hold Me Tight", "Attached", "The Seven Principles", "Love Sense"],
+    "correct_index": 0,
+    "rationale": "Sue Johnson's 'Hold Me Tight' presents seven 'Hold Me Tight conversations' designed to help couples break negative cycles, deepen emotional engagement, and create secure bonding events. It is EFT's primary psychoeducational resource."
+  },
+  {
+    "id": "mc06_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "Which biological substrate is highlighted in the slides as central to the bonding aspects of EFT?",
+    "options": ["Oxytocin", "Cortisol", "Dopamine", "Serotonin"],
+    "correct_index": 0,
+    "rationale": "The slides have a dedicated section titled 'Biological: The role of Oxytocin,' identifying oxytocin as the key neurobiological mechanism underlying the bonding and attunement processes that EFT targets."
+  },
+  {
+    "id": "mc06_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "According to the slides, which statement about attachment styles is accurate?",
+    "options": ["Attachment styles are stable but plastic", "Attachment styles are fixed after age 5 and cannot change", "Attachment styles are entirely determined by genetics", "Attachment styles change completely with every new relationship"],
+    "correct_index": 0,
+    "rationale": "The slides explicitly state 'Attachment styles are stable but plastic!' meaning they have continuity across time but can be modified — especially through therapeutic work and new secure relationship experiences, a core premise of EFT."
+  },
+  {
+    "id": "mc06_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 6: EFT & Attachment Theory",
+    "question": "The EFT model is described in the slides as which type of intervention, making it preferred in evidence-based practice settings?",
+    "options": ["Empirically supported", "Theoretically grounded but not yet validated", "Promising but experimental", "Primarily humanistic and non-manualized"],
+    "correct_index": 0,
+    "rationale": "The slides have a dedicated slide simply stating 'Empirically Supported!' EFT is one of the most researched couples therapy models with RCT evidence, making it a top choice in evidence-based practice contexts."
+  }
+]

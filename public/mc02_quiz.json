@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc02_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "According to the Oklahoma Department of Human Services study (N=3023), by what percentage does the risk of divorce decrease when couples do NOT cohabitate before marriage?",
+    "options": ["48%", "26%", "75%", "33%"],
+    "correct_index": 0,
+    "rationale": "The Oklahoma DHS study of 3,023 participants showed a 48% decrease in divorce risk when no premarital cohabitation occurred, making this a key statistic supporting caution around the cohabitation effect."
+  },
+  {
+    "id": "mc02_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "The 'cohabitation effect' is defined as a phenomenon in which cohabitating couples report which of the following?",
+    "options": ["Lower satisfaction, poorer communication, greater instability, and higher divorce rates", "Higher commitment but lower communication quality", "Greater stability but lower long-term satisfaction", "Similar outcomes to married couples when controlling for income"],
+    "correct_index": 0,
+    "rationale": "The cohabitation effect specifically describes lower satisfaction, poorer communication quality, greater instability, and an increased rate of divorce among couples who cohabitate prior to marriage."
+  },
+  {
+    "id": "mc02_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "In a longitudinal 5-year follow-up study of cohabitating couples, what percentage had separated by the end of the study period?",
+    "options": ["48%", "26%", "50%", "38%"],
+    "correct_index": 0,
+    "rationale": "The longitudinal study showed that after 5 years, 26% were still cohabitating, 26% had married, and 48% had separated — meaning nearly half of cohabitating couples did not remain together."
+  },
+  {
+    "id": "mc02_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Since the 1960s, cohabitation in the United States has increased by approximately what percentage?",
+    "options": ["1000%", "500%", "200%", "750%"],
+    "correct_index": 0,
+    "rationale": "Cohabitation has increased by roughly 1000%, rising from approximately 440,000 couples in the 1960s to 17 million, illustrating its dramatic normalization as a social practice."
+  },
+  {
+    "id": "mc02_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "According to the slides, what percentage of births in the United States currently occur outside of marriage?",
+    "options": ["40%", "25%", "55%", "30%"],
+    "correct_index": 0,
+    "rationale": "The slide on Social Norms states that 40% of births are outside of marriage, reflecting the significant shift in family formation patterns in the U.S."
+  },
+  {
+    "id": "mc02_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "According to the Institute for Divorce Financial Analysts, what is the top cited reason for divorce in the United States?",
+    "options": ["Basic incompatibility", "Infidelity", "Lack of commitment", "Financial conflict"],
+    "correct_index": 0,
+    "rationale": "43% of research participants cited 'basic incompatibility' as the primary reason for divorce, making it the top reason per the Institute for Divorce Financial Analysts."
+  },
+  {
+    "id": "mc02_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "In research on divorced people's self-reported reasons, what percentage cited lack of commitment as the main reason their marriage ended?",
+    "options": ["75%", "59.6%", "57.7%", "43%"],
+    "correct_index": 0,
+    "rationale": "75% of divorced individuals cited lack of commitment as the main reason their marriage ended. Infidelity (59.6%) and constant arguing (57.7%) were secondary factors."
+  },
+  {
+    "id": "mc02_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Which of the following is a demographic risk factor for divorce identified in the slides?",
+    "options": ["Marrying before age 25", "Living in a rural area", "Having a college education", "Being religious"],
+    "correct_index": 0,
+    "rationale": "Marrying young (before age 25) is listed as a risk factor for divorce. The other options are reversed — living in rural areas, having a college education, and being religious are associated with lower divorce risk."
+  },
+  {
+    "id": "mc02_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "According to a Brown University study on 'divorce clustering,' how much more likely are you to divorce if you have a close friend who has divorced?",
+    "options": ["75% more likely", "33% more likely", "50% more likely", "25% more likely"],
+    "correct_index": 0,
+    "rationale": "The Brown University divorce clustering research found you are 75% more likely to divorce if a direct friend has divorced, and 33% more likely if a friend of a friend has divorced."
+  },
+  {
+    "id": "mc02_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Regarding the effects of divorce on children, which of the following statements is accurate according to the slides?",
+    "options": ["Preschoolers exhibit more initial symptoms, but long-term consequences are worse for older children", "Boys show a 'sleeper effect' while girls are more adversely affected initially", "Older children show more initial symptoms than preschoolers", "Academic achievement is unaffected by parental divorce"],
+    "correct_index": 0,
+    "rationale": "The slides state that preschoolers initially exhibit more symptoms, but long-term consequences are actually worse for older children. Girls (not boys) show the 'sleeper effect.'"
+  },
+  {
+    "id": "mc02_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "The concept of 'diminished capacity to parent' following divorce is associated with which licensing exam body of knowledge?",
+    "options": ["EPPP", "NCE", "ASWB", "MFT Exam"],
+    "correct_index": 0,
+    "rationale": "The slides specifically flag 'diminished capacity to parent' as an EPPP (Examination for Professional Practice in Psychology) term, indicating its relevance to licensure exam content."
+  },
+  {
+    "id": "mc02_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Which gender group tends to show better long-term adjustment outcomes when living with the same-sex parent following divorce, according to the slides?",
+    "options": ["Children generally; and teens do better with mothers due to increased monitoring", "Boys exclusively; girls always do better with mothers", "Girls only; boys show no preference effect", "There is no significant same-sex parent effect for adjustment"],
+    "correct_index": 0,
+    "rationale": "The slides note children do better when living with the same-sex parent, and that teens generally do better with mothers specifically because of increased monitoring — this applies broadly, not just to girls."
+  },
+  {
+    "id": "mc02_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Research on parental conflict and divorce outcomes indicates which of the following?",
+    "options": ["Children with divorced or unhappily married parents do not differ significantly in behavior problems", "Children always fare worse after divorce regardless of pre-divorce conflict level", "High parental conflict before divorce predicts worse post-divorce adjustment", "Children with unhappily married parents show fewer problems than children of divorce"],
+    "correct_index": 0,
+    "rationale": "A key finding is that children with divorced parents and children with unhappily married parents do not differ significantly in behavior problems, suggesting it is parental conflict, not divorce itself, that drives adverse outcomes."
+  },
+  {
+    "id": "mc02_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "According to general divorce trend data presented in the slides, what has been the trajectory of the U.S. divorce rate since the 1980s?",
+    "options": ["Steady decline", "Steady increase", "Remained flat", "Sharp drop followed by a rise"],
+    "correct_index": 0,
+    "rationale": "The slides state clearly: 'Less! We've been on a steady decline since the 1980s,' countering the common misconception that divorce rates are still rising or at historic highs."
+  },
+  {
+    "id": "mc02_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Kearns and Lenard (2004) found that which factor strongly predicts marital quality in the first year of marriage?",
+    "options": ["Highly interdependent social relationships with friends and family", "Financial compatibility and income level", "Similarity in religious background", "Premarital counseling participation"],
+    "correct_index": 0,
+    "rationale": "Kearns and Lenard (2004) found that couples with highly interdependent friend and family networks had better adjustment to marriage, particularly for the wife's sense of marital quality."
+  },
+  {
+    "id": "mc02_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Huntington et al. (2021) found that following marriage, life satisfaction outcomes differed by gender in which way?",
+    "options": ["Life satisfaction decreased for women and increased for men", "Life satisfaction increased for women and decreased for men", "Both genders showed equal increases in life satisfaction", "Neither gender showed significant changes in life satisfaction"],
+    "correct_index": 0,
+    "rationale": "Huntington et al. (2021) found life satisfaction following marriage decreased for women and increased for men, attributed to differing behavioral expectations after the wedding day."
+  },
+  {
+    "id": "mc02_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Approximately what percentage of marriages worldwide are arranged marriages?",
+    "options": ["60%", "40%", "80%", "25%"],
+    "correct_index": 0,
+    "rationale": "The slides indicate that approximately 60% of marriages worldwide are arranged, with India having up to 90%, illustrating how Western love-based marriage is actually a global minority model."
+  },
+  {
+    "id": "mc02_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "In a 20-year longitudinal study on love marriages cited in the slides, what happened to passion in the majority of couples?",
+    "options": ["Passion decreased in 90% of love marriages, with neurological scans confirming only 5% maintained it", "Passion increased over time in 70% of couples", "Passion remained stable in most couples after the first two years", "Passion declined equally in arranged and love marriages"],
+    "correct_index": 0,
+    "rationale": "The slides cite a 20-year longitudinal study showing passion dies down in 90% of love marriages, with neurological scans supporting that only 5% of couples continue to experience it long-term."
+  },
+  {
+    "id": "mc02_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "Francis-Tan & Mialon (2015) found in their study of 3,151 participants that high spending on an engagement ring was associated with which outcome?",
+    "options": ["Inversely related to marriage duration for males", "Positively related to marriage duration for both genders", "No significant relationship with marriage duration", "Positively related to marital satisfaction but not duration"],
+    "correct_index": 0,
+    "rationale": "Controlling for income, Francis-Tan & Mialon found that high spending on engagement rings was inversely (negatively) related to marriage duration for males — the opposite of what many assume."
+  },
+  {
+    "id": "mc02_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 2: Cohabitation, Divorce & Compatibility",
+    "question": "According to the slides on arranged marriages, which of the following most accurately describes the modern arranged marriage?",
+    "options": ["It often involves some choice and consent, family involvement, and love developing after marriage", "It is equivalent to a forced marriage with no input from the partners", "It consistently produces lower satisfaction than love marriages", "Partners are expected to be in love before the wedding"],
+    "correct_index": 0,
+    "rationale": "Modern arranged marriages are NOT forced marriages. They typically involve some consent and choice, chaperoned family-guided dating, and the expectation that love will develop after marriage rather than before."
+  }
+]

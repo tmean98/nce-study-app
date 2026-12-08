@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc07_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "What does the acronym DARVO stand for?",
+    "options": ["Deny, Attack, Reverse Victim and Offender", "Deflect, Avoid, Redirect, Validate, Overlook", "Dismiss, Accuse, Reframe, Vilify, Override", "Deny, Argue, Rationalize, Victimize, Offend"],
+    "correct_index": 0,
+    "rationale": "DARVO is a specific manipulation tactic used by abusers: Deny the behavior, Attack the person doing the confronting, and Reverse Victim and Offender so the abuser claims to be the real victim."
+  },
+  {
+    "id": "mc07_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to the slides, when domestic violence or abuse is present in a relationship, couples therapy is:",
+    "options": ["Contraindicated", "Recommended with modifications", "Only contraindicated if physical violence is involved", "Appropriate if both partners consent"],
+    "correct_index": 0,
+    "rationale": "The slides state clearly: 'If abuse is present, couples therapy is contraindicated!' This is because many couples therapy interventions assume a foundation of fairness and safety that does not exist in abusive relationships."
+  },
+  {
+    "id": "mc07_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "Which of the following is NOT identified on the slides as one of the three types of intimate partner violence?",
+    "options": ["Mutual combat violence", "Situational couple violence", "Coercive control / intimate partner terrorism", "Violent resistance"],
+    "correct_index": 0,
+    "rationale": "The three types of abuse listed are Situational Couple Violence, Coercive Control (aka intimate partner terrorism), and Violent Resistance. 'Mutual combat violence' is not a category used in this framework."
+  },
+  {
+    "id": "mc07_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "Coercive control in an intimate partner relationship is also referred to as:",
+    "options": ["Intimate partner terrorism", "Situational couple violence", "Violent resistance", "Reactive abuse"],
+    "correct_index": 0,
+    "rationale": "The slides explicitly label coercive control as 'aka: intimate partner terrorism,' distinguishing it from situational couple violence, which is more bidirectional, and violent resistance, which is a response to coercive control."
+  },
+  {
+    "id": "mc07_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to Adams (2011), in a study of 103 domestic violence survivors, what percentage reported experiencing financial abuse?",
+    "options": ["Approximately 99% (all but one)", "About 75%", "About 50%", "About 25%"],
+    "correct_index": 0,
+    "rationale": "The slides cite Adams (2011): 'In one study of 103 DV survivors, all but one reported financial abuse,' making it nearly universal (over 99%) among the sample, underscoring how commonly financial abuse co-occurs with other forms of domestic violence."
+  },
+  {
+    "id": "mc07_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "Judith Herman's model, applied to infidelity recovery, outlines three stages. Which of the following correctly lists those stages in order?",
+    "options": ["Manage symptoms, grieve loss, create meaning & rebuilding", "Grieve loss, manage symptoms, create meaning & rebuilding", "Disclosure, confrontation, forgiveness", "Safety, reconnection, integration"],
+    "correct_index": 0,
+    "rationale": "The slides reference Judith Herman's Trauma and Recovery model applied to infidelity: (1) Manage symptoms, (2) Grieve loss, (3) Create meaning and rebuilding. This framework treats infidelity as a trauma requiring structured recovery."
+  },
+  {
+    "id": "mc07_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to Hawkins, Willoughby, and Doherty (2012), within the first year after divorce, what percentage of divorced individuals will regret their decision at some point?",
+    "options": ["75%", "30%", "50%", "90%"],
+    "correct_index": 0,
+    "rationale": "The slides cite this statistic directly: 'within the first year, there is a 75% chance that either one or both of the divorced individuals will regret their decision to separate at some point.' This is used to support 'holding the hope' in couples work."
+  },
+  {
+    "id": "mc07_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "In the 'Windows and Walls' metaphor used in infidelity recovery, what does 'creating a wall' represent?",
+    "options": ["Withholding information, reducing emotional intimacy", "Opening up and being vulnerable", "Building a protective boundary around the couple", "Ending contact with the affair partner"],
+    "correct_index": 0,
+    "rationale": "The slides explain that windows and walls symbolize levels of emotional intimacy. 'When you withhold information, you create a wall.' The goal is for the marriage partner to have the most windows (openness), with walls protecting the couple as a unit."
+  },
+  {
+    "id": "mc07_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to the slide on restoring trust after infidelity, what is a recommended approach for the unfaithful partner?",
+    "options": ["Demonstrate commitment through bold, concrete actions", "Wait for the hurt partner to initiate trust-building steps", "Avoid discussing the affair to prevent re-traumatization", "Let trust rebuild naturally over time without structured effort"],
+    "correct_index": 0,
+    "rationale": "The slides state the unfaithful partner needs to demonstrate through 'bold, concrete actions' the message 'I am committed to you. You are safe with me.' This includes both low-cost and high-cost behaviors, and both partners have active roles."
+  },
+  {
+    "id": "mc07_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to the slides, what is the general rule of thumb regarding timing when couples are deciding whether to stay together or divorce after infidelity?",
+    "options": ["Wait at least 3 months before deciding", "Decide within the first 30 days while emotions are raw", "File for a legal separation immediately to create space", "Let the therapist recommend a timeline"],
+    "correct_index": 0,
+    "rationale": "The slides state: 'Good rule of thumb: Wait at least 3 months to decide.' The slides also note that 'the worst option is a stable triangle,' meaning indefinite ambivalence while the unfaithful partner keeps the affair partner 'on hold.'"
+  },
+  {
+    "id": "mc07_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "Janis Abrahms Spring's research suggests it takes at least how long to restore trust after infidelity?",
+    "options": ["18 months", "6 months", "5 years", "3 months"],
+    "correct_index": 0,
+    "rationale": "The slides cite Spring directly: 'Spring says it takes at least 18 months to restore trust,' with broader research suggesting 2-5 years for a couple to solidly rebuild. This is important for setting realistic expectations with clients."
+  },
+  {
+    "id": "mc07_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to the slide on affair statistics, what percentage of unfaithful partners who marry their affair partner eventually divorce?",
+    "options": ["75%", "50%", "3%", "25%"],
+    "correct_index": 0,
+    "rationale": "The slides state '75% of unfaithful partners who marry the affair partner eventually divorce,' countering the fantasy that the affair partner is a soulmate. Additionally, only 3% of men who divorced during an affair actually married their affair partner."
+  },
+  {
+    "id": "mc07_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "In the EFT framework, the 'Protest Polka' pattern involves:",
+    "options": ["One partner pursuing/aggressing while the other retreats/defends", "Both partners withdrawing and denying their need for connection", "Both partners blaming each other equally for relationship problems", "One partner apologizing while the other escalates criticism"],
+    "correct_index": 0,
+    "rationale": "The slides describe the Protest Polka as one aggressor and one retreater/defender. The aggressor is trying to get reassurance and a response; the retreater shuts down even more. This is distinct from 'Freeze and Flee,' where both withdraw."
+  },
+  {
+    "id": "mc07_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "In EFT, the ARE model of attachment assesses three dimensions. What does ARE stand for?",
+    "options": ["Accessibility, Responsiveness, Engagement", "Authenticity, Reliability, Empathy", "Attachment, Repair, Emotion", "Attunement, Reflection, Esteem"],
+    "correct_index": 0,
+    "rationale": "The slides present ARE as the attachment check: Accessibility (Can I reach you?), Responsiveness (Can you connect?), and Engagement (shows that the partner comes first). This framework assesses the security of the attachment bond between partners."
+  },
+  {
+    "id": "mc07_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "The slide on 'The Reveal' lists common reactions of the hurt partner after discovering infidelity. Which of the following is listed as a typical reaction for the HURT partner specifically?",
+    "options": ["Obsessive and ruminating thoughts", "Relief", "Impatience", "Paralysis between choices"],
+    "correct_index": 0,
+    "rationale": "The slides list 'obsessive and ruminating thoughts' as a hurt partner reaction, along with PTSD symptoms, numbness, anxiety, grief, anger, loss of sense of justice, and embarrassment. Relief, impatience, and paralysis between choices are listed as reactions of the unfaithful partner."
+  },
+  {
+    "id": "mc07_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to the slides, who should determine what details are revealed to the hurt partner about the infidelity?",
+    "options": ["The hurt partner — it is not up to the unfaithful partner to decide what to reveal", "The therapist, who assesses what information promotes healing", "The unfaithful partner, who knows what details would cause unnecessary harm", "Both partners should collaboratively decide together"],
+    "correct_index": 0,
+    "rationale": "The slides state directly: 'It is not up to the unfaithful partner to decide what to reveal. The hurt partner must be able to account for the missing pieces.' This respects the hurt partner's autonomy and need to reconstruct a coherent narrative."
+  },
+  {
+    "id": "mc07_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "Esther Perel's perspective on affairs, as cited in the slides, suggests that affairs are sustained in part because of:",
+    "options": ["The secrecy and danger that fuel excitement, which dissolves if the marriage ends", "Genuine incompatibility between the married partners", "Deep soulmate connections that transcend the original relationship", "The unfaithful partner's pathological avoidant attachment style"],
+    "correct_index": 0,
+    "rationale": "The Perel quote on the slides describes affairs as 'risky, dangerous and labile,' with the lover's jealousy depending on the presence of the spouse. She argues that the obstacle (the marriage) actually sustains the passion, explaining why few affairs survive after the marriage dissolves."
+  },
+  {
+    "id": "mc07_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "The EFT concept of 'Find the Bad Guy' is best described as:",
+    "options": ["A demon dialogue that numbs emotions, casts blame, and focuses on content rather than underlying attachment needs", "A technique therapists use to identify the partner contributing most to conflict", "An assessment tool for locating the primary aggressor in coercive control relationships", "A stage in infidelity recovery where partners assign moral responsibility"],
+    "correct_index": 0,
+    "rationale": "'Find the Bad Guy' is the first demon dialogue listed in the slides: it numbs emotions, casts blame, and focuses on content. The couple gets stuck arguing about who is the villain rather than addressing the underlying attachment fears and needs."
+  },
+  {
+    "id": "mc07_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "When helping a couple rebuild after infidelity, the slides describe a sign of resistance as:",
+    "options": ["Following positive statements with a 'but' and discounting the partner's positive traits", "Refusing to discuss the affair in session", "Insisting on individual therapy before couples therapy", "Contacting the affair partner to achieve closure"],
+    "correct_index": 0,
+    "rationale": "The slides list these specific resistance signs: 'Following positive statements with a but' and 'Discounting partners positive traits.' The recommended antidotes are practicing positive communication, walking the walk before feeling the feels, and noticing and acknowledging partner's efforts."
+  },
+  {
+    "id": "mc07_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 7: Abuse, DARVO, Infidelity & Sexual Disorders",
+    "question": "According to the slides, the 'Creating Meaning' stage of infidelity recovery involves exploring which of the following?",
+    "options": ["Family history, attachment patterns, relationship dynamics, preceding events, and personal vulnerabilities", "Only the specific behaviors of the unfaithful partner that led to the affair", "Legal and financial implications of staying in the marriage", "The hurt partner's childhood trauma exclusively"],
+    "correct_index": 0,
+    "rationale": "The 'Creating Meaning' slide instructs therapists to explore: when in the family life cycle it occurred, family history and attachment patterns, patterns in relationship dynamics, major preceding events (job loss, death), and personal and social vulnerabilities — a comprehensive contextual inquiry."
+  }
+]
