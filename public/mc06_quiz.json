@@ -138,19 +138,19 @@
     "id": "mc06_q16",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 6: EFT & Attachment Theory",
-    "question": "In EFT, which interaction pattern is considered a 'demon dialogue' where one partner chases connection while the other pulls away?",
-    "options": ["Pursue-withdraw cycle", "Find the bad guy", "Freeze and flee", "Protest-collapse sequence"],
+    "question": "According to EFT, insecurely attached individuals respond to perceived threats to the attachment bond in which two ways?",
+    "options": ["Become demanding/clingy OR detach to self-soothe", "Attack their partner's character OR shut down completely", "Express vulnerability openly OR seek outside support", "Engage in protest behaviors OR develop secure coping"],
     "correct_index": 0,
-    "rationale": "The pursue-withdraw cycle is the most common demon dialogue in EFT. One partner pursues connection (often the anxiously attached) while the other withdraws (often avoidantly attached), creating a negative cycle that escalates attachment distress."
+    "rationale": "The slides state: 'Insecure attachment does 2 things: 1. Become demanding and clingy or 2. Detach in an attempt to soothe themselves.' These two responses map onto the hyperactivating (anxious) and deactivating (avoidant) strategies in attachment theory."
   },
   {
     "id": "mc06_q17",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 6: EFT & Attachment Theory",
-    "question": "Sue Johnson's book and clinical program designed to help couples create secure bonding is titled:",
-    "options": ["Hold Me Tight", "Attached", "The Seven Principles", "Love Sense"],
+    "question": "According to Slide 17 of the EFT lecture, Dr. James Hawkins describes what happens when attachment bids are rejected with the quote: 'If I reach for you, and the answer is \"no\"...'",
+    "options": ["...the bond can't be trusted", "...I will shut down and withdraw", "...the relationship is likely to end", "...I must learn to self-soothe"],
     "correct_index": 0,
-    "rationale": "Sue Johnson's 'Hold Me Tight' presents seven 'Hold Me Tight conversations' designed to help couples break negative cycles, deepen emotional engagement, and create secure bonding events. It is EFT's primary psychoeducational resource."
+    "rationale": "Dr. James Hawkins is quoted on Slide 17: 'If I reach for you, and the answer is \"no\", the bond can't be trusted.' This captures the core EFT principle that reliable responsiveness to bids for connection is what makes an attachment bond feel safe and secure."
   },
   {
     "id": "mc06_q18",

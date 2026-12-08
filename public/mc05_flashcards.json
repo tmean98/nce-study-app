@@ -40,7 +40,7 @@
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 5: Gottman II — Communication & Conflict",
     "front": "What does Gottman's research say about solvable versus perpetual problems?",
-    "back": "31% of couple conflicts are solvable; 69% are perpetual and will never be fully resolved. The therapeutic goal for perpetual problems is to manage them effectively, not eliminate them.",
+    "back": "Gottman distinguishes two types of couple conflict: solvable problems, which have workable solutions, and perpetual problems, which are rooted in fundamental personality differences and will never be fully resolved. When perpetual problems become entrenched and partners lose empathy and humor around them, the couple reaches gridlock. The therapeutic goal for perpetual problems is effective management, not elimination.",
     "difficulty": "easy",
     "confusable_with": "Gridlock — perpetual problems are ongoing unresolvable differences; gridlock is the dysfunctional, entrenched state that some perpetual problems reach."
   },
@@ -76,7 +76,7 @@
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 5: Gottman II — Communication & Conflict",
     "front": "How does aggressive communication differ from assertive communication?",
-    "back": "Aggressive communication aims to manipulate, control, and intimidate; it is not focused on understanding but on winning. Assertive communication is focused on mutual understanding and acknowledges the value of both people.",
+    "back": "Aggressive communication aims to manipulate, control, and demand; it prioritizes the self and is not focused on understanding but on winning. Assertive communication is focused on mutual understanding and acknowledges the value of both people.",
     "difficulty": "easy",
     "confusable_with": "Passive communication — both passive and aggressive styles avoid genuine connection; aggressive uses force, passive uses withdrawal."
   },
@@ -137,11 +137,11 @@
   {
     "id": "mc05_f16",
     "domain": "Marriage & Couples Therapy",
-    "chapter": "Class 5: Gottman II — Communication & Conflict",
-    "front": "Name three unhealthy communication patterns that damage relational dialogue.",
-    "back": "(1) Deflecting blame ('that's not as bad as what YOU did when...'), (2) following positive statements with 'but' — which negates the affirmation, (3) discounting a partner's positive traits.",
+    "chapter": "Class 5: Communication & Conflict Resolution",
+    "front": "What is passive-aggressive communication, and what are its defining features?",
+    "back": "Passive-aggressive communication is an unhealthy style that avoids direct honesty through indirect means. Its defining features are: deceit, sarcasm, veiled threats, innuendos, and manipulation of Scripture. Its underlying message is 'you matter… but not really.' Unlike passive communication (which suppresses needs entirely) and assertive communication (which expresses needs openly), passive-aggressive communication expresses hostility or resentment through disguised channels. The antidote is displaying trust by telling the truth.",
     "difficulty": "medium",
-    "confusable_with": "The Four Horsemen — the Four Horsemen are Gottman's major predictors of divorce; these unhealthy patterns are subtler, day-to-day communication habits."
+    "confusable_with": "Passive communication — passive communication suppresses needs entirely out of fear; passive-aggressive communication expresses them covertly through sarcasm, manipulation, and veiled threats."
   },
   {
     "id": "mc05_f17",
@@ -173,10 +173,10 @@
   {
     "id": "mc05_f20",
     "domain": "Marriage & Couples Therapy",
-    "chapter": "Class 5: Gottman II — Communication & Conflict",
-    "front": "What did the 2012 UCLA longitudinal study find about conflict and divorce?",
-    "back": "In a study of 136 couples followed over 10 years, the most striking difference between couples who divorced and those who stayed together was how they handled conflict during the first year of marriage. Newlyweds who handled conflict poorly were most likely to divorce.",
-    "difficulty": "easy",
-    "confusable_with": "Gottman's repair attempt research — both predict divorce, but Gottman's repair research focuses on a specific in-the-moment dynamic; the UCLA study is a longitudinal finding about first-year conflict patterns broadly."
+    "chapter": "Class 5: Communication & Conflict Resolution",
+    "front": "What are the four timing steps for initiating a difficult conversation, and whose work are they drawn from?",
+    "back": "From Anastasia Kim and Alicia Del Prado's It's Time to Talk (and Listen), the four timing steps are: (1) Carve out the time — intentionally set aside space for the conversation; (2) Ground self before the conversation — regulate emotionally before beginning; (3) Observe the person you are about to speak to — read their state and readiness; (4) Positive self-talk — e.g., 'It's okay to be nervous. Talking about this is hard, but I can trust our relationship.' Good timing is compared to setting the table before serving a meal — the conditions matter as much as the content.",
+    "difficulty": "medium",
+    "confusable_with": "Soft startup — soft startup addresses how to open the conversation once it has begun; these timing steps address the preparation before the conversation starts."
   }
 ]

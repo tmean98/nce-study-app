@@ -60,7 +60,7 @@
     "question": "Which of the Four Horsemen does Gottman consider most corrosive because it communicates global contempt for the partner as a person?",
     "options": ["Criticism", "Defensiveness", "Contempt", "Stonewalling"],
     "correct_index": 2,
-    "rationale": "Contempt is considered the most destructive of the Four Horsemen because it conveys a sense of superiority and global disgust toward the partner as a person — not just their behavior. It is the single strongest predictor of divorce in Gottman's research."
+    "rationale": "Contempt is considered the most destructive of the Four Horsemen because it treats a partner with disrespect and mockery — conveying superiority and global disgust toward the partner as a person rather than their behavior. It can include eye-rolling, name-calling, sarcasm, and sneering."
   },
   {
     "id": "mc03_q08",
@@ -138,19 +138,19 @@
     "id": "mc03_q16",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 3: Assessment Tools & Therapy Modalities",
-    "question": "Which of the following best describes the 'early therapist trap' in couples therapy?",
-    "options": ["Forming a stronger alliance with one partner", "Getting caught in content and trying to find solutions rather than focusing on process and patterns", "Using too many assessment tools before beginning treatment", "Introducing individual sessions too early in couples work"],
-    "correct_index": 1,
-    "rationale": "The early therapist trap is getting caught up in the content of couples' arguments and trying to find solutions, rather than stepping back to focus on the process and patterns of interaction. Effective couples therapists attend to how couples communicate, not just what they argue about."
+    "question": "What did a 2007 study find about the Prevention and Relationship Enhancement Program (PREP)?",
+    "options": ["PREP was linked to lower rates of divorce and spousal abuse", "PREP showed no significant difference compared to no treatment", "PREP improved communication but had no effect on divorce rates", "PREP was effective only when combined with individual therapy"],
+    "correct_index": 0,
+    "rationale": "PREP (Prevention and Relationship Enhancement Program) is a 120-hour program for self-discovery structured in 5 parts. A 2007 study found it was linked with lower rates of divorce and spousal abuse. Earlier research also showed improved communication at 1.5 years and fewer negative-behavior communications at 3 years."
   },
   {
     "id": "mc03_q17",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 3: Assessment Tools & Therapy Modalities",
-    "question": "According to the 'question behind the complaint' framework, what are the three categories that most couples fights are really about?",
-    "options": ["Money, sex, and parenting", "Trust, intimacy, and independence", "Power/control, care/closeness, or respect/recognition", "Communication, commitment, and compatibility"],
-    "correct_index": 2,
-    "rationale": "The framework holds that behind every complaint is a request, and behind every request is a need. Most fights ultimately trace back to one of three themes: power and control, care and closeness, or respect and recognition. Identifying this underlying need shifts the therapeutic work."
+    "question": "According to the Complaint → Request → Need framework, what is the therapeutic significance of moving through these three levels?",
+    "options": ["Every complaint can be reframed as a request, and every request reveals an underlying need — shifting focus from blame to what a partner actually wants", "Complaints should be validated first before any requests are made", "Needs should be identified before complaints are allowed to be expressed", "Requests and complaints are functionally the same and can be used interchangeably"],
+    "correct_index": 0,
+    "rationale": "The Complaint → Request → Need sequence holds that every complaint can be reframed as a request, and every request reveals an underlying need. This framework shifts the therapeutic work from engaging with surface-level blame to uncovering what each partner actually wants and needs, enabling more productive dialogue."
   },
   {
     "id": "mc03_q18",
@@ -165,10 +165,10 @@
     "id": "mc03_q19",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 3: Assessment Tools & Therapy Modalities",
-    "question": "Which statement best reflects the research evidence regarding couples therapy for same-sex couples?",
-    "options": ["Same-sex couples respond better to EFT than to CBT specifically", "Same-sex couples require specialized modalities not used with heterosexual couples", "Couples therapy is effective for same-sex couples regardless of modality", "Research is too limited to draw conclusions about same-sex couples therapy outcomes"],
-    "correct_index": 2,
-    "rationale": "Research indicates that couples therapy is effective for same-sex couples regardless of therapeutic modality, mirroring findings for heterosexual couples. No single modality has been found superior, and the same general efficacy benchmarks apply."
+    "question": "In CBT for couples, what does the therapist generally do first at the start of treatment?",
+    "options": ["Identify automatic negative thoughts driving the conflict", "Begin with appreciation — focusing on what the couple does well", "Address core beliefs each partner holds about themselves and others", "Map avoidance and escape patterns in the relationship"],
+    "correct_index": 1,
+    "rationale": "CBT for couples generally starts with appreciation — identifying what the couple does well and what they value in each other. This positive foundation builds alliance and motivation before the therapist moves on to identifying avoidance patterns, automatic thoughts, and core beliefs about self and others."
   },
   {
     "id": "mc03_q20",

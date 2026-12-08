@@ -138,28 +138,28 @@
     "id": "mc06_f16",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 6: EFT & Attachment Theory",
-    "front": "What is a 'bonding event' in EFT?",
-    "back": "A bonding event is a moment of deep emotional vulnerability and responsiveness between partners in which new interactional patterns are created and the attachment bond is strengthened. These are pivotal moments in EFT Stage 2 where partners risk sharing core attachment fears and receive a comforting, attuned response.",
-    "difficulty": "hard",
-    "confusable_with": "Hold Me Tight conversations, which are structured exercises that create conditions for bonding events — the bonding event itself is the spontaneous moment of secure connection that emerges"
+    "front": "What does Dr. James Hawkins' quote from the EFT lecture reveal about the attachment bond?",
+    "back": "'If I reach for you, and the answer is \"no\", the bond can't be trusted.' — Dr. James Hawkins. Clinically, this means that the attachment bond depends on reliable responsiveness to bids for connection. When a partner consistently fails to respond to bids, the bond itself becomes untrustworthy, which is the foundation of attachment insecurity.",
+    "difficulty": "medium",
+    "confusable_with": "Protest behaviors — which are the response to a failed bid; Hawkins' quote names the underlying consequence: loss of trust in the bond itself, not just frustration in the moment"
   },
   {
     "id": "mc06_f17",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 6: EFT & Attachment Theory",
-    "front": "What are the three stages of EFT?",
-    "back": "Stage 1: De-escalation — identify and disrupt negative interaction cycles. Stage 2: Restructuring — create new patterns of emotional engagement and bonding events. Stage 3: Consolidation — integrate new patterns and reinforce the secure bond. EFT is a 9-step, 3-stage model.",
+    "front": "What did the Leonhardt, Busby, and Valdez (2020) study find about the drivers of sexual passion?",
+    "back": "The 2020 study found that individuals with higher sexual passion tended to have a secure attachment style, did not have a history of child abuse, and were lower in impulsivity and shyness. This highlights the relational and individual factors — beyond just desire — that shape sexual passion in couples.",
     "difficulty": "hard",
-    "confusable_with": "The 9 steps of EFT, which are nested within the 3 stages — exam questions may conflate steps and stages"
+    "confusable_with": "The Dewitte & Mayer (2018) study, which focused on attachment style and self- vs. partner-directed sexual behavior — Leonhardt et al. specifically examined drivers of sexual passion including trauma history and personality traits"
   },
   {
     "id": "mc06_f18",
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 6: EFT & Attachment Theory",
-    "front": "Who originally developed attachment theory and what were the key contributions of Mary Ainsworth?",
-    "back": "John Bowlby developed attachment theory, proposing that humans have an innate need for proximity to attachment figures. Mary Ainsworth operationalized it with the Strange Situation procedure, identifying secure, anxious-avoidant, and anxious-ambivalent attachment patterns in infants. Sue Johnson applied this framework to adult romantic relationships.",
+    "front": "What is the reassurance escalation dynamic described in the EFT slides, and why does it matter clinically?",
+    "back": "Early on, it only takes minimal reassurance to calm an anxious partner. However, if attachment needs go unmet for too long, the amount of reassurance needed compounds quickly and can result in protest behaviors. Clinically, this means early intervention and consistent responsiveness prevents the escalating reassurance demand cycle from entrenching.",
     "difficulty": "medium",
-    "confusable_with": "Conflating Bowlby and Ainsworth's contributions — Bowlby developed the theory; Ainsworth created the empirical measurement methodology"
+    "confusable_with": "Protest behaviors alone — the escalation dynamic explains WHY protest behaviors intensify over time; the longer needs go unmet, the more extreme the reassurance-seeking becomes"
   },
   {
     "id": "mc06_f19",

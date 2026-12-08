@@ -38,11 +38,11 @@
   {
     "id": "mc05_q05",
     "domain": "Marriage & Couples Therapy",
-    "chapter": "Class 5: Gottman II — Communication & Conflict",
-    "question": "According to Gottman's research, approximately what percentage of couple conflicts are perpetual problems that will never be fully resolved?",
-    "options": ["31%", "50%", "69%", "85%"],
-    "correct_index": 2,
-    "rationale": "Gottman's research indicates that 69% of couple conflicts are perpetual — they are never fully resolved. Only 31% are solvable. The therapeutic goal with perpetual problems is management, not solution."
+    "chapter": "Class 5: Communication & Conflict Resolution",
+    "question": "According to Gottman, what distinguishes perpetual problems from solvable problems in couples therapy?",
+    "options": ["Perpetual problems are rooted in fundamental personality differences and will never be fully resolved; the therapeutic goal is to manage them, not eliminate them", "Perpetual problems are caused by poor communication skills that can be corrected with training", "Perpetual problems always involve one partner's character flaws and require individual therapy", "Perpetual problems can be resolved once both partners understand each other's attachment styles"],
+    "correct_index": 0,
+    "rationale": "Gottman distinguishes perpetual problems — rooted in fundamental personality differences that will never fully go away — from solvable problems. With perpetual problems, the goal is not resolution but effective management, preventing the couple from reaching gridlock."
   },
   {
     "id": "mc05_q06",
@@ -76,9 +76,9 @@
     "domain": "Marriage & Couples Therapy",
     "chapter": "Class 5: Gottman II — Communication & Conflict",
     "question": "Aggressive communication differs from assertive communication primarily in that aggressive communication is:",
-    "options": ["Focused on mutual understanding and shared problem-solving", "Aimed at manipulating, controlling, and intimidating rather than understanding", "Characterized by avoidance of emotional topics", "Built on a foundation of active listening skills"],
+    "options": ["Focused on mutual understanding and shared problem-solving", "Aimed at manipulating, controlling, and demanding rather than understanding", "Characterized by avoidance of emotional topics", "Built on a foundation of active listening skills"],
     "correct_index": 1,
-    "rationale": "Aggressive communication seeks to manipulate, control, and intimidate. Unlike assertive communication — which is focused on understanding — aggressive communication is focused on winning."
+    "rationale": "Aggressive communication seeks to manipulate, control, and demand. Unlike assertive communication — which is focused on understanding — aggressive communication prioritizes the self and is focused on winning."
   },
   {
     "id": "mc05_q10",
@@ -137,11 +137,11 @@
   {
     "id": "mc05_q16",
     "domain": "Marriage & Couples Therapy",
-    "chapter": "Class 5: Gottman II — Communication & Conflict",
-    "question": "Which of the following is identified as an unhealthy communication pattern that damages relational dialogue?",
-    "options": ["Using I-statements to describe emotional impact", "Following positive statements with 'but,' which negates the affirmation", "Making repair attempts before the partner has fully expressed distress", "Naming feelings before describing the triggering behavior"],
-    "correct_index": 1,
-    "rationale": "Unhealthy patterns include deflecting blame, following positive statements with 'but' (which undermines the affirmation), and discounting a partner's positive traits."
+    "chapter": "Class 5: Communication & Conflict Resolution",
+    "question": "Passive-aggressive communication is best described as a style that:",
+    "options": ["Uses deceit, sarcasm, veiled threats, innuendos, and manipulation of Scripture — communicating 'you matter… but not really'", "Openly expresses anger and uses direct demands to meet personal needs", "Suppresses all needs out of fear of punishment or abandonment", "Acknowledges both partners' value and focuses on mutual understanding"],
+    "correct_index": 0,
+    "rationale": "According to Slide 17, passive-aggressive communication relies on deceit, sarcasm, veiled threats, innuendos, and manipulation of Scripture. Its underlying message is 'you matter… but not really.' The fix is to display trust by telling the truth directly."
   },
   {
     "id": "mc05_q17",
@@ -173,10 +173,10 @@
   {
     "id": "mc05_q20",
     "domain": "Marriage & Couples Therapy",
-    "chapter": "Class 5: Gottman II — Communication & Conflict",
-    "question": "The 2012 UCLA study of 136 couples over 10 years found that the most striking difference between couples who divorced and those who stayed together was:",
-    "options": ["The frequency of sexual intimacy in the first year", "How they handled conflict during the first year of marriage", "Whether they had completed premarital counseling", "Their agreement on financial management strategies"],
-    "correct_index": 1,
-    "rationale": "The 2012 UCLA study found that the most striking difference between divorced and intact couples was how they handled conflict in the first year of marriage. Newlyweds who handled conflict poorly were most likely to divorce."
+    "chapter": "Class 5: Communication & Conflict Resolution",
+    "question": "According to Kim and Del Prado, which of the following correctly lists all four concrete steps for picking the right timing before a difficult conversation?",
+    "options": ["Carve out the time, ground self before conversation, observe the person you are about to speak to, positive self-talk", "Choose a neutral location, review your grievances, wait for the partner to bring it up, stay calm", "Schedule a therapy session, write down your feelings, rehearse your opening statement, check your partner's mood", "Eliminate distractions, review past conflicts, agree on ground rules, begin with a compliment"],
+    "correct_index": 0,
+    "rationale": "Kim and Del Prado (It's Time to Talk and Listen) describe four timing steps: (1) Carve out the time, (2) ground self before the conversation, (3) observe the person you are about to speak to, and (4) use positive self-talk (e.g., 'It's okay to be nervous. Talking about this is hard, but I can trust our relationship')."
   }
 ]
