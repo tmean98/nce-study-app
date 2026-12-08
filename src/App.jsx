@@ -37,6 +37,7 @@ const MC_CHAPTERS = [
   { id: 'mc05', name: 'MC Class 5', num: '5', title: 'Gottman II — Communication & Conflict',     questions: 20 },
   { id: 'mc06', name: 'MC Class 6', num: '6', title: 'EFT & Attachment Theory',                   questions: 20 },
   { id: 'mc07', name: 'MC Class 7', num: '7', title: 'Abuse, DARVO, Infidelity & Sexual Disorders', questions: 20 },
+  { id: 'mc08', name: 'MC Class 8', num: '8', title: 'Sexual Disorders & Discernment Counseling',   questions: 20 },
 ]
 
 const CAF_CHAPTERS = [
@@ -624,7 +625,7 @@ export default function App() {
                 {loading ? 'LOADING…' : '140-Q Full Practice Exam →'}
               </button>
             </div>
-            <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '2rem' }}>Nikki Johnson, PsyD · Classes 1–7 · Gottman, EFT, Infidelity, Abuse & More</p>
+            <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '2rem' }}>Nikki Johnson, PsyD · Classes 1–8 · Gottman, EFT, Infidelity, Abuse, Sexual Disorders & Discernment</p>
 
             <div className="chapter-grid">
               {MC_CHAPTERS.map(ch => {

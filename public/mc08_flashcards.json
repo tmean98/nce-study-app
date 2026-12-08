@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mc08_f01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What are the four stages of Masters and Johnson's sexual response model, and what did they identify as the predominant root cause of sexual dysfunction?",
+    "back": "Masters and Johnson (1966) described the human sexual response as moving through increasing arousal, a plateau phase, orgasm, and resolution (the diminishing of the arousal response). They identified performance anxiety as the predominant root cause of sexual dysfunctions. Their model was based on laboratory observation of primarily young, White, heterosexual, cisgender participants engaging in masturbation or penile-vaginal intercourse.",
+    "difficulty": "easy",
+    "confusable_with": "Kaplan's three-phase model (desire, arousal, orgasm), which added a desire phase to Masters and Johnson's original framework"
+  },
+  {
+    "id": "mc08_f02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "How does the DSM-5-TR define premature ejaculation?",
+    "back": "According to DSM-5-TR (APA, 2022, p. 501), premature ejaculation is defined as 'a persistent or recurrent pattern of ejaculation occurring during partnered sexual activity within about one minute following vaginal penetration and before the individual wishes it.' The definition is noted as heterosexually oriented, reflecting the continuing influence of Masters and Johnson's focus on penile-vaginal intercourse.",
+    "difficulty": "easy",
+    "confusable_with": "Delayed ejaculation, which involves difficulty or inability to ejaculate despite adequate stimulation — essentially the opposite pattern"
+  },
+  {
+    "id": "mc08_f03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What is the DSM-5-TR distinction between a paraphilia and a paraphilic disorder?",
+    "back": "A paraphilia is defined in DSM-5-TR as any intense and persistent sexual interest other than sexual interest in genital stimulation or preparatory fondling with phenotypically normal, physically mature, consenting human partners. A paraphilic disorder requires, in addition, that the individual experience distress or impairment related to those sexual interests. This mirrors the earlier shift from diagnosing homosexuality to diagnosing only ego-dystonic homosexuality. Many clinicians argue paraphilias should be removed from DSM entirely, with behaviors involving minors or coercion categorized as criminal rather than mental disorders.",
+    "difficulty": "medium",
+    "confusable_with": "Assuming any atypical sexual interest is automatically a disorder — having the interest alone is not diagnosable; distress or impairment is required"
+  },
+  {
+    "id": "mc08_f04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What are the four domains of the biopsychosocial model as applied to sexual problems?",
+    "back": "The biopsychosocial model (Bancroft, 2008) identifies four intersecting domains: (1) biological factors (hormones, illness, medications, injury, aging); (2) psychological factors (trauma history, attachment, psychopathology, performance anxiety); (3) relational factors (relationship quality, communication, power dynamics); and (4) sociocultural factors (cultural messages, religious beliefs, gender norms, societal shame). For example, low sexual desire may be simultaneously influenced by hormonal changes, a trauma history, unhappiness in the relationship, and cultural messages that shame sexual interest.",
+    "difficulty": "medium",
+    "confusable_with": "Treating sexual dysfunction as purely biological (a medical model) or purely psychological, rather than understanding the interplay across all four domains"
+  },
+  {
+    "id": "mc08_f05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What do large-scale surveys report about the prevalence of sexual problems, and how does requiring a distress criterion change those numbers?",
+    "back": "Large-scale surveys (Laumann et al., 2005) reveal that over 40% of women and about 33% of men report having experienced at least one sexual problem in the preceding 6 months. However, these figures are misleading because they do not require the problem to be distressing. When only problems that cause distress or unhappiness are counted, the rate falls to approximately 25% of the estimated incidence (Hald et al., 2019). Even applying the distress criterion, prevalence estimates hover around 8-10% in the general population — still quite high, and higher still among those seeking help for physical or mental health issues.",
+    "difficulty": "medium",
+    "confusable_with": "Citing the raw 40%/33% figures as the prevalence of sexual dysfunction; those figures reflect any reported problem, not clinically significant dysfunction requiring distress"
+  },
+  {
+    "id": "mc08_f06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What are the three contraindications to conducting sex therapy with a couple?",
+    "back": "Sex therapy is not conducted in situations where there is: (1) domestic violence, (2) a high degree of relationship discord, or (3) severe substance abuse. Sex therapy is predicated on safety and reasonable relational equality; if these preconditions cannot be met, therapy focused on a sexual complaint cannot occur. Domestic violence in particular precludes working on the sexual relationship.",
+    "difficulty": "easy",
+    "confusable_with": "Infidelity or significant relationship conflict as automatic contraindications — the chapter notes that these do not necessarily preclude sex therapy, though they require skill; the three named contraindications are specific"
+  },
+  {
+    "id": "mc08_f07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What sexual side effects are associated with SSRIs, and why is this clinically relevant in sex therapy?",
+    "back": "Selective serotonin reuptake inhibitors (SSRIs), frequently prescribed to treat depression and anxiety, are among the psychotropic medications most notably associated with sexual side effects. These side effects can interfere with sexual performance and the goal of helping clients connect to sexual pleasure. Many people consulting sex therapists have concurrent psychiatric issues requiring medication, so coordination with prescribers is often necessary. Additionally, psychotropic medication prescribed solely for sexual anxiety is typically not helpful, as the medications themselves may compound sexual problems.",
+    "difficulty": "medium",
+    "confusable_with": "Assuming that treating underlying depression with SSRIs will automatically improve sexual functioning — the medication itself may worsen sexual function even as mood improves"
+  },
+  {
+    "id": "mc08_f08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What does research show about the prevalence of sexual trauma history among individuals presenting for sex therapy?",
+    "back": "Research (Berthelot et al., 2014) indicates that over half of the women and over one third of the men presenting for sex therapy report a history of sexual abuse. Additionally, there is growing recognition that other traumatic experiences and complex trauma (more than one traumatic event) can also result in sexual problems. This high prevalence means sex therapists must routinely assess for trauma history as part of the biopsychosocial assessment.",
+    "difficulty": "easy",
+    "confusable_with": "Assuming trauma history is a minority presentation in sex therapy — in fact it is the majority for women and a substantial proportion for men presenting for treatment"
+  },
+  {
+    "id": "mc08_f09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What is the DSM-5-TR diagnosis for low sexual desire in women, and how does it differ from the male diagnosis?",
+    "back": "In DSM-5-TR, low sexual desire in women is captured under Female Sexual Interest/Arousal Disorder, which combines desire and arousal into a single diagnosis. For men, the diagnosis is Male Hypoactive Sexual Desire Disorder. This distinction reflects research showing that women's desire and arousal are more intertwined and harder to separate than the male pattern. The chapter notes that more older women report low desire, but younger women are more distressed about it and more likely to present for treatment.",
+    "difficulty": "hard",
+    "confusable_with": "Applying the same hypoactive desire diagnosis to both men and women — in DSM-5-TR, women's desire and arousal are combined into one integrated diagnosis while men's desire disorder is listed separately"
+  },
+  {
+    "id": "mc08_f10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What is Genito-Pelvic Pain/Penetration Disorder, and what DSM-5-TR categories did it replace?",
+    "back": "Genito-Pelvic Pain/Penetration Disorder is the DSM-5-TR diagnosis for persistent difficulties with vaginal penetration, marked pelvic floor muscle tension, significant vulvovaginal or pelvic pain, and/or fear or anxiety about pain. It merged the previously separate diagnoses of vaginismus (involuntary vaginal muscle spasm) and dyspareunia (painful intercourse) into one diagnosis, because the two conditions frequently co-occur and are clinically difficult to distinguish. Treatment is often interdisciplinary, including pelvic floor physical therapy, vaginal dilators, and sex therapy.",
+    "difficulty": "hard",
+    "confusable_with": "Vaginismus and dyspareunia as separate DSM diagnoses — these were consolidated in DSM-5-TR into a single category"
+  },
+  {
+    "id": "mc08_f11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "How does sex therapy determine whether Erectile Disorder (ED) is organic or psychological in origin?",
+    "back": "A key clinical differentiator is whether the dysfunction occurs across all contexts or only in partnered situations. If ED is present during masturbation and partnered sex alike, a biological etiology is more likely (e.g., diabetic neuropathy, nerve damage following prostatectomy). If ED occurs only during partnered sex but not during masturbation, a psychological or relational cause (e.g., performance anxiety, relationship distress) is more likely. The biopsychosocial model still guides treatment regardless, as biological and psychological factors often interact.",
+    "difficulty": "medium",
+    "confusable_with": "Assuming ED is always biological and best treated medically — context-specificity of the dysfunction is the key clinical clue to etiology"
+  },
+  {
+    "id": "mc08_f12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "Masters and Johnson held that sexual problems are couple problems. What are the clinical implications of this principle?",
+    "back": "Even when a sexual dysfunction is manifest only in one partner: (1) the couple, not the individual, is the patient; (2) an early therapeutic task is shifting the frame from 'his or her problem' to 'our problem'; (3) the therapist considers the impact from both partners' perspectives; (4) the non-symptomatic partner may try to align with the therapist to 'help' the other, which must be addressed in assessment; and (5) any problem in one partner affects the other (e.g., sexual pain in one partner will likely affect the other's desire and/or arousal).",
+    "difficulty": "medium",
+    "confusable_with": "Identifying one person as the 'identified patient' who needs to be fixed, while treating the other as a healthy, cooperative helper"
+  },
+  {
+    "id": "mc08_f13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What is discernment counseling, who developed it, and how does it differ from couple therapy?",
+    "back": "Discernment counseling is a model developed by William Doherty and Stephen Harris (2017) for couples in which one partner is moving toward divorce while the other wants to preserve the marriage. Its goal is not to work on the relationship but to help each partner discern whether they can commit to couple therapy or whether separation and divorce is the direction. It largely comprises individual sessions with each partner (with the same therapist). It was developed in response to the striking percentage of partners who, even in the last stages of divorce, identify themselves as ambivalent about the decision.",
+    "difficulty": "easy",
+    "confusable_with": "Couple therapy itself — discernment counseling is a pre-couple-therapy process focused on the decision about whether to commit to working on the marriage, not the work of improving the relationship"
+  },
+  {
+    "id": "mc08_f14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "In discernment counseling, what do 'leaning in' and 'leaning out' mean?",
+    "back": "These terms describe the asymmetric positions the two partners occupy when one wants to preserve the marriage and the other is moving toward divorce. The 'leaning in' partner wants to remain married and work on the relationship. The 'leaning out' partner is moving toward divorce or separation. Too often, couples enter 'couple therapy' constrained by this dance — the leaning-out partner is not genuinely committed to the work, making productive couple therapy impossible without first addressing the discernment question.",
+    "difficulty": "easy",
+    "confusable_with": "Assuming both partners in couple therapy are equally committed to saving the marriage — discernment counseling identifies this asymmetry as the central clinical issue to address before therapy can proceed"
+  },
+  {
+    "id": "mc08_f15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What are the two possible outcomes of discernment counseling, and can it help the leaning-in partner even if divorce is inevitable?",
+    "back": "The two outcomes are: (1) both partners agree to fully commit to couple therapy aimed at repairing the marriage, or (2) one or both partners proceed toward separation and divorce. Although discernment counseling was originally grounded in marriage preservation, the chapter notes it can also represent a process during which the leaning-in partner might, with the therapist's help, learn to cope with the inevitability of divorce — making it valuable even when preservation is not possible.",
+    "difficulty": "medium",
+    "confusable_with": "Viewing discernment counseling as only a marriage-saving intervention — it also serves the leaning-in partner in accepting and adjusting to the possibility of divorce"
+  },
+  {
+    "id": "mc08_f16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What is the Marital Status Inventory, who developed it, and what does it measure?",
+    "back": "The Marital Status Inventory (Weiss & Cerreto, 1980) is a brief, user-friendly self-report instrument that assesses the presence of thoughts and behaviors related to divorcing. Its purpose is to measure readiness to divorce — how close an individual is to taking action toward ending the marriage. It is recommended for clinicians who want a standardized measure of divorce inclination as part of a broader couple assessment.",
+    "difficulty": "easy",
+    "confusable_with": "Relationship satisfaction measures like the Dyadic Adjustment Scale (DAS) — the MSI specifically targets dissolution potential and readiness to divorce, not general relationship satisfaction"
+  },
+  {
+    "id": "mc08_f17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "Describe the two-by-two matrix of divorce inclination by relationship quality, and which quadrant receives the most clinical attention?",
+    "back": "The matrix crosses inclination to divorce (high vs. low) with relationship quality (high vs. low). The quadrant requiring the most clinical attention is 'high divorce readiness / high relationship quality' — these couples are candidates for special efforts to preserve the marriage, particularly when minor children are involved. The chapter also notes the existence of couples with low satisfaction but high commitment who never divorce, illustrating that neither axis alone predicts outcome.",
+    "difficulty": "hard",
+    "confusable_with": "Assuming lowest-satisfaction couples are automatically most at risk of divorce — the matrix shows that high satisfaction does not preclude divorce readiness, and low satisfaction does not guarantee it"
+  },
+  {
+    "id": "mc08_f18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "When is separation useful in couple work, what ground rules are required, and what are its disadvantages?",
+    "back": "Separation appears most useful when partners have highly charged relationships and when positive connection still exists. It can allow a cooling-off period and time to evaluate factors like underlying attachment. Required ground rules cover: dating, time together, time with children, and shared decision making. Disadvantages: most separating couples ultimately divorce, and what one partner takes as working-on-the-marriage time may for the other be leaving. Separation is only helpful when clear ground rules are set and the time is used productively.",
+    "difficulty": "hard",
+    "confusable_with": "Viewing separation as a uniformly helpful 'cooling off' strategy — the chapter is explicit that most separating couples divorce and that the two partners often have entirely different interpretations of what the separation means"
+  },
+  {
+    "id": "mc08_f19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "What behaviors serve as more reliable indicators of genuine divorce inclination than verbal statements alone?",
+    "back": "Actions signaling disengagement are more telling than verbal threats: separating, engaging new partners, having serious discussions with divorce attorneys, filing for divorce, or separating finances. Frequent presence of Gottman's predictors (contempt, belligerence, stonewalling) also signals high inclination. By contrast, verbal declarations of divorce should be understood in context — they often represent efforts to exert influence or experience catharsis in people who are far from taking action. The clinician's task is to distinguish deeply held conviction from transient emotional expression or tactical threats.",
+    "difficulty": "medium",
+    "confusable_with": "Taking verbal threats of divorce at face value as evidence of fixed intent — the chapter emphasizes that such threats are often tactical or cathartic rather than indicative of readiness to act"
+  },
+  {
+    "id": "mc08_f20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "front": "How does discernment counseling differ structurally from standard couple therapy, and for which couples is it most indicated?",
+    "back": "Structurally, discernment counseling uses individual sessions with each partner conducted by the same therapist, rather than the conjoint sessions central to couple therapy. Its focus is each individual's own discernment process — whether they personally can commit to couple therapy — rather than on improving the relationship itself. It is most indicated when one partner is moving toward divorce while the other wants to preserve the marriage (leaning out / leaning in asymmetry), or when both partners are ambivalent even at late stages of divorce. Crucially, the same therapist maintains a multipartial stance, not becoming an advocate for either party.",
+    "difficulty": "hard",
+    "confusable_with": "Individual therapy for each partner with separate therapists — in discernment counseling the same therapist sees both partners individually, maintaining neutrality and a systemic perspective"
+  }
+]

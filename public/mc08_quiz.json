@@ -1,0 +1,282 @@
+[
+  {
+    "id": "mc08_q01",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Masters and Johnson's model, what did they identify as the predominant root cause of sexual dysfunctions?",
+    "options": [
+      "Performance anxiety",
+      "Hormonal imbalance",
+      "Relationship discord",
+      "Childhood trauma"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 (Hall & Watter) states explicitly that Masters and Johnson 'identified performance anxiety as the predominant root cause' of sexual dysfunctions. While hormonal factors, relationship issues, and trauma are recognized contributors in the biopsychosocial model, performance anxiety is what Masters and Johnson originally named as the central root cause."
+  },
+  {
+    "id": "mc08_q02",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "Which of the following is the DSM-5-TR definition of premature ejaculation?",
+    "options": [
+      "A persistent or recurrent pattern of ejaculation occurring during partnered sexual activity within about one minute following vaginal penetration and before the individual wishes it",
+      "A persistent pattern of ejaculation occurring within two minutes of any sexual stimulation, causing marked distress",
+      "Recurrent ejaculation occurring before or immediately upon vaginal entry that is not desired by either partner",
+      "An inability to voluntarily control ejaculation during intercourse, occurring in at least 75% of sexual encounters"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 quotes the DSM-5-TR definition verbatim (p. 501). The other options alter key elements such as the timeframe, the context (any stimulation vs. vaginal penetration), or add criteria not present in the DSM definition."
+  },
+  {
+    "id": "mc08_q03",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to DSM-5-TR as cited in Chapter 19, paraphilic disorders involve distress about atypical sexual interests defined as what?",
+    "options": [
+      "Any intense and persistent sexual interest other than sexual interest in genital stimulation or preparatory fondling with phenotypically normal, physically mature, consenting human partners",
+      "Any recurrent and intense sexual arousal involving non-consenting persons or objects associated with significant distress or impairment",
+      "Any sexual interest that deviates from culturally normative heterosexual behavior and causes the individual or others harm",
+      "Any intense sexual interest directed toward minors, non-human subjects, or non-consenting adults"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 quotes the DSM-5-TR definition directly (p. 779). The other options describe variations that do not match the actual DSM-5-TR language cited in the text."
+  },
+  {
+    "id": "mc08_q04",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "What is the critical distinction between a paraphilia and a paraphilic disorder as described in Chapter 19?",
+    "options": [
+      "A paraphilia is an atypical sexual interest, while a paraphilic disorder additionally requires distress or impairment related to that interest",
+      "A paraphilia involves legal sexual behavior, while a paraphilic disorder involves illegal sexual behavior",
+      "A paraphilia is ego-syntonic while a paraphilic disorder is always ego-dystonic and involves criminal acts",
+      "A paraphilia is a mild preference while a paraphilic disorder involves obsessive preoccupation that disrupts daily functioning"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 explains that DSM-5-TR diagnoses of paraphilic disorders require 'distress or impairment related to one's sexual interests,' much as ego-dystonic homosexuality replaced the diagnosis of homosexuality. Having the atypical interest alone is not a diagnosable disorder — distress or impairment is the diagnostic threshold."
+  },
+  {
+    "id": "mc08_q05",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "The biopsychosocial model of sexuality described in Chapter 19 notes contributions from which four domains?",
+    "options": [
+      "Biology, psychology, relational factors, and sociocultural factors",
+      "Genetics, cognition, attachment style, and religious beliefs",
+      "Neurobiology, affect regulation, communication patterns, and cultural norms",
+      "Hormones, trauma history, partner dynamics, and media influence"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states the biopsychosocial model 'notes the important contributions of biology, psychology, relational, and sociocultural factors in the manifestation of sexual feelings and behaviors' (Bancroft, 2008). The other options substitute related but differently named constructs not listed as the four named domains in the text."
+  },
+  {
+    "id": "mc08_q06",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to large-scale surveys cited in Chapter 19, approximately what percentage of women and men report having experienced at least one sexual problem in the preceding six months?",
+    "options": [
+      "Over 40% of women and about 33% of men",
+      "Over 50% of women and about 40% of men",
+      "About 25% of women and about 20% of men",
+      "About 30% of women and about 25% of men"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states: 'Large-scale surveys reveal that over 40% of women and about 33% of men report having experienced at least one sexual problem in the preceding 6 months' (Laumann et al., 2005). The 25% figure refers to the lower estimate when only distressing problems are counted, not the overall prevalence."
+  },
+  {
+    "id": "mc08_q07",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "When only sexual problems that cause the sufferer distress or unhappiness are counted, the rate of reported dysfunction falls to approximately what level according to Chapter 19?",
+    "options": [
+      "About 25% of the estimated incidence",
+      "About 40% of the estimated incidence",
+      "About 10% of the estimated incidence",
+      "About 50% of the estimated incidence"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states: 'When only those sexual problems that cause the sufferer distress or unhappiness are counted, the rate of reported dysfunction falls to about 25% of the estimated incidence' (Hald et al., 2019). The text then notes prevalence estimates hovering around 8-10% in the general population."
+  },
+  {
+    "id": "mc08_q08",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Chapter 19, sex therapy is NOT conducted in situations that include which of the following contraindications?",
+    "options": [
+      "Domestic violence, a high degree of relationship discord, and/or severe substance abuse",
+      "Infidelity, unresolved grief, and/or significant age differences between partners",
+      "LGBTQ identity, religious conservatism, and/or prior therapy failure",
+      "Low sexual desire, erectile dysfunction, and/or history of sexual trauma"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states in footnote 2: 'sex therapy is not conducted in situations where there is domestic violence, a high degree of relationship discord, and/or severe substance abuse.' The other options either describe factors that may complicate but do not contraindicate sex therapy, or are actual presenting problems for which sex therapy is indicated."
+  },
+  {
+    "id": "mc08_q09",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "Which class of medications is specifically noted in Chapter 19 as most notably causing sexual side effects?",
+    "options": [
+      "Selective serotonin reuptake inhibitors (SSRIs)",
+      "Benzodiazepines",
+      "Antipsychotics",
+      "Beta-blockers"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states that 'many psychotropic medications have sexual side effects, most notably the selective serotonin reuptake inhibitors (SSRIs) frequently prescribed to treat depression and anxiety.' While other medication classes can affect sexual function, SSRIs are the specific class singled out as 'most notably' causing sexual side effects."
+  },
+  {
+    "id": "mc08_q10",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "What does Chapter 19 report regarding the prevalence of sexual abuse history among people presenting for sex therapy?",
+    "options": [
+      "Over half of the women and over one third of the men presenting for sex therapy report a history of sexual abuse",
+      "About one third of the women and about one quarter of the men presenting for sex therapy report a history of sexual abuse",
+      "Over three quarters of the women and over half of the men presenting for sex therapy report a history of sexual abuse",
+      "About 20% of both women and men presenting for sex therapy report a history of sexual abuse"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states: 'Over half of the women and over one third of the men presenting for sex therapy report a history of sexual abuse' (Berthelot et al., 2014). The other options either understate or overstate the figures reported in the text."
+  },
+  {
+    "id": "mc08_q11",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Chapter 19, sex therapy approaches sexual problems with what primary sequencing strategy?",
+    "options": [
+      "Address the sexual symptoms first, then turn to underlying issues if the symptom focus does not alleviate the problem or if addressing the sexual problem uncovers other difficulties",
+      "Address underlying relationship issues first, then focus on sexual symptoms once the relational foundation is stabilized",
+      "Conduct parallel tracks simultaneously — addressing sexual symptoms and underlying issues in alternating sessions",
+      "Focus exclusively on the sexual symptoms through behavioral techniques, referring out all relational and psychological issues"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 states: 'Sex therapy approaches this dilemma with a focus on addressing the sexual symptoms first, then turning to underlying issues if the symptom focus does not alleviate the problem, or if addressing the sexual problem uncovers other difficulties.' This is a defining feature of sex therapy's structure."
+  },
+  {
+    "id": "mc08_q12",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "How did Masters and Johnson originally structure sex therapy in their clinic, and what was notable about their reported outcomes?",
+    "options": [
+      "A male and female co-therapist team conducted couple therapy over a 2-week residential program, reporting high success rates that were never replicated",
+      "Individual therapists conducted weekly outpatient sessions over 6 months, with outcomes later confirmed by independent research",
+      "Mixed-gender therapy groups met intensively over one weekend, with outcomes independently verified by multiple research sites",
+      "A single therapist worked with couples in a 10-session manualized protocol, reporting moderate success rates replicated across several clinics"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 19 describes Masters and Johnson's original model as 'couple therapy conducted by a male and female co-therapist team' with patients staying '2 weeks to work daily with their co-therapists.' They 'reported high success rates in treating sexual dysfunctions which, while never replicated, are perhaps at least partly responsible for the continuing public popularity of sex therapy today.'"
+  },
+  {
+    "id": "mc08_q13",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "Who developed discernment counseling, and what is its primary structural format?",
+    "options": [
+      "Doherty and Harris; individual sessions with each partner conducted by the same therapist",
+      "Gottman and Gottman; alternating joint and individual sessions with separate therapists for each partner",
+      "Weiss and Cerreto; a structured group format for couples with one leaning in and one leaning out",
+      "Johnson and Greenberg; emotionally focused individual sessions preceding couples therapy"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states: 'Doherty and Harris (2017) have developed a widely disseminated model' called discernment counseling, and that it 'largely comprises individual sessions with each partner with the same therapist, in which each member of the couple sorts out whether they can truly commit and engage in couple therapy.'"
+  },
+  {
+    "id": "mc08_q14",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "In Doherty and Harris's discernment counseling model, what do 'leaning in' and 'leaning out' refer to?",
+    "options": [
+      "'Leaning in' refers to the partner who wants to preserve the marriage, while 'leaning out' refers to the partner moving toward divorce",
+      "'Leaning in' refers to the partner willing to do more individual work, while 'leaning out' refers to the partner who wants only conjoint sessions",
+      "'Leaning in' refers to greater emotional vulnerability in sessions, while 'leaning out' refers to emotional withdrawal and stonewalling",
+      "'Leaning in' refers to accepting the therapist's recommendations, while 'leaning out' means resisting therapeutic interventions"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 describes discernment counseling as dealing with couples where one partner is 'moving toward divorce while the other partner wants to preserve the marriage,' labeled '(termed \"leaning in\" and \"leaning out\").' Leaning in = wanting to work on the marriage; leaning out = moving toward divorce."
+  },
+  {
+    "id": "mc08_q15",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "How does discernment counseling differ from couple therapy according to Chapter 21?",
+    "options": [
+      "Discernment counseling focuses on helping each partner decide whether to commit to couple therapy or pursue separation, while couple therapy focuses on working to improve the relationship",
+      "Discernment counseling is conducted only in individual sessions with no conjoint meetings, while couple therapy always involves both partners together",
+      "Discernment counseling is a court-mandated pre-divorce process, while couple therapy is a voluntary treatment for relationship improvement",
+      "Discernment counseling prioritizes children's needs over the couple's relationship, while couple therapy focuses solely on the dyadic relationship"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states that discernment counseling is distinguished from couple therapy in that it focuses on 'helping each partner discern whether...they can collaborate in couple therapy to work at the underlying difficulties or in separation and divorcing.' The key distinction is that discernment counseling evaluates whether to work on the marriage, while couple therapy is the actual work of improving the relationship."
+  },
+  {
+    "id": "mc08_q16",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "What is the Marital Status Inventory, and who developed it according to Chapter 21?",
+    "options": [
+      "A brief, user-friendly self-report instrument developed by Weiss and Cerreto (1980) that assesses the presence of thoughts and behaviors related to divorcing",
+      "A structured clinical interview developed by Gottman (1999) that measures the presence of the four predictors of divorce",
+      "A multi-scale questionnaire developed by Doherty and Harris (2017) to classify couples into the two-by-two matrix of divorce inclination",
+      "An observational coding system to assess high-conflict divorcing couples"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states: 'Weiss and Cerreto (1980) have developed the Marital Status Inventory, a very brief and user-friendly instrument, which assesses the presence of thoughts and behaviors related to divorcing.' The other options incorrectly attribute authorship or misidentify what the instrument measures."
+  },
+  {
+    "id": "mc08_q17",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Chapter 21, the two-by-two matrix for assessing couples considers which two dimensions?",
+    "options": [
+      "Divorce inclination and relationship quality",
+      "Commitment level and communication skill",
+      "Partner ambivalence and presence of children",
+      "Conflict frequency and attachment security"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states: 'it is helpful to place couples in a two-by-two matrix of the inclination to divorce by relationship quality.' The chapter further describes the cell of 'high divorce readiness/high relationship quality' as a candidate for special preservation efforts. The other options name related but differently labeled dimensions not found in the text."
+  },
+  {
+    "id": "mc08_q18",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Chapter 21, what distinguishes genuine divorce inclination from statements of divorce that are primarily emotional expressions or communication tactics?",
+    "options": [
+      "Actions signaling disengagement — such as separating, engaging new partners, consulting divorce attorneys, filing for divorce, or separating finances — suggest real inclination, whereas declarations alone may represent efforts to exert influence or achieve catharsis",
+      "A genuine divorce inclination is always expressed calmly and rationally, while emotional outbursts about divorce are invariably tactical",
+      "Genuine divorce inclination is indicated by sustained stonewalling and contempt, while tactical divorce threats are accompanied by ongoing bids for connection",
+      "A genuine divorce inclination requires that both partners independently reach the same conclusion, while one-sided statements are presumed to be communicative tactics"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states that 'such declarations or threats often represent efforts to exert influence or experience catharsis in people who are far from taking action. Actions that signal the process of disengagement, such as separating, engaging new partners, having serious discussions with divorce attorneys, filing for divorce, or separating finances, provide what may be more telling unobtrusive measures of the inclination to divorce.'"
+  },
+  {
+    "id": "mc08_q19",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Chapter 21, when is separation most useful, and what is a key condition that makes it helpful rather than harmful?",
+    "options": [
+      "Separation is most useful when partners have highly charged relationships with positive connection still present, and it is helpful only when couples set clear ground rules covering matters such as dating, time together, time with children, and shared decision making",
+      "Separation is most useful in low-conflict couples with mutual agreement to divorce, and it is helpful when both partners independently pursue individual therapy during the separation",
+      "Separation is most useful when one partner is clearly leaning out and needs space to decide, and it is helpful when the leaning-in partner agrees not to contact the other for a fixed period",
+      "Separation is most useful in high-conflict couples with children, and it is helpful when supervised by the court with a formal parenting plan already in place"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states: 'Separation appears most useful when partners have highly charged relationships and when there remains positive connection even in the presence of the wish to separate.' It further states separation is only helpful when couples set 'clear ground rules for the experience (with ground rules about matters such as dating, time together, time with children, and shared decision making).'"
+  },
+  {
+    "id": "mc08_q20",
+    "domain": "Marriage & Couples Therapy",
+    "chapter": "Class 8: Sexual Disorders & Discernment Counseling",
+    "question": "According to Chapter 21, what was the original primary purpose for which Doherty and Harris developed discernment counseling?",
+    "options": [
+      "To respond to the striking percentage of partners who, even in the last stages of divorce, identify themselves as ambivalent or against the decision to divorce",
+      "To provide a structured alternative to mediation for couples who have already decided to divorce but want therapeutic support",
+      "To offer a brief pre-therapy assessment that determines whether couple therapy is clinically indicated before sessions begin",
+      "To create a standardized protocol for therapists personally opposed to divorce to use with couples considering separation"
+    ],
+    "correct_index": 0,
+    "rationale": "Chapter 21 states that 'Doherty and Harris developed discernment therapy primarily to respond to the striking percentage of partners who even in the last stages of divorce identify themselves as ambivalent or against this decision.' The chapter also notes that while the original intent is grounded in marriage preservation, it can also help the leaning-in partner cope with the inevitability of divorce."
+  }
+]
